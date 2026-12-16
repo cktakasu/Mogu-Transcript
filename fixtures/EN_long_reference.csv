@@ -1,0 +1,7 @@
+﻿番号,音声開始（秒）,音声終了（秒）,英語合成音声,日本語で確認する要点
+1,1.055,3.087,This is the second live caption test.,開始合図
+2,4.132,14.476,"We can ship fifty units on Friday if the carrier confirms the booking by noon on Thursday, but the customer will not receive the goods until Monday because the warehouse is closed over the weekend.",木曜正午までの予約確定が条件。金曜に50台出荷、週末休業のため月曜着
+3,15.821,19.298,The price is one hundred and twenty dollars per unit before tax.,税抜で1台120ドル
+4,20.643,38.835,"If the inspection takes longer than expected and the warehouse cannot release the goods before the last truck leaves on Friday afternoon, please contact the customer before the end of the day and ask whether they would prefer a partial shipment on Monday morning or a single delivery of all fifty units on Wednesday afternoon at no additional cost to the customer.",検査遅延なら当日中に連絡。月曜朝の一部出荷か、水曜午後に50台一括納品か。追加費用なし
+5,40.38,42.363,The final order is for fifty units.,最終注文は50台
+6,43.508,44.304,End of test.,終了合図

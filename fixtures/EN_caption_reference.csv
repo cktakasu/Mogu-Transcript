@@ -1,0 +1,11 @@
+﻿番号,音声開始（秒）,音声終了（秒）,英語合成音声,日本語で確認する要点
+1,1.055,2.779,This is a test of live captions.,開始合図
+2,3.724,5.878,We can ship fifteen units on Friday.,当初の数量は15台、金曜出荷
+3,7.273,10.675,"Sorry, I meant fifty units, not fifteen.",訂正後の数量は50台。15台ではない
+4,12.07,15.132,"Friday is the shipping date, not the delivery date.",金曜日は出荷日。納品日ではない
+5,16.177,18.074,The goods will not arrive until Monday.,月曜日になって初めて到着する
+6,19.319,21.063,"If the order is approved by noon,",正午までに注文が承認されれば
+7,21.388,24.635,we can keep the price at one hundred and twenty dollars per unit.,単価120ドルを維持できる
+8,25.78,28.703,"Otherwise, we will need to send a new quotation.",条件を満たさない場合は再見積もり
+9,29.948,35.12,"To confirm, the final quantity is fifty units, and the goods will arrive on Monday.",最終確認は50台、到着は月曜日
+10,36.115,36.911,End of test.,終了合図
