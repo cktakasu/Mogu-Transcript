@@ -1,0 +1,1938 @@
+[
+  {
+    "label": "数量の訂正",
+    "frames": [
+      {
+        "at": 2.110525,
+        "group": 1,
+        "update": 1,
+        "final": false,
+        "english": "This is a test of",
+        "japanese": "",
+        "status": "翻訳中",
+        "flags": []
+      },
+      {
+        "at": 2.192198,
+        "group": 1,
+        "update": 1,
+        "final": false,
+        "english": "This is a test of",
+        "japanese": "これはテストの",
+        "status": "暫定",
+        "flags": []
+      },
+      {
+        "at": 2.959531,
+        "group": 1,
+        "update": 2,
+        "final": false,
+        "english": "This is a test of live captions.",
+        "japanese": "これはテストの",
+        "status": "前の暫定訳・更新中",
+        "flags": []
+      },
+      {
+        "at": 3.11708,
+        "group": 1,
+        "update": 2,
+        "final": false,
+        "english": "This is a test of live captions.",
+        "japanese": "これはライブキャプションのテストです。",
+        "status": "暫定",
+        "flags": []
+      },
+      {
+        "at": 3.660881,
+        "group": 1,
+        "update": 3,
+        "final": true,
+        "english": "This is a test of live captions.",
+        "japanese": "これはライブキャプションのテストです。",
+        "status": "前の暫定訳・更新中",
+        "flags": []
+      },
+      {
+        "at": 3.660976,
+        "group": 1,
+        "update": 3,
+        "final": true,
+        "english": "This is a test of live captions.",
+        "japanese": "これはライブキャプションのテストです。",
+        "status": "原文確定",
+        "flags": []
+      },
+      {
+        "at": 4.771771,
+        "group": 2,
+        "update": 1,
+        "final": false,
+        "english": "We can ship fifth.",
+        "japanese": "",
+        "status": "翻訳中",
+        "flags": []
+      },
+      {
+        "at": 4.928484,
+        "group": 2,
+        "update": 1,
+        "final": false,
+        "english": "We can ship fifth.",
+        "japanese": "5番目に船を渡すことができます。",
+        "status": "暫定・要確認",
+        "flags": [
+          "出荷の意味を確認",
+          "出荷と船の取り違えを確認"
+        ]
+      },
+      {
+        "at": 5.598756,
+        "group": 2,
+        "update": 2,
+        "final": false,
+        "english": "We can ship 15 units on.",
+        "japanese": "",
+        "status": "翻訳中",
+        "flags": []
+      },
+      {
+        "at": 5.719299,
+        "group": 2,
+        "update": 2,
+        "final": false,
+        "english": "We can ship 15 units on.",
+        "japanese": "15台を送ることができる。",
+        "status": "暫定",
+        "flags": []
+      },
+      {
+        "at": 6.796496,
+        "group": 2,
+        "update": 3,
+        "final": true,
+        "english": "We can ship 15 units on Friday.",
+        "japanese": "15台を送ることができる。",
+        "status": "前の暫定訳・更新中",
+        "flags": []
+      },
+      {
+        "at": 6.990369,
+        "group": 2,
+        "update": 3,
+        "final": true,
+        "english": "We can ship 15 units on Friday.",
+        "japanese": "金曜日に15台の船を送ることができます。",
+        "status": "要確認",
+        "flags": [
+          "出荷と船の取り違えを確認"
+        ]
+      },
+      {
+        "at": 9.132879,
+        "group": 3,
+        "update": 1,
+        "final": false,
+        "english": "Sorry, I meant 50.",
+        "japanese": "",
+        "status": "翻訳中",
+        "flags": []
+      },
+      {
+        "at": 9.298175,
+        "group": 3,
+        "update": 1,
+        "final": false,
+        "english": "Sorry, I meant 50.",
+        "japanese": "申し訳ありませんが、50を意味します。",
+        "status": "暫定",
+        "flags": []
+      },
+      {
+        "at": 10.835483,
+        "group": 3,
+        "update": 2,
+        "final": false,
+        "english": "Sorry, I meant 50 units, not 15.",
+        "japanese": "申し訳ありませんが、50を意味します。",
+        "status": "前の暫定訳・更新中",
+        "flags": []
+      },
+      {
+        "at": 11.07729,
+        "group": 3,
+        "update": 2,
+        "final": false,
+        "english": "Sorry, I meant 50 units, not 15.",
+        "japanese": "すみません、私は50単位ではなく15単位を意味します。",
+        "status": "暫定・要確認",
+        "flags": [
+          "15の否定を確認"
+        ]
+      },
+      {
+        "at": 11.592259,
+        "group": 3,
+        "update": 3,
+        "final": true,
+        "english": "Sorry, I meant 50 units, not 15.",
+        "japanese": "すみません、私は50単位ではなく15単位を意味します。",
+        "status": "前の暫定訳・更新中",
+        "flags": [
+          "15の否定を確認"
+        ]
+      },
+      {
+        "at": 11.592369,
+        "group": 3,
+        "update": 3,
+        "final": true,
+        "english": "Sorry, I meant 50 units, not 15.",
+        "japanese": "すみません、私は50単位ではなく15単位を意味します。",
+        "status": "要確認",
+        "flags": [
+          "15の否定を確認"
+        ]
+      }
+    ]
+  },
+  {
+    "label": "短文",
+    "frames": [
+      {
+        "at": 2.10115,
+        "group": 1,
+        "update": 1,
+        "final": false,
+        "english": "This is a test of",
+        "japanese": "",
+        "status": "翻訳中",
+        "flags": []
+      },
+      {
+        "at": 2.181896,
+        "group": 1,
+        "update": 1,
+        "final": false,
+        "english": "This is a test of",
+        "japanese": "これはテストの",
+        "status": "暫定",
+        "flags": []
+      },
+      {
+        "at": 2.962904,
+        "group": 1,
+        "update": 2,
+        "final": false,
+        "english": "This is a test of live captions.",
+        "japanese": "これはテストの",
+        "status": "前の暫定訳・更新中",
+        "flags": []
+      },
+      {
+        "at": 3.133632,
+        "group": 1,
+        "update": 2,
+        "final": false,
+        "english": "This is a test of live captions.",
+        "japanese": "これはライブキャプションのテストです。",
+        "status": "暫定",
+        "flags": []
+      },
+      {
+        "at": 3.6556,
+        "group": 1,
+        "update": 3,
+        "final": true,
+        "english": "This is a test of live captions.",
+        "japanese": "これはライブキャプションのテストです。",
+        "status": "前の暫定訳・更新中",
+        "flags": []
+      },
+      {
+        "at": 3.65568,
+        "group": 1,
+        "update": 3,
+        "final": true,
+        "english": "This is a test of live captions.",
+        "japanese": "これはライブキャプションのテストです。",
+        "status": "原文確定",
+        "flags": []
+      },
+      {
+        "at": 4.746027,
+        "group": 2,
+        "update": 1,
+        "final": false,
+        "english": "We can ship fifth.",
+        "japanese": "",
+        "status": "翻訳中",
+        "flags": []
+      },
+      {
+        "at": 4.904836,
+        "group": 2,
+        "update": 1,
+        "final": false,
+        "english": "We can ship fifth.",
+        "japanese": "5番目に船を渡すことができます。",
+        "status": "暫定・要確認",
+        "flags": [
+          "出荷の意味を確認",
+          "出荷と船の取り違えを確認"
+        ]
+      },
+      {
+        "at": 5.595735,
+        "group": 2,
+        "update": 2,
+        "final": false,
+        "english": "We can ship 15 units on.",
+        "japanese": "",
+        "status": "翻訳中",
+        "flags": []
+      },
+      {
+        "at": 5.716237,
+        "group": 2,
+        "update": 2,
+        "final": false,
+        "english": "We can ship 15 units on.",
+        "japanese": "15台を送ることができる。",
+        "status": "暫定",
+        "flags": []
+      },
+      {
+        "at": 6.797808,
+        "group": 2,
+        "update": 3,
+        "final": true,
+        "english": "We can ship 15 units on Friday.",
+        "japanese": "15台を送ることができる。",
+        "status": "前の暫定訳・更新中",
+        "flags": []
+      },
+      {
+        "at": 6.991491,
+        "group": 2,
+        "update": 3,
+        "final": true,
+        "english": "We can ship 15 units on Friday.",
+        "japanese": "金曜日に15台の船を送ることができます。",
+        "status": "要確認",
+        "flags": [
+          "出荷と船の取り違えを確認"
+        ]
+      },
+      {
+        "at": 9.149158,
+        "group": 3,
+        "update": 1,
+        "final": false,
+        "english": "Sorry, I meant 50.",
+        "japanese": "",
+        "status": "翻訳中",
+        "flags": []
+      },
+      {
+        "at": 9.33839,
+        "group": 3,
+        "update": 1,
+        "final": false,
+        "english": "Sorry, I meant 50.",
+        "japanese": "申し訳ありませんが、50を意味します。",
+        "status": "暫定",
+        "flags": []
+      },
+      {
+        "at": 10.840941,
+        "group": 3,
+        "update": 2,
+        "final": false,
+        "english": "Sorry, I meant 50 units, not 15.",
+        "japanese": "申し訳ありませんが、50を意味します。",
+        "status": "前の暫定訳・更新中",
+        "flags": []
+      },
+      {
+        "at": 11.099219,
+        "group": 3,
+        "update": 2,
+        "final": false,
+        "english": "Sorry, I meant 50 units, not 15.",
+        "japanese": "すみません、私は50単位ではなく15単位を意味します。",
+        "status": "暫定・要確認",
+        "flags": [
+          "15の否定を確認"
+        ]
+      },
+      {
+        "at": 11.582427,
+        "group": 3,
+        "update": 3,
+        "final": true,
+        "english": "Sorry, I meant 50 units, not 15.",
+        "japanese": "すみません、私は50単位ではなく15単位を意味します。",
+        "status": "前の暫定訳・更新中",
+        "flags": [
+          "15の否定を確認"
+        ]
+      },
+      {
+        "at": 11.582514,
+        "group": 3,
+        "update": 3,
+        "final": true,
+        "english": "Sorry, I meant 50 units, not 15.",
+        "japanese": "すみません、私は50単位ではなく15単位を意味します。",
+        "status": "要確認",
+        "flags": [
+          "15の否定を確認"
+        ]
+      },
+      {
+        "at": 13.124889,
+        "group": 4,
+        "update": 1,
+        "final": false,
+        "english": "Friday is the",
+        "japanese": "",
+        "status": "翻訳中",
+        "flags": []
+      },
+      {
+        "at": 13.217976,
+        "group": 4,
+        "update": 1,
+        "final": false,
+        "english": "Friday is the",
+        "japanese": "金曜日は、",
+        "status": "暫定",
+        "flags": []
+      },
+      {
+        "at": 14.002501,
+        "group": 4,
+        "update": 2,
+        "final": false,
+        "english": "Friday is the shipping date.",
+        "japanese": "金曜日は、",
+        "status": "前の暫定訳・更新中",
+        "flags": []
+      },
+      {
+        "at": 14.159703,
+        "group": 4,
+        "update": 2,
+        "final": false,
+        "english": "Friday is the shipping date.",
+        "japanese": "金曜日は、送迎日です。",
+        "status": "暫定・要確認",
+        "flags": [
+          "出荷の意味を確認"
+        ]
+      },
+      {
+        "at": 14.883057,
+        "group": 4,
+        "update": 3,
+        "final": false,
+        "english": "Friday is the shipping date, not the delivery.",
+        "japanese": "金曜日は、送迎日です。",
+        "status": "前の暫定訳・更新中",
+        "flags": [
+          "出荷の意味を確認"
+        ]
+      },
+      {
+        "at": 15.089684,
+        "group": 4,
+        "update": 3,
+        "final": false,
+        "english": "Friday is the shipping date, not the delivery.",
+        "japanese": "金曜日は配達日ではなく、配達日です。",
+        "status": "暫定・要確認",
+        "flags": [
+          "出荷の意味を確認"
+        ]
+      },
+      {
+        "at": 15.715596,
+        "group": 4,
+        "update": 4,
+        "final": false,
+        "english": "Friday is the shipping date, not the delivery date.",
+        "japanese": "金曜日は配達日ではなく、配達日です。",
+        "status": "前の暫定訳・更新中",
+        "flags": [
+          "出荷の意味を確認"
+        ]
+      },
+      {
+        "at": 15.947383,
+        "group": 4,
+        "update": 4,
+        "final": false,
+        "english": "Friday is the shipping date, not the delivery date.",
+        "japanese": "金曜日は配達日ではなく、配達日です。",
+        "status": "暫定・要確認",
+        "flags": [
+          "出荷の意味を確認"
+        ]
+      },
+      {
+        "at": 16.19434,
+        "group": 4,
+        "update": 5,
+        "final": true,
+        "english": "Friday is the shipping date, not the delivery date.",
+        "japanese": "金曜日は配達日ではなく、配達日です。",
+        "status": "前の暫定訳・更新中",
+        "flags": [
+          "出荷の意味を確認"
+        ]
+      },
+      {
+        "at": 16.194435,
+        "group": 4,
+        "update": 5,
+        "final": true,
+        "english": "Friday is the shipping date, not the delivery date.",
+        "japanese": "金曜日は配達日ではなく、配達日です。",
+        "status": "要確認",
+        "flags": [
+          "出荷の意味を確認"
+        ]
+      },
+      {
+        "at": 17.213229,
+        "group": 5,
+        "update": 1,
+        "final": false,
+        "english": "The goods will not.",
+        "japanese": "",
+        "status": "翻訳中",
+        "flags": []
+      },
+      {
+        "at": 17.320005,
+        "group": 5,
+        "update": 1,
+        "final": false,
+        "english": "The goods will not.",
+        "japanese": "商品は行かない。",
+        "status": "暫定",
+        "flags": []
+      },
+      {
+        "at": 18.091147,
+        "group": 5,
+        "update": 2,
+        "final": false,
+        "english": "The goods will not arrive until Monday.",
+        "japanese": "商品は行かない。",
+        "status": "前の暫定訳・更新中",
+        "flags": []
+      },
+      {
+        "at": 18.24748,
+        "group": 5,
+        "update": 2,
+        "final": false,
+        "english": "The goods will not arrive until Monday.",
+        "japanese": "商品は月曜日まで届かない。",
+        "status": "暫定",
+        "flags": []
+      },
+      {
+        "at": 19.010614,
+        "group": 5,
+        "update": 3,
+        "final": true,
+        "english": "The goods will not arrive until Monday.",
+        "japanese": "商品は月曜日まで届かない。",
+        "status": "前の暫定訳・更新中",
+        "flags": []
+      },
+      {
+        "at": 19.010706,
+        "group": 5,
+        "update": 3,
+        "final": true,
+        "english": "The goods will not arrive until Monday.",
+        "japanese": "商品は月曜日まで届かない。",
+        "status": "原文確定",
+        "flags": []
+      },
+      {
+        "at": 20.362049,
+        "group": 6,
+        "update": 1,
+        "final": false,
+        "english": "If the order is a",
+        "japanese": "",
+        "status": "翻訳中",
+        "flags": []
+      },
+      {
+        "at": 20.485341,
+        "group": 6,
+        "update": 1,
+        "final": false,
+        "english": "If the order is a",
+        "japanese": "命令が一つなら",
+        "status": "暫定",
+        "flags": []
+      },
+      {
+        "at": 21.235218,
+        "group": 6,
+        "update": 2,
+        "final": false,
+        "english": "If the order is approved by noon.",
+        "japanese": "",
+        "status": "翻訳中",
+        "flags": []
+      },
+      {
+        "at": 21.392401,
+        "group": 6,
+        "update": 2,
+        "final": false,
+        "english": "If the order is approved by noon.",
+        "japanese": "注文が午後までに承認される場合",
+        "status": "暫定・要確認",
+        "flags": [
+          "正午の条件を確認"
+        ]
+      },
+      {
+        "at": 22.06273,
+        "group": 6,
+        "update": 3,
+        "final": false,
+        "english": "If the order is approved by noon, we can",
+        "japanese": "注文が午後までに承認される場合",
+        "status": "前の暫定訳・更新中",
+        "flags": [
+          "正午の条件を確認"
+        ]
+      },
+      {
+        "at": 22.232373,
+        "group": 6,
+        "update": 3,
+        "final": false,
+        "english": "If the order is approved by noon, we can",
+        "japanese": "午後2時までに注文が完了したら、",
+        "status": "暫定・要確認",
+        "flags": [
+          "正午の条件を確認"
+        ]
+      },
+      {
+        "at": 22.950514,
+        "group": 6,
+        "update": 4,
+        "final": false,
+        "english": "If the order is approved by noon, we can keep the price at",
+        "japanese": "午後2時までに注文が完了したら、",
+        "status": "前の暫定訳・更新中",
+        "flags": [
+          "正午の条件を確認"
+        ]
+      },
+      {
+        "at": 23.232126,
+        "group": 6,
+        "update": 4,
+        "final": false,
+        "english": "If the order is approved by noon, we can keep the price at",
+        "japanese": "注文が午後までに承認された場合、価格は当社に保管できます。",
+        "status": "暫定・要確認",
+        "flags": [
+          "正午の条件を確認"
+        ]
+      },
+      {
+        "at": 23.767313,
+        "group": 6,
+        "update": 5,
+        "final": false,
+        "english": "If the order is approved by noon, we can keep the price at one hundred and.",
+        "japanese": "注文が午後までに承認された場合、価格は当社に保管できます。",
+        "status": "前の暫定訳・更新中",
+        "flags": [
+          "正午の条件を確認"
+        ]
+      },
+      {
+        "at": 24.050856,
+        "group": 6,
+        "update": 5,
+        "final": false,
+        "english": "If the order is approved by noon, we can keep the price at one hundred and.",
+        "japanese": "注文が午後までに承認された場合、100円の価格を保管できます。",
+        "status": "暫定・要確認",
+        "flags": [
+          "正午の条件を確認"
+        ]
+      },
+      {
+        "at": 24.561313,
+        "group": 6,
+        "update": 6,
+        "final": false,
+        "english": "If the order is approved by noon, we can keep the price at $120.",
+        "japanese": "",
+        "status": "翻訳中",
+        "flags": []
+      },
+      {
+        "at": 24.905601,
+        "group": 6,
+        "update": 6,
+        "final": false,
+        "english": "If the order is approved by noon, we can keep the price at $120.",
+        "japanese": "注文が午後1時までに承認された場合、当社は120ドルで価格を維持することができます。",
+        "status": "暫定・要確認",
+        "flags": [
+          "正午の条件を確認"
+        ]
+      },
+      {
+        "at": 25.749343,
+        "group": 6,
+        "update": 7,
+        "final": true,
+        "english": "If the order is approved by noon, we can keep the price at $120 per unit.",
+        "japanese": "注文が午後1時までに承認された場合、当社は120ドルで価格を維持することができます。",
+        "status": "前の暫定訳・更新中",
+        "flags": [
+          "正午の条件を確認"
+        ]
+      },
+      {
+        "at": 26.157245,
+        "group": 6,
+        "update": 7,
+        "final": true,
+        "english": "If the order is approved by noon, we can keep the price at $120 per unit.",
+        "japanese": "注文が午後までに承認された場合、当社は1ユニット当たり120ドルで価格を維持することができます。",
+        "status": "要確認",
+        "flags": [
+          "正午の条件を確認"
+        ]
+      },
+      {
+        "at": 26.782115,
+        "group": 7,
+        "update": 1,
+        "final": false,
+        "english": "Otherwise.",
+        "japanese": "",
+        "status": "翻訳中",
+        "flags": []
+      },
+      {
+        "at": 26.864085,
+        "group": 7,
+        "update": 1,
+        "final": false,
+        "english": "Otherwise.",
+        "japanese": "別に。",
+        "status": "暫定",
+        "flags": []
+      },
+      {
+        "at": 27.712419,
+        "group": 7,
+        "update": 2,
+        "final": false,
+        "english": "Otherwise, we will need to...",
+        "japanese": "別に。",
+        "status": "前の暫定訳・更新中",
+        "flags": []
+      },
+      {
+        "at": 27.870508,
+        "group": 7,
+        "update": 2,
+        "final": false,
+        "english": "Otherwise, we will need to...",
+        "japanese": "そうでなければ、私たちは必要になるでしょう...",
+        "status": "暫定",
+        "flags": []
+      },
+      {
+        "at": 28.540217,
+        "group": 7,
+        "update": 3,
+        "final": false,
+        "english": "Otherwise, we will need to send a new quote.",
+        "japanese": "そうでなければ、私たちは必要になるでしょう...",
+        "status": "前の暫定訳・更新中",
+        "flags": []
+      },
+      {
+        "at": 28.7604,
+        "group": 7,
+        "update": 3,
+        "final": false,
+        "english": "Otherwise, we will need to send a new quote.",
+        "japanese": "もしそうでなければ、新たな引用を送る必要があります。",
+        "status": "暫定",
+        "flags": []
+      },
+      {
+        "at": 29.69048,
+        "group": 7,
+        "update": 4,
+        "final": true,
+        "english": "Otherwise, we will need to send a new quotation.",
+        "japanese": "",
+        "status": "翻訳中",
+        "flags": []
+      },
+      {
+        "at": 29.872439,
+        "group": 7,
+        "update": 4,
+        "final": true,
+        "english": "Otherwise, we will need to send a new quotation.",
+        "japanese": "そうでなければ、新しい引用を送る必要があります。",
+        "status": "要確認",
+        "flags": [
+          "見積もりを確認"
+        ]
+      },
+      {
+        "at": 30.951933,
+        "group": 8,
+        "update": 1,
+        "final": false,
+        "english": "To confirm.",
+        "japanese": "",
+        "status": "翻訳中",
+        "flags": []
+      },
+      {
+        "at": 31.033589,
+        "group": 8,
+        "update": 1,
+        "final": false,
+        "english": "To confirm.",
+        "japanese": "確認する。",
+        "status": "暫定",
+        "flags": []
+      },
+      {
+        "at": 31.785473,
+        "group": 8,
+        "update": 2,
+        "final": false,
+        "english": "To confirm, the final",
+        "japanese": "確認する。",
+        "status": "前の暫定訳・更新中",
+        "flags": []
+      },
+      {
+        "at": 31.889623,
+        "group": 8,
+        "update": 2,
+        "final": false,
+        "english": "To confirm, the final",
+        "japanese": "確認するには、最終",
+        "status": "暫定",
+        "flags": []
+      },
+      {
+        "at": 32.654186,
+        "group": 8,
+        "update": 3,
+        "final": false,
+        "english": "To confirm, the final quantity is",
+        "japanese": "確認するには、最終",
+        "status": "前の暫定訳・更新中",
+        "flags": []
+      },
+      {
+        "at": 32.809909,
+        "group": 8,
+        "update": 3,
+        "final": false,
+        "english": "To confirm, the final quantity is",
+        "japanese": "最終的な量は、確認するために、",
+        "status": "暫定",
+        "flags": []
+      },
+      {
+        "at": 33.507295,
+        "group": 8,
+        "update": 4,
+        "final": false,
+        "english": "To confirm, the final quantity is 50 units.",
+        "japanese": "最終的な量は、確認するために、",
+        "status": "前の暫定訳・更新中",
+        "flags": []
+      },
+      {
+        "at": 33.666294,
+        "group": 8,
+        "update": 4,
+        "final": false,
+        "english": "To confirm, the final quantity is 50 units.",
+        "japanese": "最終回数は50単位です。",
+        "status": "暫定",
+        "flags": []
+      },
+      {
+        "at": 34.323926,
+        "group": 8,
+        "update": 5,
+        "final": false,
+        "english": "To confirm, the final quantity is 50 units, and the goods",
+        "japanese": "最終回数は50単位です。",
+        "status": "前の暫定訳・更新中",
+        "flags": []
+      },
+      {
+        "at": 34.51929,
+        "group": 8,
+        "update": 5,
+        "final": false,
+        "english": "To confirm, the final quantity is 50 units, and the goods",
+        "japanese": "最終回数は50台、商品は50台。",
+        "status": "暫定",
+        "flags": []
+      },
+      {
+        "at": 35.180271,
+        "group": 8,
+        "update": 6,
+        "final": false,
+        "english": "To confirm, the final quantity is 50 units, and the goods will arrive on.",
+        "japanese": "最終回数は50台、商品は50台。",
+        "status": "前の暫定訳・更新中",
+        "flags": []
+      },
+      {
+        "at": 35.462756,
+        "group": 8,
+        "update": 6,
+        "final": false,
+        "english": "To confirm, the final quantity is 50 units, and the goods will arrive on.",
+        "japanese": "確認するには、最終量は50ユニットで、商品は到着します。",
+        "status": "暫定",
+        "flags": []
+      },
+      {
+        "at": 36.224422,
+        "group": 8,
+        "update": 7,
+        "final": true,
+        "english": "To confirm, the final quantity is 50 units, and the goods will arrive on Monday.",
+        "japanese": "確認するには、最終量は50ユニットで、商品は到着します。",
+        "status": "前の暫定訳・更新中",
+        "flags": []
+      },
+      {
+        "at": 36.545865,
+        "group": 8,
+        "update": 7,
+        "final": true,
+        "english": "To confirm, the final quantity is 50 units, and the goods will arrive on Monday.",
+        "japanese": "確認するには、最終量は50ユニットで、商品は月曜日に到着します。",
+        "status": "原文確定",
+        "flags": []
+      },
+      {
+        "at": 37.138258,
+        "group": 9,
+        "update": 1,
+        "final": false,
+        "english": "End of test.",
+        "japanese": "",
+        "status": "翻訳中",
+        "flags": []
+      },
+      {
+        "at": 37.244406,
+        "group": 9,
+        "update": 1,
+        "final": false,
+        "english": "End of test.",
+        "japanese": "試験の終わり",
+        "status": "暫定",
+        "flags": []
+      },
+      {
+        "at": 37.752086,
+        "group": 9,
+        "update": 2,
+        "final": true,
+        "english": "End of test.",
+        "japanese": "試験の終わり",
+        "status": "前の暫定訳・更新中",
+        "flags": []
+      },
+      {
+        "at": 37.75217,
+        "group": 9,
+        "update": 2,
+        "final": true,
+        "english": "End of test.",
+        "japanese": "試験の終わり",
+        "status": "原文確定",
+        "flags": []
+      }
+    ]
+  },
+  {
+    "label": "長文と条件",
+    "frames": [
+      {
+        "at": 2.091235,
+        "group": 1,
+        "update": 1,
+        "final": false,
+        "english": "This is the second.",
+        "japanese": "",
+        "status": "翻訳中",
+        "flags": []
+      },
+      {
+        "at": 2.224201,
+        "group": 1,
+        "update": 1,
+        "final": false,
+        "english": "This is the second.",
+        "japanese": "これが2番目です。",
+        "status": "暫定",
+        "flags": []
+      },
+      {
+        "at": 2.938551,
+        "group": 1,
+        "update": 2,
+        "final": false,
+        "english": "This is the second live caption.",
+        "japanese": "これが2番目です。",
+        "status": "前の暫定訳・更新中",
+        "flags": []
+      },
+      {
+        "at": 3.119907,
+        "group": 1,
+        "update": 2,
+        "final": false,
+        "english": "This is the second live caption.",
+        "japanese": "こちらが2番目のライブタイトルです。",
+        "status": "暫定",
+        "flags": []
+      },
+      {
+        "at": 4.00536,
+        "group": 1,
+        "update": 3,
+        "final": true,
+        "english": "This is the second live caption test.",
+        "japanese": "こちらが2番目のライブタイトルです。",
+        "status": "前の暫定訳・更新中",
+        "flags": []
+      },
+      {
+        "at": 4.202765,
+        "group": 1,
+        "update": 3,
+        "final": true,
+        "english": "This is the second live caption test.",
+        "japanese": "これが2回目のライブタイトルテストです。",
+        "status": "原文確定",
+        "flags": []
+      },
+      {
+        "at": 5.163049,
+        "group": 2,
+        "update": 1,
+        "final": false,
+        "english": "We can ship fifth.",
+        "japanese": "",
+        "status": "翻訳中",
+        "flags": []
+      },
+      {
+        "at": 5.320151,
+        "group": 2,
+        "update": 1,
+        "final": false,
+        "english": "We can ship fifth.",
+        "japanese": "5番目に船を渡すことができます。",
+        "status": "暫定・要確認",
+        "flags": [
+          "出荷の意味を確認",
+          "出荷と船の取り違えを確認"
+        ]
+      },
+      {
+        "at": 5.997583,
+        "group": 2,
+        "update": 2,
+        "final": false,
+        "english": "We can ship 50 units on.",
+        "japanese": "",
+        "status": "翻訳中",
+        "flags": []
+      },
+      {
+        "at": 6.118824,
+        "group": 2,
+        "update": 2,
+        "final": false,
+        "english": "We can ship 50 units on.",
+        "japanese": "50台を送ることができる。",
+        "status": "暫定",
+        "flags": []
+      },
+      {
+        "at": 6.852381,
+        "group": 2,
+        "update": 3,
+        "final": false,
+        "english": "We can ship 50 units on Friday if the",
+        "japanese": "50台を送ることができる。",
+        "status": "前の暫定訳・更新中",
+        "flags": []
+      },
+      {
+        "at": 7.029338,
+        "group": 2,
+        "update": 3,
+        "final": false,
+        "english": "We can ship 50 units on Friday if the",
+        "japanese": "金曜日に50台を送り込む場合",
+        "status": "暫定",
+        "flags": []
+      },
+      {
+        "at": 7.742275,
+        "group": 2,
+        "update": 4,
+        "final": false,
+        "english": "We can ship 50 units on Friday if the carrier confirms.",
+        "japanese": "金曜日に50台を送り込む場合",
+        "status": "前の暫定訳・更新中",
+        "flags": []
+      },
+      {
+        "at": 8.063226,
+        "group": 2,
+        "update": 4,
+        "final": false,
+        "english": "We can ship 50 units on Friday if the carrier confirms.",
+        "japanese": "金曜日に50台の送料が届く場合、運送会社が確認する場合があります。",
+        "status": "暫定・要確認",
+        "flags": [
+          "出荷の意味を確認"
+        ]
+      },
+      {
+        "at": 8.564186,
+        "group": 2,
+        "update": 5,
+        "final": false,
+        "english": "We can ship 50 units on Friday if the carrier confirms the booking by New.",
+        "japanese": "金曜日に50台の送料が届く場合、運送会社が確認する場合があります。",
+        "status": "前の暫定訳・更新中",
+        "flags": [
+          "出荷の意味を確認"
+        ]
+      },
+      {
+        "at": 8.940256,
+        "group": 2,
+        "update": 5,
+        "final": false,
+        "english": "We can ship 50 units on Friday if the carrier confirms the booking by New.",
+        "japanese": "金曜日に50台の配送が可能で、運送会社が新社による予約を確認した場合。",
+        "status": "暫定・要確認",
+        "flags": [
+          "出荷の意味を確認"
+        ]
+      },
+      {
+        "at": 9.435999,
+        "group": 2,
+        "update": 6,
+        "final": false,
+        "english": "We can ship 50 units on Friday if the carrier confirms the booking by noon on Thursday.",
+        "japanese": "",
+        "status": "翻訳中",
+        "flags": []
+      },
+      {
+        "at": 9.824887,
+        "group": 2,
+        "update": 6,
+        "final": false,
+        "english": "We can ship 50 units on Friday if the carrier confirms the booking by noon on Thursday.",
+        "japanese": "金曜日に50台を送ることができる場合、運送業者は木曜日の午後まで予約を確認します。",
+        "status": "暫定・要確認",
+        "flags": [
+          "正午の条件を確認"
+        ]
+      },
+      {
+        "at": 10.313474,
+        "group": 2,
+        "update": 7,
+        "final": false,
+        "english": "We can ship 50 units on Friday if the carrier confirms the booking by noon on Thursday, but the",
+        "japanese": "金曜日に50台を送ることができる場合、運送業者は木曜日の午後まで予約を確認します。",
+        "status": "前の暫定訳・更新中",
+        "flags": [
+          "正午の条件を確認"
+        ]
+      },
+      {
+        "at": 10.740346,
+        "group": 2,
+        "update": 7,
+        "final": false,
+        "english": "We can ship 50 units on Friday if the carrier confirms the booking by noon on Thursday, but the",
+        "japanese": "金曜日に50台を送ることができる場合、運送業者は木曜日の午後まで予約を確認しますが、",
+        "status": "暫定・要確認",
+        "flags": [
+          "正午の条件を確認"
+        ]
+      },
+      {
+        "at": 11.214423,
+        "group": 2,
+        "update": 8,
+        "final": false,
+        "english": "We can ship 50 units on Friday if the carrier confirms the booking by noon on Thursday, but the customer will not.",
+        "japanese": "金曜日に50台を送ることができる場合、運送業者は木曜日の午後まで予約を確認しますが、",
+        "status": "前の暫定訳・更新中",
+        "flags": [
+          "正午の条件を確認"
+        ]
+      },
+      {
+        "at": 11.734321,
+        "group": 2,
+        "update": 8,
+        "final": false,
+        "english": "We can ship 50 units on Friday if the carrier confirms the booking by noon on Thursday, but the customer will not.",
+        "japanese": "金曜日に50台を送ることができる場合、運送業者は木曜日の午後まで予約を確認しますが、お客様はそれを行わない。",
+        "status": "暫定・要確認",
+        "flags": [
+          "正午の条件を確認"
+        ]
+      },
+      {
+        "at": 12.059743,
+        "group": 2,
+        "update": 9,
+        "final": false,
+        "english": "We can ship 50 units on Friday if the carrier confirms the booking by noon on Thursday, but the customer will not receive the goods.",
+        "japanese": "金曜日に50台を送ることができる場合、運送業者は木曜日の午後まで予約を確認しますが、お客様はそれを行わない。",
+        "status": "前の暫定訳・更新中",
+        "flags": [
+          "正午の条件を確認"
+        ]
+      },
+      {
+        "at": 12.630939,
+        "group": 2,
+        "update": 9,
+        "final": false,
+        "english": "We can ship 50 units on Friday if the carrier confirms the booking by noon on Thursday, but the customer will not receive the goods.",
+        "japanese": "金曜日に50台を送ることができる場合、運送業者は木曜日の午後まで予約を確認しますが、お客様は商品を受け取ることはありません。",
+        "status": "暫定・要確認",
+        "flags": [
+          "正午の条件を確認"
+        ]
+      },
+      {
+        "at": 12.886937,
+        "group": 2,
+        "update": 10,
+        "final": false,
+        "english": "We can ship 50 units on Friday if the carrier confirms the booking by noon on Thursday, but the customer will not receive the goods until Monday.",
+        "japanese": "金曜日に50台を送ることができる場合、運送業者は木曜日の午後まで予約を確認しますが、お客様は商品を受け取ることはありません。",
+        "status": "前の暫定訳・更新中",
+        "flags": [
+          "正午の条件を確認"
+        ]
+      },
+      {
+        "at": 13.501895,
+        "group": 2,
+        "update": 10,
+        "final": false,
+        "english": "We can ship 50 units on Friday if the carrier confirms the booking by noon on Thursday, but the customer will not receive the goods until Monday.",
+        "japanese": "金曜日に50台を送ることができる場合、運送業者は木曜日の午後まで予約を確認しますが、お客様は月曜まで商品を受け取ることはありません。",
+        "status": "暫定・要確認",
+        "flags": [
+          "正午の条件を確認"
+        ]
+      },
+      {
+        "at": 13.786563,
+        "group": 2,
+        "update": 11,
+        "final": false,
+        "english": "We can ship 50 units on Friday if the carrier confirms the booking by noon on Thursday, but the customer will not receive the goods until Monday because the warehouse.",
+        "japanese": "金曜日に50台を送ることができる場合、運送業者は木曜日の午後まで予約を確認しますが、お客様は月曜まで商品を受け取ることはありません。",
+        "status": "前の暫定訳・更新中",
+        "flags": [
+          "正午の条件を確認"
+        ]
+      },
+      {
+        "at": 14.447283,
+        "group": 2,
+        "update": 11,
+        "final": false,
+        "english": "We can ship 50 units on Friday if the carrier confirms the booking by noon on Thursday, but the customer will not receive the goods until Monday because the warehouse.",
+        "japanese": "金曜日に50台を送ることができる場合、運送業者は木曜日の午後まで予約を確認しますが、お客様は倉庫のため月曜まで商品を受け取ることはありません。",
+        "status": "暫定・要確認",
+        "flags": [
+          "正午の条件を確認"
+        ]
+      },
+      {
+        "at": 14.557532,
+        "group": 2,
+        "update": 12,
+        "final": false,
+        "english": "We can ship 50 units on Friday if the carrier confirms the booking by noon on Thursday, but the customer will not receive the goods until Monday because the warehouse is closed over.",
+        "japanese": "金曜日に50台を送ることができる場合、運送業者は木曜日の午後まで予約を確認しますが、お客様は倉庫のため月曜まで商品を受け取ることはありません。",
+        "status": "前の暫定訳・更新中",
+        "flags": [
+          "正午の条件を確認"
+        ]
+      },
+      {
+        "at": 15.289843,
+        "group": 2,
+        "update": 12,
+        "final": false,
+        "english": "We can ship 50 units on Friday if the carrier confirms the booking by noon on Thursday, but the customer will not receive the goods until Monday because the warehouse is closed over.",
+        "japanese": "金曜日に50台を送ることができる場合、運送業者は木曜日の午後まで予約を確認しますが、倉庫が閉鎖されているため、お客様は月曜まで商品を受け取ることはありません。",
+        "status": "暫定・要確認",
+        "flags": [
+          "正午の条件を確認"
+        ]
+      },
+      {
+        "at": 15.328681,
+        "group": 2,
+        "update": 13,
+        "final": false,
+        "english": "We can ship 50 units on Friday if the carrier confirms the booking by noon on Thursday, but the customer will not receive the goods until Monday because the warehouse is closed over the weekend.",
+        "japanese": "金曜日に50台を送ることができる場合、運送業者は木曜日の午後まで予約を確認しますが、倉庫が閉鎖されているため、お客様は月曜まで商品を受け取ることはありません。",
+        "status": "前の暫定訳・更新中",
+        "flags": [
+          "正午の条件を確認"
+        ]
+      },
+      {
+        "at": 16.046909,
+        "group": 2,
+        "update": 14,
+        "final": true,
+        "english": "We can ship 50 units on Friday if the carrier confirms the booking by noon on Thursday, but the customer will not receive the goods until Monday because the warehouse is closed over the weekend.",
+        "japanese": "金曜日に50台を送ることができる場合、運送業者は木曜日の午後まで予約を確認しますが、倉庫が閉鎖されているため、お客様は月曜まで商品を受け取ることはありません。",
+        "status": "前の暫定訳・更新中",
+        "flags": [
+          "正午の条件を確認"
+        ]
+      },
+      {
+        "at": 16.093671,
+        "group": 2,
+        "update": 14,
+        "final": true,
+        "english": "We can ship 50 units on Friday if the carrier confirms the booking by noon on Thursday, but the customer will not receive the goods until Monday because the warehouse is closed over the weekend.",
+        "japanese": "金曜日に50台を送ることができる場合、運送業者は木曜日の午後まで予約を確認しますが、倉庫が週末に閉鎖されているため、お客様は月曜まで商品を受け取ることはありません。",
+        "status": "要確認",
+        "flags": [
+          "正午の条件を確認"
+        ]
+      },
+      {
+        "at": 16.837476,
+        "group": 3,
+        "update": 1,
+        "final": false,
+        "english": "The price is one.",
+        "japanese": "",
+        "status": "翻訳中",
+        "flags": []
+      },
+      {
+        "at": 16.944164,
+        "group": 3,
+        "update": 1,
+        "final": false,
+        "english": "The price is one.",
+        "japanese": "価格は1つ。",
+        "status": "暫定",
+        "flags": []
+      },
+      {
+        "at": 17.675765,
+        "group": 3,
+        "update": 2,
+        "final": false,
+        "english": "The price is 120.",
+        "japanese": "",
+        "status": "翻訳中",
+        "flags": []
+      },
+      {
+        "at": 17.782107,
+        "group": 3,
+        "update": 2,
+        "final": false,
+        "english": "The price is 120.",
+        "japanese": "値段は120。",
+        "status": "暫定",
+        "flags": []
+      },
+      {
+        "at": 18.531493,
+        "group": 3,
+        "update": 3,
+        "final": false,
+        "english": "The price is $120 per year.",
+        "japanese": "",
+        "status": "翻訳中",
+        "flags": []
+      },
+      {
+        "at": 18.663467,
+        "group": 3,
+        "update": 3,
+        "final": false,
+        "english": "The price is $120 per year.",
+        "japanese": "価格は年間120ドル。",
+        "status": "暫定",
+        "flags": []
+      },
+      {
+        "at": 19.378202,
+        "group": 3,
+        "update": 4,
+        "final": false,
+        "english": "The price is $120 per unit before tax.",
+        "japanese": "",
+        "status": "翻訳中",
+        "flags": []
+      },
+      {
+        "at": 19.532149,
+        "group": 3,
+        "update": 4,
+        "final": false,
+        "english": "The price is $120 per unit before tax.",
+        "japanese": "料金は税前120ドルです。",
+        "status": "暫定・要確認",
+        "flags": [
+          "単価を確認"
+        ]
+      },
+      {
+        "at": 20.234745,
+        "group": 3,
+        "update": 5,
+        "final": true,
+        "english": "The price is $120 per unit before tax.",
+        "japanese": "料金は税前120ドルです。",
+        "status": "前の暫定訳・更新中",
+        "flags": [
+          "単価を確認"
+        ]
+      },
+      {
+        "at": 20.234828,
+        "group": 3,
+        "update": 5,
+        "final": true,
+        "english": "The price is $120 per unit before tax.",
+        "japanese": "料金は税前120ドルです。",
+        "status": "要確認",
+        "flags": [
+          "単価を確認"
+        ]
+      },
+      {
+        "at": 21.672004,
+        "group": 4,
+        "update": 1,
+        "final": false,
+        "english": "If the inspection",
+        "japanese": "",
+        "status": "翻訳中",
+        "flags": []
+      },
+      {
+        "at": 21.765225,
+        "group": 4,
+        "update": 1,
+        "final": false,
+        "english": "If the inspection",
+        "japanese": "もし検査が",
+        "status": "暫定",
+        "flags": []
+      },
+      {
+        "at": 22.516218,
+        "group": 4,
+        "update": 2,
+        "final": false,
+        "english": "If the inspection takes longer than",
+        "japanese": "もし検査が",
+        "status": "前の暫定訳・更新中",
+        "flags": []
+      },
+      {
+        "at": 22.635265,
+        "group": 4,
+        "update": 2,
+        "final": false,
+        "english": "If the inspection takes longer than",
+        "japanese": "検査が長くなる場合",
+        "status": "暫定",
+        "flags": []
+      },
+      {
+        "at": 23.39034,
+        "group": 4,
+        "update": 3,
+        "final": false,
+        "english": "If the inspection takes longer than expected and the",
+        "japanese": "検査が長くなる場合",
+        "status": "前の暫定訳・更新中",
+        "flags": []
+      },
+      {
+        "at": 23.594062,
+        "group": 4,
+        "update": 3,
+        "final": false,
+        "english": "If the inspection takes longer than expected and the",
+        "japanese": "検査が予想以上に長く続く場合、",
+        "status": "暫定",
+        "flags": []
+      },
+      {
+        "at": 24.259369,
+        "group": 4,
+        "update": 4,
+        "final": false,
+        "english": "If the inspection takes longer than expected and the warehouse cannot",
+        "japanese": "検査が予想以上に長く続く場合、",
+        "status": "前の暫定訳・更新中",
+        "flags": []
+      },
+      {
+        "at": 24.502615,
+        "group": 4,
+        "update": 4,
+        "final": false,
+        "english": "If the inspection takes longer than expected and the warehouse cannot",
+        "japanese": "検査が予想以上に長く、倉庫が利用できない場合",
+        "status": "暫定",
+        "flags": []
+      },
+      {
+        "at": 25.0764,
+        "group": 4,
+        "update": 5,
+        "final": false,
+        "english": "If the inspection takes longer than expected and the warehouse cannot release the goods,",
+        "japanese": "検査が予想以上に長く、倉庫が利用できない場合",
+        "status": "前の暫定訳・更新中",
+        "flags": []
+      },
+      {
+        "at": 25.371523,
+        "group": 4,
+        "update": 5,
+        "final": false,
+        "english": "If the inspection takes longer than expected and the warehouse cannot release the goods,",
+        "japanese": "検査が予想以上に長く、倉庫が商品を解放できない場合、",
+        "status": "暫定",
+        "flags": []
+      },
+      {
+        "at": 25.917604,
+        "group": 4,
+        "update": 6,
+        "final": false,
+        "english": "If the inspection takes longer than expected and the warehouse cannot release the goods before the last.",
+        "japanese": "検査が予想以上に長く、倉庫が商品を解放できない場合、",
+        "status": "前の暫定訳・更新中",
+        "flags": []
+      },
+      {
+        "at": 26.234697,
+        "group": 4,
+        "update": 6,
+        "final": false,
+        "english": "If the inspection takes longer than expected and the warehouse cannot release the goods before the last.",
+        "japanese": "検査が予想以上に長く、倉庫が最後まで商品を発送できない場合。",
+        "status": "暫定",
+        "flags": []
+      },
+      {
+        "at": 26.787642,
+        "group": 4,
+        "update": 7,
+        "final": false,
+        "english": "If the inspection takes longer than expected and the warehouse cannot release the goods before the last truck leaves on.",
+        "japanese": "検査が予想以上に長く、倉庫が最後まで商品を発送できない場合。",
+        "status": "前の暫定訳・更新中",
+        "flags": []
+      },
+      {
+        "at": 27.213821,
+        "group": 4,
+        "update": 7,
+        "final": false,
+        "english": "If the inspection takes longer than expected and the warehouse cannot release the goods before the last truck leaves on.",
+        "japanese": "検査が予想以上に長く、倉庫が最後のトラックが出発する前に商品を解放できない場合。",
+        "status": "暫定",
+        "flags": []
+      },
+      {
+        "at": 27.666447,
+        "group": 4,
+        "update": 8,
+        "final": false,
+        "english": "If the inspection takes longer than expected, and the warehouse cannot release the goods before the last truck leaves on Friday after.",
+        "japanese": "検査が予想以上に長く、倉庫が最後のトラックが出発する前に商品を解放できない場合。",
+        "status": "前の暫定訳・更新中",
+        "flags": []
+      },
+      {
+        "at": 28.125301,
+        "group": 4,
+        "update": 8,
+        "final": false,
+        "english": "If the inspection takes longer than expected, and the warehouse cannot release the goods before the last truck leaves on Friday after.",
+        "japanese": "検査が予想以上に長く、倉庫が最後のトラックが翌金曜日に出発する前に商品を発行できない場合。",
+        "status": "暫定",
+        "flags": []
+      },
+      {
+        "at": 29.170781,
+        "group": 4,
+        "update": 9,
+        "final": false,
+        "english": "If the inspection takes longer than expected, and the warehouse cannot release the goods before the last truck leaves on Friday afternoon, please contact.",
+        "japanese": "",
+        "status": "翻訳中",
+        "flags": []
+      },
+      {
+        "at": 29.717421,
+        "group": 4,
+        "update": 9,
+        "final": false,
+        "english": "If the inspection takes longer than expected, and the warehouse cannot release the goods before the last truck leaves on Friday afternoon, please contact.",
+        "japanese": "検査が予想以上に長く、倉庫が最後のトラックが金曜日の午後に出発する前に商品を発送できない場合は、連絡してください。",
+        "status": "暫定",
+        "flags": []
+      },
+      {
+        "at": 30.043732,
+        "group": 4,
+        "update": 10,
+        "final": false,
+        "english": "If the inspection takes longer than expected, and the warehouse cannot release the goods before the last truck leaves on Friday afternoon, please contact the customer before.",
+        "japanese": "検査が予想以上に長く、倉庫が最後のトラックが金曜日の午後に出発する前に商品を発送できない場合は、連絡してください。",
+        "status": "前の暫定訳・更新中",
+        "flags": []
+      },
+      {
+        "at": 30.661279,
+        "group": 4,
+        "update": 10,
+        "final": false,
+        "english": "If the inspection takes longer than expected, and the warehouse cannot release the goods before the last truck leaves on Friday afternoon, please contact the customer before.",
+        "japanese": "検査が予想以上に長く、倉庫が最後のトラックが金曜日の午後に出発する前に商品を発送できない場合は、事前にお客様に連絡してください。",
+        "status": "暫定",
+        "flags": []
+      },
+      {
+        "at": 30.900568,
+        "group": 4,
+        "update": 11,
+        "final": false,
+        "english": "If the inspection takes longer than expected, and the warehouse cannot release the goods before the last truck leaves on Friday afternoon, please contact the customer before the end of the day.",
+        "japanese": "検査が予想以上に長く、倉庫が最後のトラックが金曜日の午後に出発する前に商品を発送できない場合は、事前にお客様に連絡してください。",
+        "status": "前の暫定訳・更新中",
+        "flags": []
+      },
+      {
+        "at": 31.558671,
+        "group": 4,
+        "update": 11,
+        "final": false,
+        "english": "If the inspection takes longer than expected, and the warehouse cannot release the goods before the last truck leaves on Friday afternoon, please contact the customer before the end of the day.",
+        "japanese": "検査が予想以上に長く、倉庫が最後のトラックが金曜日の午後に出発する前に商品を発送できない場合は、日末までにお客様に連絡してください。",
+        "status": "暫定",
+        "flags": []
+      },
+      {
+        "at": 31.718025,
+        "group": 4,
+        "update": 12,
+        "final": false,
+        "english": "If the inspection takes longer than expected, and the warehouse cannot release the goods before the last truck leaves on Friday afternoon. Please contact the customer before the end of the day and ask questions.",
+        "japanese": "検査が予想以上に長く、倉庫が最後のトラックが金曜日の午後に出発する前に商品を発送できない場合は、日末までにお客様に連絡してください。",
+        "status": "前の暫定訳・更新中",
+        "flags": []
+      },
+      {
+        "at": 32.413416,
+        "group": 4,
+        "update": 12,
+        "final": false,
+        "english": "If the inspection takes longer than expected, and the warehouse cannot release the goods before the last truck leaves on Friday afternoon. Please contact the customer before the end of the day and ask questions.",
+        "japanese": "検査が予想以上に長く、倉庫が最後のトラックが金曜日の午後に出発する前に商品を発送できない場合は、日末までにお客様に連絡して質問をしてください。",
+        "status": "暫定",
+        "flags": []
+      },
+      {
+        "at": 32.527987,
+        "group": 4,
+        "update": 13,
+        "final": false,
+        "english": "If the inspection takes longer than expected, and the warehouse cannot release the goods before the last truck leaves on Friday afternoon, please contact the customer before the end of the day and ask whether they would prefer.",
+        "japanese": "",
+        "status": "翻訳中",
+        "flags": []
+      },
+      {
+        "at": 33.402414,
+        "group": 4,
+        "update": 13,
+        "final": false,
+        "english": "If the inspection takes longer than expected, and the warehouse cannot release the goods before the last truck leaves on Friday afternoon, please contact the customer before the end of the day and ask whether they would prefer.",
+        "japanese": "検査が予想以上に長く、倉庫が最後のトラックが金曜日の午後に出発する前に商品を発送できない場合は、日末までにお客様に連絡して、お好みの場合はご相談ください。",
+        "status": "暫定",
+        "flags": []
+      },
+      {
+        "at": 33.438455,
+        "group": 4,
+        "update": 14,
+        "final": false,
+        "english": "If the inspection takes longer than expected, and the warehouse cannot release the goods before the last truck leaves on Friday afternoon, please contact the customer before the end of the day and ask whether they would prefer a partial shipment.",
+        "japanese": "検査が予想以上に長く、倉庫が最後のトラックが金曜日の午後に出発する前に商品を発送できない場合は、日末までにお客様に連絡して、お好みの場合はご相談ください。",
+        "status": "前の暫定訳・更新中",
+        "flags": []
+      },
+      {
+        "at": 34.237108,
+        "group": 4,
+        "update": 15,
+        "final": false,
+        "english": "If the inspection takes longer than expected, and the warehouse cannot release the goods before the last truck leaves on Friday afternoon, please contact the customer before the end of the day and ask whether they would prefer a partial shipment on Monday morning.",
+        "japanese": "検査が予想以上に長く、倉庫が最後のトラックが金曜日の午後に出発する前に商品を発送できない場合は、日末までにお客様に連絡して、お好みの場合はご相談ください。",
+        "status": "前の暫定訳・更新中",
+        "flags": []
+      },
+      {
+        "at": 35.075108,
+        "group": 4,
+        "update": 16,
+        "final": false,
+        "english": "If the inspection takes longer than expected, and the warehouse cannot release the goods before the last truck leaves on Friday afternoon, please contact the customer before the end of the day and ask whether they would prefer a partial shipment on Monday morning or a single.",
+        "japanese": "検査が予想以上に長く、倉庫が最後のトラックが金曜日の午後に出発する前に商品を発送できない場合は、日末までにお客様に連絡して、お好みの場合はご相談ください。",
+        "status": "前の暫定訳・更新中",
+        "flags": []
+      },
+      {
+        "at": 35.991278,
+        "group": 4,
+        "update": 17,
+        "final": false,
+        "english": "If the inspection takes longer than expected, and the warehouse cannot release the goods before the last truck leaves on Friday afternoon, please contact the customer before the end of the day, and ask whether they would prefer a partial shipment on Monday morning or a single delivery of all.",
+        "japanese": "検査が予想以上に長く、倉庫が最後のトラックが金曜日の午後に出発する前に商品を発送できない場合は、日末までにお客様に連絡して、お好みの場合はご相談ください。",
+        "status": "前の暫定訳・更新中",
+        "flags": []
+      },
+      {
+        "at": 36.871921,
+        "group": 4,
+        "update": 18,
+        "final": false,
+        "english": "If the inspection takes longer than expected, and the warehouse cannot release the goods before the last truck leaves on Friday afternoon, please contact the customer before the end of the day, and ask whether they would prefer a partial shipment on Monday morning or a single delivery of all 50 units on.",
+        "japanese": "検査が予想以上に長く、倉庫が最後のトラックが金曜日の午後に出発する前に商品を発送できない場合は、日末までにお客様に連絡して、お好みの場合はご相談ください。",
+        "status": "前の暫定訳・更新中",
+        "flags": []
+      },
+      {
+        "at": 37.730101,
+        "group": 4,
+        "update": 19,
+        "final": false,
+        "english": "If the inspection takes longer than expected, and the warehouse cannot release the goods before the last truck leaves on Friday afternoon, please contact the customer before the end of the day, and ask whether they would prefer a partial shipment on Monday morning or a single delivery of all 50 units on Wednesday after.",
+        "japanese": "検査が予想以上に長く、倉庫が最後のトラックが金曜日の午後に出発する前に商品を発送できない場合は、日末までにお客様に連絡して、お好みの場合はご相談ください。",
+        "status": "前の暫定訳・更新中",
+        "flags": []
+      },
+      {
+        "at": 38.566083,
+        "group": 4,
+        "update": 20,
+        "final": false,
+        "english": "If the inspection takes longer than expected, and the warehouse cannot release the goods before the last truck leaves on Friday afternoon, please contact the customer before the end of the day, and ask whether they would prefer a partial shipment on Monday morning or a single delivery of all 50 units on Wednesday afternoon at no additional.",
+        "japanese": "検査が予想以上に長く、倉庫が最後のトラックが金曜日の午後に出発する前に商品を発送できない場合は、日末までにお客様に連絡して、お好みの場合はご相談ください。",
+        "status": "前の暫定訳・更新中",
+        "flags": []
+      },
+      {
+        "at": 39.370223,
+        "group": 4,
+        "update": 21,
+        "final": false,
+        "english": "If the inspection takes longer than expected, and the warehouse cannot release the goods before the last truck leaves on Friday afternoon, please contact the customer before the end of the day, and ask whether they would prefer a partial shipment on Monday morning or a single delivery of all 50 units on Wednesday afternoon at no additional cost to the",
+        "japanese": "検査が予想以上に長く、倉庫が最後のトラックが金曜日の午後に出発する前に商品を発送できない場合は、日末までにお客様に連絡して、お好みの場合はご相談ください。",
+        "status": "前の暫定訳・更新中",
+        "flags": []
+      },
+      {
+        "at": 40.149704,
+        "group": 4,
+        "update": 22,
+        "final": true,
+        "english": "If the inspection takes longer than expected, and the warehouse cannot release the goods before the last truck leaves on Friday afternoon, please contact the customer before the end of the day, and ask whether they would prefer a partial shipment on Monday morning or a single delivery of all 50 units on Wednesday afternoon at no additional cost to the customer.",
+        "japanese": "検査が予想以上に長く、倉庫が最後のトラックが金曜日の午後に出発する前に商品を発送できない場合は、日末までにお客様に連絡して、お好みの場合はご相談ください。",
+        "status": "前の暫定訳・更新中",
+        "flags": []
+      },
+      {
+        "at": 41.432666,
+        "group": 5,
+        "update": 1,
+        "final": false,
+        "english": "The final order is",
+        "japanese": "",
+        "status": "翻訳中",
+        "flags": []
+      },
+      {
+        "at": 41.803055,
+        "group": 4,
+        "update": 22,
+        "final": true,
+        "english": "If the inspection takes longer than expected, and the warehouse cannot release the goods before the last truck leaves on Friday afternoon, please contact the customer before the end of the day, and ask whether they would prefer a partial shipment on Monday morning or a single delivery of all 50 units on Wednesday afternoon at no additional cost to the customer.",
+        "japanese": "検査が予想以上に長く、倉庫が最後のトラックが金曜日の午後に出発する前に商品を発送できない場合は、日末までにお客様に連絡して、月曜日の朝に部分配送を好むか、水曜日の午後に50台の全品を単一配送するか、お客様に追加料金なしでご相談ください。",
+        "status": "原文確定",
+        "flags": []
+      },
+      {
+        "at": 41.897103,
+        "group": 5,
+        "update": 1,
+        "final": false,
+        "english": "The final order is",
+        "japanese": "最終命令は",
+        "status": "暫定",
+        "flags": []
+      },
+      {
+        "at": 42.241333,
+        "group": 5,
+        "update": 2,
+        "final": false,
+        "english": "The final order is for 50 units.",
+        "japanese": "最終命令は",
+        "status": "前の暫定訳・更新中",
+        "flags": []
+      },
+      {
+        "at": 42.374705,
+        "group": 5,
+        "update": 2,
+        "final": false,
+        "english": "The final order is for 50 units.",
+        "japanese": "最終順位は50台。",
+        "status": "暫定・要確認",
+        "flags": [
+          "注文と順位の取り違えを確認"
+        ]
+      },
+      {
+        "at": 43.263335,
+        "group": 5,
+        "update": 3,
+        "final": true,
+        "english": "The final order is for 50 units.",
+        "japanese": "最終順位は50台。",
+        "status": "前の暫定訳・更新中",
+        "flags": [
+          "注文と順位の取り違えを確認"
+        ]
+      },
+      {
+        "at": 43.263424,
+        "group": 5,
+        "update": 3,
+        "final": true,
+        "english": "The final order is for 50 units.",
+        "japanese": "最終順位は50台。",
+        "status": "要確認",
+        "flags": [
+          "注文と順位の取り違えを確認"
+        ]
+      },
+      {
+        "at": 44.534613,
+        "group": 6,
+        "update": 1,
+        "final": false,
+        "english": "End of test.",
+        "japanese": "",
+        "status": "翻訳中",
+        "flags": []
+      },
+      {
+        "at": 44.640689,
+        "group": 6,
+        "update": 1,
+        "final": false,
+        "english": "End of test.",
+        "japanese": "試験の終わり",
+        "status": "暫定",
+        "flags": []
+      },
+      {
+        "at": 45.147555,
+        "group": 6,
+        "update": 2,
+        "final": true,
+        "english": "End of test.",
+        "japanese": "試験の終わり",
+        "status": "前の暫定訳・更新中",
+        "flags": []
+      },
+      {
+        "at": 45.147646,
+        "group": 6,
+        "update": 2,
+        "final": true,
+        "english": "End of test.",
+        "japanese": "試験の終わり",
+        "status": "原文確定",
+        "flags": []
+      }
+    ]
+  }
+]

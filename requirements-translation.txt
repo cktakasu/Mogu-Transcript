@@ -1,0 +1,4 @@
+-r requirements-nano.txt
+ctranslate2==4.9.4
+sentencepiece==0.2.3
+sacremoses==0.2.0

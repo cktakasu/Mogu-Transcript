@@ -1,13 +1,36 @@
 # Mogu Transcript
 
-**主な利用・配布対象は Windows 11 です。** Teams会議や対面での英会話で、左に英語原文、右に日本語訳を表示し、相手が話している間に要点をつかめる字幕アプリを開発します。
+**利用・配布対象は Windows 11 のみです。** Teams会議や対面での英会話で、左に英語原文、右に日本語訳を表示し、相手が話している間に要点をつかめる字幕アプリを開発します。
 
 Windows と Mac で同じ GitHub リポジトリを使います。Mac は開発と補助検証に使い、製品の動作・性能と配布可否は Windows 11 実機で判断します。
 
-**現在は試作前の評価段階です。** このリポジトリには比較用の模擬音声、正解の要点、画面観測データと試験用ツールが入っています。翻訳アプリ本体とNanoの実測結果はまだありません。
+**Windows 11向けの字幕画面を試作しています。** このリポジトリには比較用の模擬音声、正解の要点、画面観測データと試験用ツールが入っています。Nanoの英語認識と、ローカル英日翻訳を組み合わせた処理を測定できます。Windowsの再生音・マイク入力を試験実装しました。実機確認と翻訳モデルの本採用は未完了です。
+
+[オフライン試験キットの準備・30問の評価・入力設定](docs/offline.md)を参照してください。通常起動では音声を取得しません。音声入力版には[会議字幕のローカル保存](windows/README.md#会議の字幕をテキストで残す)があります。自動保存は初期オフです。
+
+## Windows 11 で字幕を試す
+
+[字幕プレビューの説明](windows/README.md)を参照し、`windows/Start.cmd` を開きます。既存の合成音声試験の記録を読み、原文と訳を時刻順に表示します。通信・録音は行いません。
+
+別の[翻訳試験](docs/translation.md)の記録から確認用データを作成する場合は、以下を実行します。既存ファイルは上書きしません。
+
+```powershell
+python -m tools.captions outputs/windows-parallel.jsonl outputs/preview.json
+powershell.exe -NoProfile -STA -File windows/Preview.ps1 -DataFile outputs/preview.json
+```
 
 ## 資料
 
+- [Qwen3.5 2BとFuguMTの比較・再現方法](docs/qwen35.md)
+
+- [FuguMTの追加試験と金額変換の検証](docs/fugu.md)
+
+- [ローカル翻訳3モデルの採否と測定結果](docs/offline-results.md)
+
+- [逐次認識と英日翻訳の測定手順](docs/translation.md)
+- [英日翻訳の比較結果と残る課題](docs/translation-mac.md)
+- [Nanoの導入と測定手順](docs/nano.md)
+- [Macでの補助測定結果](docs/nano-mac.md)
 - [実装計画と評価基準](docs/plan.md)
 - [SuperInternでの実機試験](docs/live-test.md)
 - [画面観測の時系列](fixtures/SuperIntern_observations.csv)
@@ -23,7 +46,7 @@ Microsoft Zira Desktopで作成した架空の取引に関する合成音声で�
 
 ## 使い方
 
-Python 3.11以上の標準ライブラリだけでデータを検査できます。リポジトリ直下で実行します。
+Python 3.11以上の標準ライブラリだけでデータを検査できます。NumPyがない場合、波形を使うNano用テストはスキップします。リポジトリ直下で実行します。
 
 ```sh
 python -m unittest discover -s tests -v

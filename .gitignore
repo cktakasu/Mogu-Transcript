@@ -9,3 +9,5 @@ models/
 recordings/
 *.log
 *.dmp
+
+/wheelhouse/

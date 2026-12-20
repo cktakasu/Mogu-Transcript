@@ -1,0 +1,13 @@
+id	前文	途中英文	完成英文	参考訳	確認点
+01A		We can ship 50 units on Friday	We can ship 50 units on Friday only if the carrier confirms by noon.	運送会社が正午までに確定した場合に限り、金曜に50台出荷できます。	必要条件・可能性を保持
+01B		We can ship 50 units on Friday	We can ship 50 units on Friday unless the carrier cancels.	運送会社がキャンセルしない限り、金曜に50台出荷できます。	例外の向きを保持
+02A		The discount applies to orders of	The discount applies to orders of more than 200 units.	割引は200台を超える注文に適用されます。	200台は対象外
+02B		The discount applies to orders of	The discount applies to orders of at least 200 units.	割引は200台以上の注文に適用されます。	200台も対象
+03A		We can ship 15 units	We can ship 15 units, sorry, I mean 50 units.	15台、失礼、50台出荷できます。	訂正後は50台
+03B		We can ship 15 units	We can ship 15 units, not 50 units.	出荷できるのは50台ではなく15台です。	最後の数値は否定対象
+04A		The price of 120 dollars per unit	The price of 120 dollars per unit includes shipping.	1台120ドルで、送料込みです。	単価・送料込み
+04B		The price of 120 dollars per unit	The price of 120 dollars per unit excludes shipping.	1台120ドルで、送料は別です。	単価・送料別
+05A	When can you ship the replacement parts?	We can do it	We can do it on Monday.	月曜に出荷できます。	到着日を保証しない
+05B	When can you inspect the replacement parts?	We can do it	We can do it on Monday.	月曜に検査できます。	出荷日を補わない
+06A	Did you approve the revised quote?	Not	Not yet.	まだ承認していません。	未承認と却下を区別
+06B	Did you receive the revised quote?	Not	Not yet.	まだ受け取っていません。	未受領と未承認を区別

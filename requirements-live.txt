@@ -1,0 +1,2 @@
+-r requirements-qwen.txt
+PyAudioWPatch==0.2.12.9 ; sys_platform == "win32"

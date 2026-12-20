@@ -1,0 +1,31 @@
+category	english	key
+数量	Make that 84 cartons, not 48.	48箱を84箱に訂正
+数量	We need 36 pumps in total, including the 4 samples.	試供品4台を含め合計36台
+数量	Reduce the order by 12 units to 68.	12台減らして68台
+数量	There are 9 pallets with 24 boxes each.	9パレットに各24箱
+数量	Reserve at least 75 seats but no more than 90.	75席以上90席以下
+数量	Only 17 of the 70 components passed inspection.	70点のうち合格は17点だけ
+納期	Dispatch is on Tuesday and delivery is on Thursday.	火曜発送、木曜納品
+納期	The revised deadline is Wednesday at noon, Tokyo time.	変更後の期限は東京時間の水曜正午
+納期	We moved the launch from June 18 to June 11.	発売を6月18日から6月11日に前倒し
+納期	Expect the replacement no earlier than Saturday morning.	交換品は早くても土曜朝
+納期	Send the drawings within 3 business days of payment.	入金から3営業日以内に図面を送る
+納期	The last pickup is at midnight on the night of May 8.	最終集荷は5月8日から9日に変わる深夜0時
+価格	The fee is 85 euros per person, including tax.	税込み1人85ユーロ
+価格	The listed price of 3200 yen excludes shipping.	表示価格3200円に送料は含まない
+価格	We charge 0.45 dollars per meter before tax.	税抜き1メートル0.45ドル
+価格	The discount is 12 percent, not 12 dollars.	値引きは12ドルではなく12パーセント
+価格	The deposit is 300 pounds and the balance is 700 pounds.	前金300ポンド、残金700ポンド
+価格	Our monthly rate goes up from 64 to 79 dollars.	月額64ドルから79ドルに値上げ
+否定	We have not approved the revised contract yet.	改訂契約はまだ未承認
+否定	Do not cancel the second shipment.	2回目の出荷を取り消さない
+否定	Neither installation nor maintenance is included.	設置も保守も含まれない
+否定	The warranty covers parts but not labor.	保証は部品のみで工賃は対象外
+否定	You do not have to return the empty containers.	空容器の返却は不要、禁止ではない
+否定	The supplier denied receiving the refund.	供給元は返金を受けたことを否定
+条件	Unless the client signs today, we will suspend production.	本日顧客が署名しなければ生産停止
+条件	Approve payment only after both managers sign.	管理者2名とも署名後に限り支払い承認
+条件	If the batch fails inspection, replace it at no extra charge.	検査不合格なら追加費用なしで交換
+条件	We can waive the fee if you order more than 200 units.	200台超の注文なら手数料免除可能
+条件	Use air freight if the port closes, otherwise use rail.	港閉鎖なら空輸、それ以外は鉄道
+条件	If either certificate expires, stop all deliveries immediately.	どちらか一方でも証明書が失効したら全納品を即停止
