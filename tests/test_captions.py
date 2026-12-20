@@ -4,7 +4,7 @@ import unittest
 from pathlib import Path
 from xml.etree import ElementTree
 
-from tools.captions import Captions, review, scenes, timeline
+from tools.captions import Captions, display_status, review, scenes, timeline
 
 WINDOWS = Path(__file__).resolve().parents[1] / "windows"
 
@@ -93,6 +93,19 @@ class CaptionTests(unittest.TestCase):
             with self.subTest(en=en):
                 self.assertTrue(review(en, bad))
                 self.assertFalse(review(en, good))
+
+    def test_english_ui_and_japanese_settings(self):
+        data = json.loads((WINDOWS / "demo.json").read_text(encoding="utf-8"))
+        for scene in data:
+            self.assertTrue(scene["label"].startswith("Demo"))
+            for row in scene["frames"]:
+                self.assertEqual(row["display_status"], display_status(row["status"], row["flags"]))
+                self.assertNotRegex(row["display_status"], r"[ぁ-龠]")
+        self.assertIn("Check negation of 15", data[0]["frames"][-1]["display_status"])
+        self.assertEqual(display_status("要確認", ["金曜日を確認"]), "Review · Check Friday")
+        ui = ElementTree.parse(WINDOWS / "Preview.xaml")
+        self.assertEqual(ui.find(".//*[@Name='Play']").get("Content"), "Play")
+        self.assertIn("自動保存", ui.find(".//*[@Name='AutoSave']").get("Content"))
 
     def test_demo(self):
         data = json.loads((WINDOWS / "demo.json").read_text(encoding="utf-8"))

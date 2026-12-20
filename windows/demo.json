@@ -1,6 +1,6 @@
 [
   {
-    "label": "数量の訂正",
+    "label": "Demo · Orders",
     "frames": [
       {
         "at": 2.110525,
@@ -10,7 +10,8 @@
         "english": "This is a test of",
         "japanese": "",
         "status": "翻訳中",
-        "flags": []
+        "flags": [],
+        "display_status": "Translating…"
       },
       {
         "at": 2.192198,
@@ -20,7 +21,8 @@
         "english": "This is a test of",
         "japanese": "これはテストの",
         "status": "暫定",
-        "flags": []
+        "flags": [],
+        "display_status": "Draft"
       },
       {
         "at": 2.959531,
@@ -30,7 +32,8 @@
         "english": "This is a test of live captions.",
         "japanese": "これはテストの",
         "status": "前の暫定訳・更新中",
-        "flags": []
+        "flags": [],
+        "display_status": "Previous draft · Updating…"
       },
       {
         "at": 3.11708,
@@ -40,7 +43,8 @@
         "english": "This is a test of live captions.",
         "japanese": "これはライブキャプションのテストです。",
         "status": "暫定",
-        "flags": []
+        "flags": [],
+        "display_status": "Draft"
       },
       {
         "at": 3.660881,
@@ -50,7 +54,8 @@
         "english": "This is a test of live captions.",
         "japanese": "これはライブキャプションのテストです。",
         "status": "前の暫定訳・更新中",
-        "flags": []
+        "flags": [],
+        "display_status": "Previous draft · Updating…"
       },
       {
         "at": 3.660976,
@@ -60,7 +65,8 @@
         "english": "This is a test of live captions.",
         "japanese": "これはライブキャプションのテストです。",
         "status": "原文確定",
-        "flags": []
+        "flags": [],
+        "display_status": ""
       },
       {
         "at": 4.771771,
@@ -70,7 +76,8 @@
         "english": "We can ship fifth.",
         "japanese": "",
         "status": "翻訳中",
-        "flags": []
+        "flags": [],
+        "display_status": "Translating…"
       },
       {
         "at": 4.928484,
@@ -83,7 +90,8 @@
         "flags": [
           "出荷の意味を確認",
           "出荷と船の取り違えを確認"
-        ]
+        ],
+        "display_status": "Draft · Review · Check shipment wording · Check shipping vs. vessel"
       },
       {
         "at": 5.598756,
@@ -93,7 +101,8 @@
         "english": "We can ship 15 units on.",
         "japanese": "",
         "status": "翻訳中",
-        "flags": []
+        "flags": [],
+        "display_status": "Translating…"
       },
       {
         "at": 5.719299,
@@ -103,7 +112,8 @@
         "english": "We can ship 15 units on.",
         "japanese": "15台を送ることができる。",
         "status": "暫定",
-        "flags": []
+        "flags": [],
+        "display_status": "Draft"
       },
       {
         "at": 6.796496,
@@ -113,7 +123,8 @@
         "english": "We can ship 15 units on Friday.",
         "japanese": "15台を送ることができる。",
         "status": "前の暫定訳・更新中",
-        "flags": []
+        "flags": [],
+        "display_status": "Previous draft · Updating…"
       },
       {
         "at": 6.990369,
@@ -125,7 +136,8 @@
         "status": "要確認",
         "flags": [
           "出荷と船の取り違えを確認"
-        ]
+        ],
+        "display_status": "Review · Check shipping vs. vessel"
       },
       {
         "at": 9.132879,
@@ -135,7 +147,8 @@
         "english": "Sorry, I meant 50.",
         "japanese": "",
         "status": "翻訳中",
-        "flags": []
+        "flags": [],
+        "display_status": "Translating…"
       },
       {
         "at": 9.298175,
@@ -145,7 +158,8 @@
         "english": "Sorry, I meant 50.",
         "japanese": "申し訳ありませんが、50を意味します。",
         "status": "暫定",
-        "flags": []
+        "flags": [],
+        "display_status": "Draft"
       },
       {
         "at": 10.835483,
@@ -155,7 +169,8 @@
         "english": "Sorry, I meant 50 units, not 15.",
         "japanese": "申し訳ありませんが、50を意味します。",
         "status": "前の暫定訳・更新中",
-        "flags": []
+        "flags": [],
+        "display_status": "Previous draft · Updating…"
       },
       {
         "at": 11.07729,
@@ -167,7 +182,8 @@
         "status": "暫定・要確認",
         "flags": [
           "15の否定を確認"
-        ]
+        ],
+        "display_status": "Draft · Review · Check negation of 15"
       },
       {
         "at": 11.592259,
@@ -179,7 +195,8 @@
         "status": "前の暫定訳・更新中",
         "flags": [
           "15の否定を確認"
-        ]
+        ],
+        "display_status": "Previous draft · Updating… · Check negation of 15"
       },
       {
         "at": 11.592369,
@@ -191,12 +208,13 @@
         "status": "要確認",
         "flags": [
           "15の否定を確認"
-        ]
+        ],
+        "display_status": "Review · Check negation of 15"
       }
     ]
   },
   {
-    "label": "短文",
+    "label": "Demo · Delivery",
     "frames": [
       {
         "at": 2.10115,
@@ -206,7 +224,8 @@
         "english": "This is a test of",
         "japanese": "",
         "status": "翻訳中",
-        "flags": []
+        "flags": [],
+        "display_status": "Translating…"
       },
       {
         "at": 2.181896,
@@ -216,7 +235,8 @@
         "english": "This is a test of",
         "japanese": "これはテストの",
         "status": "暫定",
-        "flags": []
+        "flags": [],
+        "display_status": "Draft"
       },
       {
         "at": 2.962904,
@@ -226,7 +246,8 @@
         "english": "This is a test of live captions.",
         "japanese": "これはテストの",
         "status": "前の暫定訳・更新中",
-        "flags": []
+        "flags": [],
+        "display_status": "Previous draft · Updating…"
       },
       {
         "at": 3.133632,
@@ -236,7 +257,8 @@
         "english": "This is a test of live captions.",
         "japanese": "これはライブキャプションのテストです。",
         "status": "暫定",
-        "flags": []
+        "flags": [],
+        "display_status": "Draft"
       },
       {
         "at": 3.6556,
@@ -246,7 +268,8 @@
         "english": "This is a test of live captions.",
         "japanese": "これはライブキャプションのテストです。",
         "status": "前の暫定訳・更新中",
-        "flags": []
+        "flags": [],
+        "display_status": "Previous draft · Updating…"
       },
       {
         "at": 3.65568,
@@ -256,7 +279,8 @@
         "english": "This is a test of live captions.",
         "japanese": "これはライブキャプションのテストです。",
         "status": "原文確定",
-        "flags": []
+        "flags": [],
+        "display_status": ""
       },
       {
         "at": 4.746027,
@@ -266,7 +290,8 @@
         "english": "We can ship fifth.",
         "japanese": "",
         "status": "翻訳中",
-        "flags": []
+        "flags": [],
+        "display_status": "Translating…"
       },
       {
         "at": 4.904836,
@@ -279,7 +304,8 @@
         "flags": [
           "出荷の意味を確認",
           "出荷と船の取り違えを確認"
-        ]
+        ],
+        "display_status": "Draft · Review · Check shipment wording · Check shipping vs. vessel"
       },
       {
         "at": 5.595735,
@@ -289,7 +315,8 @@
         "english": "We can ship 15 units on.",
         "japanese": "",
         "status": "翻訳中",
-        "flags": []
+        "flags": [],
+        "display_status": "Translating…"
       },
       {
         "at": 5.716237,
@@ -299,7 +326,8 @@
         "english": "We can ship 15 units on.",
         "japanese": "15台を送ることができる。",
         "status": "暫定",
-        "flags": []
+        "flags": [],
+        "display_status": "Draft"
       },
       {
         "at": 6.797808,
@@ -309,7 +337,8 @@
         "english": "We can ship 15 units on Friday.",
         "japanese": "15台を送ることができる。",
         "status": "前の暫定訳・更新中",
-        "flags": []
+        "flags": [],
+        "display_status": "Previous draft · Updating…"
       },
       {
         "at": 6.991491,
@@ -321,7 +350,8 @@
         "status": "要確認",
         "flags": [
           "出荷と船の取り違えを確認"
-        ]
+        ],
+        "display_status": "Review · Check shipping vs. vessel"
       },
       {
         "at": 9.149158,
@@ -331,7 +361,8 @@
         "english": "Sorry, I meant 50.",
         "japanese": "",
         "status": "翻訳中",
-        "flags": []
+        "flags": [],
+        "display_status": "Translating…"
       },
       {
         "at": 9.33839,
@@ -341,7 +372,8 @@
         "english": "Sorry, I meant 50.",
         "japanese": "申し訳ありませんが、50を意味します。",
         "status": "暫定",
-        "flags": []
+        "flags": [],
+        "display_status": "Draft"
       },
       {
         "at": 10.840941,
@@ -351,7 +383,8 @@
         "english": "Sorry, I meant 50 units, not 15.",
         "japanese": "申し訳ありませんが、50を意味します。",
         "status": "前の暫定訳・更新中",
-        "flags": []
+        "flags": [],
+        "display_status": "Previous draft · Updating…"
       },
       {
         "at": 11.099219,
@@ -363,7 +396,8 @@
         "status": "暫定・要確認",
         "flags": [
           "15の否定を確認"
-        ]
+        ],
+        "display_status": "Draft · Review · Check negation of 15"
       },
       {
         "at": 11.582427,
@@ -375,7 +409,8 @@
         "status": "前の暫定訳・更新中",
         "flags": [
           "15の否定を確認"
-        ]
+        ],
+        "display_status": "Previous draft · Updating… · Check negation of 15"
       },
       {
         "at": 11.582514,
@@ -387,7 +422,8 @@
         "status": "要確認",
         "flags": [
           "15の否定を確認"
-        ]
+        ],
+        "display_status": "Review · Check negation of 15"
       },
       {
         "at": 13.124889,
@@ -397,7 +433,8 @@
         "english": "Friday is the",
         "japanese": "",
         "status": "翻訳中",
-        "flags": []
+        "flags": [],
+        "display_status": "Translating…"
       },
       {
         "at": 13.217976,
@@ -407,7 +444,8 @@
         "english": "Friday is the",
         "japanese": "金曜日は、",
         "status": "暫定",
-        "flags": []
+        "flags": [],
+        "display_status": "Draft"
       },
       {
         "at": 14.002501,
@@ -417,7 +455,8 @@
         "english": "Friday is the shipping date.",
         "japanese": "金曜日は、",
         "status": "前の暫定訳・更新中",
-        "flags": []
+        "flags": [],
+        "display_status": "Previous draft · Updating…"
       },
       {
         "at": 14.159703,
@@ -429,7 +468,8 @@
         "status": "暫定・要確認",
         "flags": [
           "出荷の意味を確認"
-        ]
+        ],
+        "display_status": "Draft · Review · Check shipment wording"
       },
       {
         "at": 14.883057,
@@ -441,7 +481,8 @@
         "status": "前の暫定訳・更新中",
         "flags": [
           "出荷の意味を確認"
-        ]
+        ],
+        "display_status": "Previous draft · Updating… · Check shipment wording"
       },
       {
         "at": 15.089684,
@@ -453,7 +494,8 @@
         "status": "暫定・要確認",
         "flags": [
           "出荷の意味を確認"
-        ]
+        ],
+        "display_status": "Draft · Review · Check shipment wording"
       },
       {
         "at": 15.715596,
@@ -465,7 +507,8 @@
         "status": "前の暫定訳・更新中",
         "flags": [
           "出荷の意味を確認"
-        ]
+        ],
+        "display_status": "Previous draft · Updating… · Check shipment wording"
       },
       {
         "at": 15.947383,
@@ -477,7 +520,8 @@
         "status": "暫定・要確認",
         "flags": [
           "出荷の意味を確認"
-        ]
+        ],
+        "display_status": "Draft · Review · Check shipment wording"
       },
       {
         "at": 16.19434,
@@ -489,7 +533,8 @@
         "status": "前の暫定訳・更新中",
         "flags": [
           "出荷の意味を確認"
-        ]
+        ],
+        "display_status": "Previous draft · Updating… · Check shipment wording"
       },
       {
         "at": 16.194435,
@@ -501,7 +546,8 @@
         "status": "要確認",
         "flags": [
           "出荷の意味を確認"
-        ]
+        ],
+        "display_status": "Review · Check shipment wording"
       },
       {
         "at": 17.213229,
@@ -511,7 +557,8 @@
         "english": "The goods will not.",
         "japanese": "",
         "status": "翻訳中",
-        "flags": []
+        "flags": [],
+        "display_status": "Translating…"
       },
       {
         "at": 17.320005,
@@ -521,7 +568,8 @@
         "english": "The goods will not.",
         "japanese": "商品は行かない。",
         "status": "暫定",
-        "flags": []
+        "flags": [],
+        "display_status": "Draft"
       },
       {
         "at": 18.091147,
@@ -531,7 +579,8 @@
         "english": "The goods will not arrive until Monday.",
         "japanese": "商品は行かない。",
         "status": "前の暫定訳・更新中",
-        "flags": []
+        "flags": [],
+        "display_status": "Previous draft · Updating…"
       },
       {
         "at": 18.24748,
@@ -541,7 +590,8 @@
         "english": "The goods will not arrive until Monday.",
         "japanese": "商品は月曜日まで届かない。",
         "status": "暫定",
-        "flags": []
+        "flags": [],
+        "display_status": "Draft"
       },
       {
         "at": 19.010614,
@@ -551,7 +601,8 @@
         "english": "The goods will not arrive until Monday.",
         "japanese": "商品は月曜日まで届かない。",
         "status": "前の暫定訳・更新中",
-        "flags": []
+        "flags": [],
+        "display_status": "Previous draft · Updating…"
       },
       {
         "at": 19.010706,
@@ -561,7 +612,8 @@
         "english": "The goods will not arrive until Monday.",
         "japanese": "商品は月曜日まで届かない。",
         "status": "原文確定",
-        "flags": []
+        "flags": [],
+        "display_status": ""
       },
       {
         "at": 20.362049,
@@ -571,7 +623,8 @@
         "english": "If the order is a",
         "japanese": "",
         "status": "翻訳中",
-        "flags": []
+        "flags": [],
+        "display_status": "Translating…"
       },
       {
         "at": 20.485341,
@@ -581,7 +634,8 @@
         "english": "If the order is a",
         "japanese": "命令が一つなら",
         "status": "暫定",
-        "flags": []
+        "flags": [],
+        "display_status": "Draft"
       },
       {
         "at": 21.235218,
@@ -591,7 +645,8 @@
         "english": "If the order is approved by noon.",
         "japanese": "",
         "status": "翻訳中",
-        "flags": []
+        "flags": [],
+        "display_status": "Translating…"
       },
       {
         "at": 21.392401,
@@ -603,7 +658,8 @@
         "status": "暫定・要確認",
         "flags": [
           "正午の条件を確認"
-        ]
+        ],
+        "display_status": "Draft · Review · Check the noon deadline"
       },
       {
         "at": 22.06273,
@@ -615,7 +671,8 @@
         "status": "前の暫定訳・更新中",
         "flags": [
           "正午の条件を確認"
-        ]
+        ],
+        "display_status": "Previous draft · Updating… · Check the noon deadline"
       },
       {
         "at": 22.232373,
@@ -627,7 +684,8 @@
         "status": "暫定・要確認",
         "flags": [
           "正午の条件を確認"
-        ]
+        ],
+        "display_status": "Draft · Review · Check the noon deadline"
       },
       {
         "at": 22.950514,
@@ -639,7 +697,8 @@
         "status": "前の暫定訳・更新中",
         "flags": [
           "正午の条件を確認"
-        ]
+        ],
+        "display_status": "Previous draft · Updating… · Check the noon deadline"
       },
       {
         "at": 23.232126,
@@ -651,7 +710,8 @@
         "status": "暫定・要確認",
         "flags": [
           "正午の条件を確認"
-        ]
+        ],
+        "display_status": "Draft · Review · Check the noon deadline"
       },
       {
         "at": 23.767313,
@@ -663,7 +723,8 @@
         "status": "前の暫定訳・更新中",
         "flags": [
           "正午の条件を確認"
-        ]
+        ],
+        "display_status": "Previous draft · Updating… · Check the noon deadline"
       },
       {
         "at": 24.050856,
@@ -675,7 +736,8 @@
         "status": "暫定・要確認",
         "flags": [
           "正午の条件を確認"
-        ]
+        ],
+        "display_status": "Draft · Review · Check the noon deadline"
       },
       {
         "at": 24.561313,
@@ -685,7 +747,8 @@
         "english": "If the order is approved by noon, we can keep the price at $120.",
         "japanese": "",
         "status": "翻訳中",
-        "flags": []
+        "flags": [],
+        "display_status": "Translating…"
       },
       {
         "at": 24.905601,
@@ -697,7 +760,8 @@
         "status": "暫定・要確認",
         "flags": [
           "正午の条件を確認"
-        ]
+        ],
+        "display_status": "Draft · Review · Check the noon deadline"
       },
       {
         "at": 25.749343,
@@ -709,7 +773,8 @@
         "status": "前の暫定訳・更新中",
         "flags": [
           "正午の条件を確認"
-        ]
+        ],
+        "display_status": "Previous draft · Updating… · Check the noon deadline"
       },
       {
         "at": 26.157245,
@@ -721,7 +786,8 @@
         "status": "要確認",
         "flags": [
           "正午の条件を確認"
-        ]
+        ],
+        "display_status": "Review · Check the noon deadline"
       },
       {
         "at": 26.782115,
@@ -731,7 +797,8 @@
         "english": "Otherwise.",
         "japanese": "",
         "status": "翻訳中",
-        "flags": []
+        "flags": [],
+        "display_status": "Translating…"
       },
       {
         "at": 26.864085,
@@ -741,7 +808,8 @@
         "english": "Otherwise.",
         "japanese": "別に。",
         "status": "暫定",
-        "flags": []
+        "flags": [],
+        "display_status": "Draft"
       },
       {
         "at": 27.712419,
@@ -751,7 +819,8 @@
         "english": "Otherwise, we will need to...",
         "japanese": "別に。",
         "status": "前の暫定訳・更新中",
-        "flags": []
+        "flags": [],
+        "display_status": "Previous draft · Updating…"
       },
       {
         "at": 27.870508,
@@ -761,7 +830,8 @@
         "english": "Otherwise, we will need to...",
         "japanese": "そうでなければ、私たちは必要になるでしょう...",
         "status": "暫定",
-        "flags": []
+        "flags": [],
+        "display_status": "Draft"
       },
       {
         "at": 28.540217,
@@ -771,7 +841,8 @@
         "english": "Otherwise, we will need to send a new quote.",
         "japanese": "そうでなければ、私たちは必要になるでしょう...",
         "status": "前の暫定訳・更新中",
-        "flags": []
+        "flags": [],
+        "display_status": "Previous draft · Updating…"
       },
       {
         "at": 28.7604,
@@ -781,7 +852,8 @@
         "english": "Otherwise, we will need to send a new quote.",
         "japanese": "もしそうでなければ、新たな引用を送る必要があります。",
         "status": "暫定",
-        "flags": []
+        "flags": [],
+        "display_status": "Draft"
       },
       {
         "at": 29.69048,
@@ -791,7 +863,8 @@
         "english": "Otherwise, we will need to send a new quotation.",
         "japanese": "",
         "status": "翻訳中",
-        "flags": []
+        "flags": [],
+        "display_status": "Translating…"
       },
       {
         "at": 29.872439,
@@ -803,7 +876,8 @@
         "status": "要確認",
         "flags": [
           "見積もりを確認"
-        ]
+        ],
+        "display_status": "Review · Check the quote"
       },
       {
         "at": 30.951933,
@@ -813,7 +887,8 @@
         "english": "To confirm.",
         "japanese": "",
         "status": "翻訳中",
-        "flags": []
+        "flags": [],
+        "display_status": "Translating…"
       },
       {
         "at": 31.033589,
@@ -823,7 +898,8 @@
         "english": "To confirm.",
         "japanese": "確認する。",
         "status": "暫定",
-        "flags": []
+        "flags": [],
+        "display_status": "Draft"
       },
       {
         "at": 31.785473,
@@ -833,7 +909,8 @@
         "english": "To confirm, the final",
         "japanese": "確認する。",
         "status": "前の暫定訳・更新中",
-        "flags": []
+        "flags": [],
+        "display_status": "Previous draft · Updating…"
       },
       {
         "at": 31.889623,
@@ -843,7 +920,8 @@
         "english": "To confirm, the final",
         "japanese": "確認するには、最終",
         "status": "暫定",
-        "flags": []
+        "flags": [],
+        "display_status": "Draft"
       },
       {
         "at": 32.654186,
@@ -853,7 +931,8 @@
         "english": "To confirm, the final quantity is",
         "japanese": "確認するには、最終",
         "status": "前の暫定訳・更新中",
-        "flags": []
+        "flags": [],
+        "display_status": "Previous draft · Updating…"
       },
       {
         "at": 32.809909,
@@ -863,7 +942,8 @@
         "english": "To confirm, the final quantity is",
         "japanese": "最終的な量は、確認するために、",
         "status": "暫定",
-        "flags": []
+        "flags": [],
+        "display_status": "Draft"
       },
       {
         "at": 33.507295,
@@ -873,7 +953,8 @@
         "english": "To confirm, the final quantity is 50 units.",
         "japanese": "最終的な量は、確認するために、",
         "status": "前の暫定訳・更新中",
-        "flags": []
+        "flags": [],
+        "display_status": "Previous draft · Updating…"
       },
       {
         "at": 33.666294,
@@ -883,7 +964,8 @@
         "english": "To confirm, the final quantity is 50 units.",
         "japanese": "最終回数は50単位です。",
         "status": "暫定",
-        "flags": []
+        "flags": [],
+        "display_status": "Draft"
       },
       {
         "at": 34.323926,
@@ -893,7 +975,8 @@
         "english": "To confirm, the final quantity is 50 units, and the goods",
         "japanese": "最終回数は50単位です。",
         "status": "前の暫定訳・更新中",
-        "flags": []
+        "flags": [],
+        "display_status": "Previous draft · Updating…"
       },
       {
         "at": 34.51929,
@@ -903,7 +986,8 @@
         "english": "To confirm, the final quantity is 50 units, and the goods",
         "japanese": "最終回数は50台、商品は50台。",
         "status": "暫定",
-        "flags": []
+        "flags": [],
+        "display_status": "Draft"
       },
       {
         "at": 35.180271,
@@ -913,7 +997,8 @@
         "english": "To confirm, the final quantity is 50 units, and the goods will arrive on.",
         "japanese": "最終回数は50台、商品は50台。",
         "status": "前の暫定訳・更新中",
-        "flags": []
+        "flags": [],
+        "display_status": "Previous draft · Updating…"
       },
       {
         "at": 35.462756,
@@ -923,7 +1008,8 @@
         "english": "To confirm, the final quantity is 50 units, and the goods will arrive on.",
         "japanese": "確認するには、最終量は50ユニットで、商品は到着します。",
         "status": "暫定",
-        "flags": []
+        "flags": [],
+        "display_status": "Draft"
       },
       {
         "at": 36.224422,
@@ -933,7 +1019,8 @@
         "english": "To confirm, the final quantity is 50 units, and the goods will arrive on Monday.",
         "japanese": "確認するには、最終量は50ユニットで、商品は到着します。",
         "status": "前の暫定訳・更新中",
-        "flags": []
+        "flags": [],
+        "display_status": "Previous draft · Updating…"
       },
       {
         "at": 36.545865,
@@ -943,7 +1030,8 @@
         "english": "To confirm, the final quantity is 50 units, and the goods will arrive on Monday.",
         "japanese": "確認するには、最終量は50ユニットで、商品は月曜日に到着します。",
         "status": "原文確定",
-        "flags": []
+        "flags": [],
+        "display_status": ""
       },
       {
         "at": 37.138258,
@@ -953,7 +1041,8 @@
         "english": "End of test.",
         "japanese": "",
         "status": "翻訳中",
-        "flags": []
+        "flags": [],
+        "display_status": "Translating…"
       },
       {
         "at": 37.244406,
@@ -963,7 +1052,8 @@
         "english": "End of test.",
         "japanese": "試験の終わり",
         "status": "暫定",
-        "flags": []
+        "flags": [],
+        "display_status": "Draft"
       },
       {
         "at": 37.752086,
@@ -973,7 +1063,8 @@
         "english": "End of test.",
         "japanese": "試験の終わり",
         "status": "前の暫定訳・更新中",
-        "flags": []
+        "flags": [],
+        "display_status": "Previous draft · Updating…"
       },
       {
         "at": 37.75217,
@@ -983,12 +1074,13 @@
         "english": "End of test.",
         "japanese": "試験の終わり",
         "status": "原文確定",
-        "flags": []
+        "flags": [],
+        "display_status": ""
       }
     ]
   },
   {
-    "label": "長文と条件",
+    "label": "Demo · Terms",
     "frames": [
       {
         "at": 2.091235,
@@ -998,7 +1090,8 @@
         "english": "This is the second.",
         "japanese": "",
         "status": "翻訳中",
-        "flags": []
+        "flags": [],
+        "display_status": "Translating…"
       },
       {
         "at": 2.224201,
@@ -1008,7 +1101,8 @@
         "english": "This is the second.",
         "japanese": "これが2番目です。",
         "status": "暫定",
-        "flags": []
+        "flags": [],
+        "display_status": "Draft"
       },
       {
         "at": 2.938551,
@@ -1018,7 +1112,8 @@
         "english": "This is the second live caption.",
         "japanese": "これが2番目です。",
         "status": "前の暫定訳・更新中",
-        "flags": []
+        "flags": [],
+        "display_status": "Previous draft · Updating…"
       },
       {
         "at": 3.119907,
@@ -1028,7 +1123,8 @@
         "english": "This is the second live caption.",
         "japanese": "こちらが2番目のライブタイトルです。",
         "status": "暫定",
-        "flags": []
+        "flags": [],
+        "display_status": "Draft"
       },
       {
         "at": 4.00536,
@@ -1038,7 +1134,8 @@
         "english": "This is the second live caption test.",
         "japanese": "こちらが2番目のライブタイトルです。",
         "status": "前の暫定訳・更新中",
-        "flags": []
+        "flags": [],
+        "display_status": "Previous draft · Updating…"
       },
       {
         "at": 4.202765,
@@ -1048,7 +1145,8 @@
         "english": "This is the second live caption test.",
         "japanese": "これが2回目のライブタイトルテストです。",
         "status": "原文確定",
-        "flags": []
+        "flags": [],
+        "display_status": ""
       },
       {
         "at": 5.163049,
@@ -1058,7 +1156,8 @@
         "english": "We can ship fifth.",
         "japanese": "",
         "status": "翻訳中",
-        "flags": []
+        "flags": [],
+        "display_status": "Translating…"
       },
       {
         "at": 5.320151,
@@ -1071,7 +1170,8 @@
         "flags": [
           "出荷の意味を確認",
           "出荷と船の取り違えを確認"
-        ]
+        ],
+        "display_status": "Draft · Review · Check shipment wording · Check shipping vs. vessel"
       },
       {
         "at": 5.997583,
@@ -1081,7 +1181,8 @@
         "english": "We can ship 50 units on.",
         "japanese": "",
         "status": "翻訳中",
-        "flags": []
+        "flags": [],
+        "display_status": "Translating…"
       },
       {
         "at": 6.118824,
@@ -1091,7 +1192,8 @@
         "english": "We can ship 50 units on.",
         "japanese": "50台を送ることができる。",
         "status": "暫定",
-        "flags": []
+        "flags": [],
+        "display_status": "Draft"
       },
       {
         "at": 6.852381,
@@ -1101,7 +1203,8 @@
         "english": "We can ship 50 units on Friday if the",
         "japanese": "50台を送ることができる。",
         "status": "前の暫定訳・更新中",
-        "flags": []
+        "flags": [],
+        "display_status": "Previous draft · Updating…"
       },
       {
         "at": 7.029338,
@@ -1111,7 +1214,8 @@
         "english": "We can ship 50 units on Friday if the",
         "japanese": "金曜日に50台を送り込む場合",
         "status": "暫定",
-        "flags": []
+        "flags": [],
+        "display_status": "Draft"
       },
       {
         "at": 7.742275,
@@ -1121,7 +1225,8 @@
         "english": "We can ship 50 units on Friday if the carrier confirms.",
         "japanese": "金曜日に50台を送り込む場合",
         "status": "前の暫定訳・更新中",
-        "flags": []
+        "flags": [],
+        "display_status": "Previous draft · Updating…"
       },
       {
         "at": 8.063226,
@@ -1133,7 +1238,8 @@
         "status": "暫定・要確認",
         "flags": [
           "出荷の意味を確認"
-        ]
+        ],
+        "display_status": "Draft · Review · Check shipment wording"
       },
       {
         "at": 8.564186,
@@ -1145,7 +1251,8 @@
         "status": "前の暫定訳・更新中",
         "flags": [
           "出荷の意味を確認"
-        ]
+        ],
+        "display_status": "Previous draft · Updating… · Check shipment wording"
       },
       {
         "at": 8.940256,
@@ -1157,7 +1264,8 @@
         "status": "暫定・要確認",
         "flags": [
           "出荷の意味を確認"
-        ]
+        ],
+        "display_status": "Draft · Review · Check shipment wording"
       },
       {
         "at": 9.435999,
@@ -1167,7 +1275,8 @@
         "english": "We can ship 50 units on Friday if the carrier confirms the booking by noon on Thursday.",
         "japanese": "",
         "status": "翻訳中",
-        "flags": []
+        "flags": [],
+        "display_status": "Translating…"
       },
       {
         "at": 9.824887,
@@ -1179,7 +1288,8 @@
         "status": "暫定・要確認",
         "flags": [
           "正午の条件を確認"
-        ]
+        ],
+        "display_status": "Draft · Review · Check the noon deadline"
       },
       {
         "at": 10.313474,
@@ -1191,7 +1301,8 @@
         "status": "前の暫定訳・更新中",
         "flags": [
           "正午の条件を確認"
-        ]
+        ],
+        "display_status": "Previous draft · Updating… · Check the noon deadline"
       },
       {
         "at": 10.740346,
@@ -1203,7 +1314,8 @@
         "status": "暫定・要確認",
         "flags": [
           "正午の条件を確認"
-        ]
+        ],
+        "display_status": "Draft · Review · Check the noon deadline"
       },
       {
         "at": 11.214423,
@@ -1215,7 +1327,8 @@
         "status": "前の暫定訳・更新中",
         "flags": [
           "正午の条件を確認"
-        ]
+        ],
+        "display_status": "Previous draft · Updating… · Check the noon deadline"
       },
       {
         "at": 11.734321,
@@ -1227,7 +1340,8 @@
         "status": "暫定・要確認",
         "flags": [
           "正午の条件を確認"
-        ]
+        ],
+        "display_status": "Draft · Review · Check the noon deadline"
       },
       {
         "at": 12.059743,
@@ -1239,7 +1353,8 @@
         "status": "前の暫定訳・更新中",
         "flags": [
           "正午の条件を確認"
-        ]
+        ],
+        "display_status": "Previous draft · Updating… · Check the noon deadline"
       },
       {
         "at": 12.630939,
@@ -1251,7 +1366,8 @@
         "status": "暫定・要確認",
         "flags": [
           "正午の条件を確認"
-        ]
+        ],
+        "display_status": "Draft · Review · Check the noon deadline"
       },
       {
         "at": 12.886937,
@@ -1263,7 +1379,8 @@
         "status": "前の暫定訳・更新中",
         "flags": [
           "正午の条件を確認"
-        ]
+        ],
+        "display_status": "Previous draft · Updating… · Check the noon deadline"
       },
       {
         "at": 13.501895,
@@ -1275,7 +1392,8 @@
         "status": "暫定・要確認",
         "flags": [
           "正午の条件を確認"
-        ]
+        ],
+        "display_status": "Draft · Review · Check the noon deadline"
       },
       {
         "at": 13.786563,
@@ -1287,7 +1405,8 @@
         "status": "前の暫定訳・更新中",
         "flags": [
           "正午の条件を確認"
-        ]
+        ],
+        "display_status": "Previous draft · Updating… · Check the noon deadline"
       },
       {
         "at": 14.447283,
@@ -1299,7 +1418,8 @@
         "status": "暫定・要確認",
         "flags": [
           "正午の条件を確認"
-        ]
+        ],
+        "display_status": "Draft · Review · Check the noon deadline"
       },
       {
         "at": 14.557532,
@@ -1311,7 +1431,8 @@
         "status": "前の暫定訳・更新中",
         "flags": [
           "正午の条件を確認"
-        ]
+        ],
+        "display_status": "Previous draft · Updating… · Check the noon deadline"
       },
       {
         "at": 15.289843,
@@ -1323,7 +1444,8 @@
         "status": "暫定・要確認",
         "flags": [
           "正午の条件を確認"
-        ]
+        ],
+        "display_status": "Draft · Review · Check the noon deadline"
       },
       {
         "at": 15.328681,
@@ -1335,7 +1457,8 @@
         "status": "前の暫定訳・更新中",
         "flags": [
           "正午の条件を確認"
-        ]
+        ],
+        "display_status": "Previous draft · Updating… · Check the noon deadline"
       },
       {
         "at": 16.046909,
@@ -1347,7 +1470,8 @@
         "status": "前の暫定訳・更新中",
         "flags": [
           "正午の条件を確認"
-        ]
+        ],
+        "display_status": "Previous draft · Updating… · Check the noon deadline"
       },
       {
         "at": 16.093671,
@@ -1359,7 +1483,8 @@
         "status": "要確認",
         "flags": [
           "正午の条件を確認"
-        ]
+        ],
+        "display_status": "Review · Check the noon deadline"
       },
       {
         "at": 16.837476,
@@ -1369,7 +1494,8 @@
         "english": "The price is one.",
         "japanese": "",
         "status": "翻訳中",
-        "flags": []
+        "flags": [],
+        "display_status": "Translating…"
       },
       {
         "at": 16.944164,
@@ -1379,7 +1505,8 @@
         "english": "The price is one.",
         "japanese": "価格は1つ。",
         "status": "暫定",
-        "flags": []
+        "flags": [],
+        "display_status": "Draft"
       },
       {
         "at": 17.675765,
@@ -1389,7 +1516,8 @@
         "english": "The price is 120.",
         "japanese": "",
         "status": "翻訳中",
-        "flags": []
+        "flags": [],
+        "display_status": "Translating…"
       },
       {
         "at": 17.782107,
@@ -1399,7 +1527,8 @@
         "english": "The price is 120.",
         "japanese": "値段は120。",
         "status": "暫定",
-        "flags": []
+        "flags": [],
+        "display_status": "Draft"
       },
       {
         "at": 18.531493,
@@ -1409,7 +1538,8 @@
         "english": "The price is $120 per year.",
         "japanese": "",
         "status": "翻訳中",
-        "flags": []
+        "flags": [],
+        "display_status": "Translating…"
       },
       {
         "at": 18.663467,
@@ -1419,7 +1549,8 @@
         "english": "The price is $120 per year.",
         "japanese": "価格は年間120ドル。",
         "status": "暫定",
-        "flags": []
+        "flags": [],
+        "display_status": "Draft"
       },
       {
         "at": 19.378202,
@@ -1429,7 +1560,8 @@
         "english": "The price is $120 per unit before tax.",
         "japanese": "",
         "status": "翻訳中",
-        "flags": []
+        "flags": [],
+        "display_status": "Translating…"
       },
       {
         "at": 19.532149,
@@ -1441,7 +1573,8 @@
         "status": "暫定・要確認",
         "flags": [
           "単価を確認"
-        ]
+        ],
+        "display_status": "Draft · Review · Check unit price"
       },
       {
         "at": 20.234745,
@@ -1453,7 +1586,8 @@
         "status": "前の暫定訳・更新中",
         "flags": [
           "単価を確認"
-        ]
+        ],
+        "display_status": "Previous draft · Updating… · Check unit price"
       },
       {
         "at": 20.234828,
@@ -1465,7 +1599,8 @@
         "status": "要確認",
         "flags": [
           "単価を確認"
-        ]
+        ],
+        "display_status": "Review · Check unit price"
       },
       {
         "at": 21.672004,
@@ -1475,7 +1610,8 @@
         "english": "If the inspection",
         "japanese": "",
         "status": "翻訳中",
-        "flags": []
+        "flags": [],
+        "display_status": "Translating…"
       },
       {
         "at": 21.765225,
@@ -1485,7 +1621,8 @@
         "english": "If the inspection",
         "japanese": "もし検査が",
         "status": "暫定",
-        "flags": []
+        "flags": [],
+        "display_status": "Draft"
       },
       {
         "at": 22.516218,
@@ -1495,7 +1632,8 @@
         "english": "If the inspection takes longer than",
         "japanese": "もし検査が",
         "status": "前の暫定訳・更新中",
-        "flags": []
+        "flags": [],
+        "display_status": "Previous draft · Updating…"
       },
       {
         "at": 22.635265,
@@ -1505,7 +1643,8 @@
         "english": "If the inspection takes longer than",
         "japanese": "検査が長くなる場合",
         "status": "暫定",
-        "flags": []
+        "flags": [],
+        "display_status": "Draft"
       },
       {
         "at": 23.39034,
@@ -1515,7 +1654,8 @@
         "english": "If the inspection takes longer than expected and the",
         "japanese": "検査が長くなる場合",
         "status": "前の暫定訳・更新中",
-        "flags": []
+        "flags": [],
+        "display_status": "Previous draft · Updating…"
       },
       {
         "at": 23.594062,
@@ -1525,7 +1665,8 @@
         "english": "If the inspection takes longer than expected and the",
         "japanese": "検査が予想以上に長く続く場合、",
         "status": "暫定",
-        "flags": []
+        "flags": [],
+        "display_status": "Draft"
       },
       {
         "at": 24.259369,
@@ -1535,7 +1676,8 @@
         "english": "If the inspection takes longer than expected and the warehouse cannot",
         "japanese": "検査が予想以上に長く続く場合、",
         "status": "前の暫定訳・更新中",
-        "flags": []
+        "flags": [],
+        "display_status": "Previous draft · Updating…"
       },
       {
         "at": 24.502615,
@@ -1545,7 +1687,8 @@
         "english": "If the inspection takes longer than expected and the warehouse cannot",
         "japanese": "検査が予想以上に長く、倉庫が利用できない場合",
         "status": "暫定",
-        "flags": []
+        "flags": [],
+        "display_status": "Draft"
       },
       {
         "at": 25.0764,
@@ -1555,7 +1698,8 @@
         "english": "If the inspection takes longer than expected and the warehouse cannot release the goods,",
         "japanese": "検査が予想以上に長く、倉庫が利用できない場合",
         "status": "前の暫定訳・更新中",
-        "flags": []
+        "flags": [],
+        "display_status": "Previous draft · Updating…"
       },
       {
         "at": 25.371523,
@@ -1565,7 +1709,8 @@
         "english": "If the inspection takes longer than expected and the warehouse cannot release the goods,",
         "japanese": "検査が予想以上に長く、倉庫が商品を解放できない場合、",
         "status": "暫定",
-        "flags": []
+        "flags": [],
+        "display_status": "Draft"
       },
       {
         "at": 25.917604,
@@ -1575,7 +1720,8 @@
         "english": "If the inspection takes longer than expected and the warehouse cannot release the goods before the last.",
         "japanese": "検査が予想以上に長く、倉庫が商品を解放できない場合、",
         "status": "前の暫定訳・更新中",
-        "flags": []
+        "flags": [],
+        "display_status": "Previous draft · Updating…"
       },
       {
         "at": 26.234697,
@@ -1585,7 +1731,8 @@
         "english": "If the inspection takes longer than expected and the warehouse cannot release the goods before the last.",
         "japanese": "検査が予想以上に長く、倉庫が最後まで商品を発送できない場合。",
         "status": "暫定",
-        "flags": []
+        "flags": [],
+        "display_status": "Draft"
       },
       {
         "at": 26.787642,
@@ -1595,7 +1742,8 @@
         "english": "If the inspection takes longer than expected and the warehouse cannot release the goods before the last truck leaves on.",
         "japanese": "検査が予想以上に長く、倉庫が最後まで商品を発送できない場合。",
         "status": "前の暫定訳・更新中",
-        "flags": []
+        "flags": [],
+        "display_status": "Previous draft · Updating…"
       },
       {
         "at": 27.213821,
@@ -1605,7 +1753,8 @@
         "english": "If the inspection takes longer than expected and the warehouse cannot release the goods before the last truck leaves on.",
         "japanese": "検査が予想以上に長く、倉庫が最後のトラックが出発する前に商品を解放できない場合。",
         "status": "暫定",
-        "flags": []
+        "flags": [],
+        "display_status": "Draft"
       },
       {
         "at": 27.666447,
@@ -1615,7 +1764,8 @@
         "english": "If the inspection takes longer than expected, and the warehouse cannot release the goods before the last truck leaves on Friday after.",
         "japanese": "検査が予想以上に長く、倉庫が最後のトラックが出発する前に商品を解放できない場合。",
         "status": "前の暫定訳・更新中",
-        "flags": []
+        "flags": [],
+        "display_status": "Previous draft · Updating…"
       },
       {
         "at": 28.125301,
@@ -1625,7 +1775,8 @@
         "english": "If the inspection takes longer than expected, and the warehouse cannot release the goods before the last truck leaves on Friday after.",
         "japanese": "検査が予想以上に長く、倉庫が最後のトラックが翌金曜日に出発する前に商品を発行できない場合。",
         "status": "暫定",
-        "flags": []
+        "flags": [],
+        "display_status": "Draft"
       },
       {
         "at": 29.170781,
@@ -1635,7 +1786,8 @@
         "english": "If the inspection takes longer than expected, and the warehouse cannot release the goods before the last truck leaves on Friday afternoon, please contact.",
         "japanese": "",
         "status": "翻訳中",
-        "flags": []
+        "flags": [],
+        "display_status": "Translating…"
       },
       {
         "at": 29.717421,
@@ -1645,7 +1797,8 @@
         "english": "If the inspection takes longer than expected, and the warehouse cannot release the goods before the last truck leaves on Friday afternoon, please contact.",
         "japanese": "検査が予想以上に長く、倉庫が最後のトラックが金曜日の午後に出発する前に商品を発送できない場合は、連絡してください。",
         "status": "暫定",
-        "flags": []
+        "flags": [],
+        "display_status": "Draft"
       },
       {
         "at": 30.043732,
@@ -1655,7 +1808,8 @@
         "english": "If the inspection takes longer than expected, and the warehouse cannot release the goods before the last truck leaves on Friday afternoon, please contact the customer before.",
         "japanese": "検査が予想以上に長く、倉庫が最後のトラックが金曜日の午後に出発する前に商品を発送できない場合は、連絡してください。",
         "status": "前の暫定訳・更新中",
-        "flags": []
+        "flags": [],
+        "display_status": "Previous draft · Updating…"
       },
       {
         "at": 30.661279,
@@ -1665,7 +1819,8 @@
         "english": "If the inspection takes longer than expected, and the warehouse cannot release the goods before the last truck leaves on Friday afternoon, please contact the customer before.",
         "japanese": "検査が予想以上に長く、倉庫が最後のトラックが金曜日の午後に出発する前に商品を発送できない場合は、事前にお客様に連絡してください。",
         "status": "暫定",
-        "flags": []
+        "flags": [],
+        "display_status": "Draft"
       },
       {
         "at": 30.900568,
@@ -1675,7 +1830,8 @@
         "english": "If the inspection takes longer than expected, and the warehouse cannot release the goods before the last truck leaves on Friday afternoon, please contact the customer before the end of the day.",
         "japanese": "検査が予想以上に長く、倉庫が最後のトラックが金曜日の午後に出発する前に商品を発送できない場合は、事前にお客様に連絡してください。",
         "status": "前の暫定訳・更新中",
-        "flags": []
+        "flags": [],
+        "display_status": "Previous draft · Updating…"
       },
       {
         "at": 31.558671,
@@ -1685,7 +1841,8 @@
         "english": "If the inspection takes longer than expected, and the warehouse cannot release the goods before the last truck leaves on Friday afternoon, please contact the customer before the end of the day.",
         "japanese": "検査が予想以上に長く、倉庫が最後のトラックが金曜日の午後に出発する前に商品を発送できない場合は、日末までにお客様に連絡してください。",
         "status": "暫定",
-        "flags": []
+        "flags": [],
+        "display_status": "Draft"
       },
       {
         "at": 31.718025,
@@ -1695,7 +1852,8 @@
         "english": "If the inspection takes longer than expected, and the warehouse cannot release the goods before the last truck leaves on Friday afternoon. Please contact the customer before the end of the day and ask questions.",
         "japanese": "検査が予想以上に長く、倉庫が最後のトラックが金曜日の午後に出発する前に商品を発送できない場合は、日末までにお客様に連絡してください。",
         "status": "前の暫定訳・更新中",
-        "flags": []
+        "flags": [],
+        "display_status": "Previous draft · Updating…"
       },
       {
         "at": 32.413416,
@@ -1705,7 +1863,8 @@
         "english": "If the inspection takes longer than expected, and the warehouse cannot release the goods before the last truck leaves on Friday afternoon. Please contact the customer before the end of the day and ask questions.",
         "japanese": "検査が予想以上に長く、倉庫が最後のトラックが金曜日の午後に出発する前に商品を発送できない場合は、日末までにお客様に連絡して質問をしてください。",
         "status": "暫定",
-        "flags": []
+        "flags": [],
+        "display_status": "Draft"
       },
       {
         "at": 32.527987,
@@ -1715,7 +1874,8 @@
         "english": "If the inspection takes longer than expected, and the warehouse cannot release the goods before the last truck leaves on Friday afternoon, please contact the customer before the end of the day and ask whether they would prefer.",
         "japanese": "",
         "status": "翻訳中",
-        "flags": []
+        "flags": [],
+        "display_status": "Translating…"
       },
       {
         "at": 33.402414,
@@ -1725,7 +1885,8 @@
         "english": "If the inspection takes longer than expected, and the warehouse cannot release the goods before the last truck leaves on Friday afternoon, please contact the customer before the end of the day and ask whether they would prefer.",
         "japanese": "検査が予想以上に長く、倉庫が最後のトラックが金曜日の午後に出発する前に商品を発送できない場合は、日末までにお客様に連絡して、お好みの場合はご相談ください。",
         "status": "暫定",
-        "flags": []
+        "flags": [],
+        "display_status": "Draft"
       },
       {
         "at": 33.438455,
@@ -1735,7 +1896,8 @@
         "english": "If the inspection takes longer than expected, and the warehouse cannot release the goods before the last truck leaves on Friday afternoon, please contact the customer before the end of the day and ask whether they would prefer a partial shipment.",
         "japanese": "検査が予想以上に長く、倉庫が最後のトラックが金曜日の午後に出発する前に商品を発送できない場合は、日末までにお客様に連絡して、お好みの場合はご相談ください。",
         "status": "前の暫定訳・更新中",
-        "flags": []
+        "flags": [],
+        "display_status": "Previous draft · Updating…"
       },
       {
         "at": 34.237108,
@@ -1745,7 +1907,8 @@
         "english": "If the inspection takes longer than expected, and the warehouse cannot release the goods before the last truck leaves on Friday afternoon, please contact the customer before the end of the day and ask whether they would prefer a partial shipment on Monday morning.",
         "japanese": "検査が予想以上に長く、倉庫が最後のトラックが金曜日の午後に出発する前に商品を発送できない場合は、日末までにお客様に連絡して、お好みの場合はご相談ください。",
         "status": "前の暫定訳・更新中",
-        "flags": []
+        "flags": [],
+        "display_status": "Previous draft · Updating…"
       },
       {
         "at": 35.075108,
@@ -1755,7 +1918,8 @@
         "english": "If the inspection takes longer than expected, and the warehouse cannot release the goods before the last truck leaves on Friday afternoon, please contact the customer before the end of the day and ask whether they would prefer a partial shipment on Monday morning or a single.",
         "japanese": "検査が予想以上に長く、倉庫が最後のトラックが金曜日の午後に出発する前に商品を発送できない場合は、日末までにお客様に連絡して、お好みの場合はご相談ください。",
         "status": "前の暫定訳・更新中",
-        "flags": []
+        "flags": [],
+        "display_status": "Previous draft · Updating…"
       },
       {
         "at": 35.991278,
@@ -1765,7 +1929,8 @@
         "english": "If the inspection takes longer than expected, and the warehouse cannot release the goods before the last truck leaves on Friday afternoon, please contact the customer before the end of the day, and ask whether they would prefer a partial shipment on Monday morning or a single delivery of all.",
         "japanese": "検査が予想以上に長く、倉庫が最後のトラックが金曜日の午後に出発する前に商品を発送できない場合は、日末までにお客様に連絡して、お好みの場合はご相談ください。",
         "status": "前の暫定訳・更新中",
-        "flags": []
+        "flags": [],
+        "display_status": "Previous draft · Updating…"
       },
       {
         "at": 36.871921,
@@ -1775,7 +1940,8 @@
         "english": "If the inspection takes longer than expected, and the warehouse cannot release the goods before the last truck leaves on Friday afternoon, please contact the customer before the end of the day, and ask whether they would prefer a partial shipment on Monday morning or a single delivery of all 50 units on.",
         "japanese": "検査が予想以上に長く、倉庫が最後のトラックが金曜日の午後に出発する前に商品を発送できない場合は、日末までにお客様に連絡して、お好みの場合はご相談ください。",
         "status": "前の暫定訳・更新中",
-        "flags": []
+        "flags": [],
+        "display_status": "Previous draft · Updating…"
       },
       {
         "at": 37.730101,
@@ -1785,7 +1951,8 @@
         "english": "If the inspection takes longer than expected, and the warehouse cannot release the goods before the last truck leaves on Friday afternoon, please contact the customer before the end of the day, and ask whether they would prefer a partial shipment on Monday morning or a single delivery of all 50 units on Wednesday after.",
         "japanese": "検査が予想以上に長く、倉庫が最後のトラックが金曜日の午後に出発する前に商品を発送できない場合は、日末までにお客様に連絡して、お好みの場合はご相談ください。",
         "status": "前の暫定訳・更新中",
-        "flags": []
+        "flags": [],
+        "display_status": "Previous draft · Updating…"
       },
       {
         "at": 38.566083,
@@ -1795,7 +1962,8 @@
         "english": "If the inspection takes longer than expected, and the warehouse cannot release the goods before the last truck leaves on Friday afternoon, please contact the customer before the end of the day, and ask whether they would prefer a partial shipment on Monday morning or a single delivery of all 50 units on Wednesday afternoon at no additional.",
         "japanese": "検査が予想以上に長く、倉庫が最後のトラックが金曜日の午後に出発する前に商品を発送できない場合は、日末までにお客様に連絡して、お好みの場合はご相談ください。",
         "status": "前の暫定訳・更新中",
-        "flags": []
+        "flags": [],
+        "display_status": "Previous draft · Updating…"
       },
       {
         "at": 39.370223,
@@ -1805,7 +1973,8 @@
         "english": "If the inspection takes longer than expected, and the warehouse cannot release the goods before the last truck leaves on Friday afternoon, please contact the customer before the end of the day, and ask whether they would prefer a partial shipment on Monday morning or a single delivery of all 50 units on Wednesday afternoon at no additional cost to the",
         "japanese": "検査が予想以上に長く、倉庫が最後のトラックが金曜日の午後に出発する前に商品を発送できない場合は、日末までにお客様に連絡して、お好みの場合はご相談ください。",
         "status": "前の暫定訳・更新中",
-        "flags": []
+        "flags": [],
+        "display_status": "Previous draft · Updating…"
       },
       {
         "at": 40.149704,
@@ -1815,7 +1984,8 @@
         "english": "If the inspection takes longer than expected, and the warehouse cannot release the goods before the last truck leaves on Friday afternoon, please contact the customer before the end of the day, and ask whether they would prefer a partial shipment on Monday morning or a single delivery of all 50 units on Wednesday afternoon at no additional cost to the customer.",
         "japanese": "検査が予想以上に長く、倉庫が最後のトラックが金曜日の午後に出発する前に商品を発送できない場合は、日末までにお客様に連絡して、お好みの場合はご相談ください。",
         "status": "前の暫定訳・更新中",
-        "flags": []
+        "flags": [],
+        "display_status": "Previous draft · Updating…"
       },
       {
         "at": 41.432666,
@@ -1825,7 +1995,8 @@
         "english": "The final order is",
         "japanese": "",
         "status": "翻訳中",
-        "flags": []
+        "flags": [],
+        "display_status": "Translating…"
       },
       {
         "at": 41.803055,
@@ -1835,7 +2006,8 @@
         "english": "If the inspection takes longer than expected, and the warehouse cannot release the goods before the last truck leaves on Friday afternoon, please contact the customer before the end of the day, and ask whether they would prefer a partial shipment on Monday morning or a single delivery of all 50 units on Wednesday afternoon at no additional cost to the customer.",
         "japanese": "検査が予想以上に長く、倉庫が最後のトラックが金曜日の午後に出発する前に商品を発送できない場合は、日末までにお客様に連絡して、月曜日の朝に部分配送を好むか、水曜日の午後に50台の全品を単一配送するか、お客様に追加料金なしでご相談ください。",
         "status": "原文確定",
-        "flags": []
+        "flags": [],
+        "display_status": ""
       },
       {
         "at": 41.897103,
@@ -1845,7 +2017,8 @@
         "english": "The final order is",
         "japanese": "最終命令は",
         "status": "暫定",
-        "flags": []
+        "flags": [],
+        "display_status": "Draft"
       },
       {
         "at": 42.241333,
@@ -1855,7 +2028,8 @@
         "english": "The final order is for 50 units.",
         "japanese": "最終命令は",
         "status": "前の暫定訳・更新中",
-        "flags": []
+        "flags": [],
+        "display_status": "Previous draft · Updating…"
       },
       {
         "at": 42.374705,
@@ -1867,7 +2041,8 @@
         "status": "暫定・要確認",
         "flags": [
           "注文と順位の取り違えを確認"
-        ]
+        ],
+        "display_status": "Draft · Review · Check purchase order vs. ranking"
       },
       {
         "at": 43.263335,
@@ -1879,7 +2054,8 @@
         "status": "前の暫定訳・更新中",
         "flags": [
           "注文と順位の取り違えを確認"
-        ]
+        ],
+        "display_status": "Previous draft · Updating… · Check purchase order vs. ranking"
       },
       {
         "at": 43.263424,
@@ -1891,7 +2067,8 @@
         "status": "要確認",
         "flags": [
           "注文と順位の取り違えを確認"
-        ]
+        ],
+        "display_status": "Review · Check purchase order vs. ranking"
       },
       {
         "at": 44.534613,
@@ -1901,7 +2078,8 @@
         "english": "End of test.",
         "japanese": "",
         "status": "翻訳中",
-        "flags": []
+        "flags": [],
+        "display_status": "Translating…"
       },
       {
         "at": 44.640689,
@@ -1911,7 +2089,8 @@
         "english": "End of test.",
         "japanese": "試験の終わり",
         "status": "暫定",
-        "flags": []
+        "flags": [],
+        "display_status": "Draft"
       },
       {
         "at": 45.147555,
@@ -1921,7 +2100,8 @@
         "english": "End of test.",
         "japanese": "試験の終わり",
         "status": "前の暫定訳・更新中",
-        "flags": []
+        "flags": [],
+        "display_status": "Previous draft · Updating…"
       },
       {
         "at": 45.147646,
@@ -1931,7 +2111,8 @@
         "english": "End of test.",
         "japanese": "試験の終わり",
         "status": "原文確定",
-        "flags": []
+        "flags": [],
+        "display_status": ""
       }
     ]
   }

@@ -10,6 +10,10 @@ Windows と Mac で同じ GitHub リポジトリを使います。Mac は開発�
 
 ## Windows 11 で字幕を試す
 
+**[Windows 11 実機検証ガイド](docs/windows11-test.md)** に、起動、合成音声、機器別テスト、保存、判定基準、報告用の記入欄をまとめています。
+
+ブラウザーで操作感を再現する場合は、リポジトリ直下で `python -m tools.build_preview` を実行し、`outputs/ux/Mogu-UX.html` を開きます。Before と Compact で行間を比較できます。Settings の保存設定はブラウザー内のデモ専用です。End で教材をダウンロードできます。実際の認識や Windows の最前面表示は実機で確認します。
+
 [字幕プレビューの説明](windows/README.md)を参照し、`windows/Start.cmd` を開きます。既存の合成音声試験の記録を読み、原文と訳を時刻順に表示します。通信・録音は行いません。
 
 別の[翻訳試験](docs/translation.md)の記録から確認用データを作成する場合は、以下を実行します。既存ファイルは上書きしません。

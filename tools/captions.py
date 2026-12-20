@@ -134,6 +134,57 @@ def review(english, japanese):
     return tuple(dict.fromkeys(flags))
 
 
+# Preserve the Japanese diagnostics for saved transcripts and quality scoring.
+STATUS_EN = {
+    "原文確定": "", "翻訳中": "Translating…", "認識中": "Listening…",
+    "前の暫定訳・更新中": "Previous draft · Updating…", "暫定": "Draft",
+    "翻訳失敗": "Translation failed", "要確認": "Review", "暫定・要確認": "Draft · Review",
+}
+FLAGS_EN = {
+    "条件の欠落を確認": "Check for a missing condition",
+    "最も早い日時を確認": "Check the earliest date or time",
+    "減少数と変更後の数量を確認": "Check the reduction and final quantity",
+    "通貨を確認": "Check currency",
+    "送料が別料金か確認": "Check shipping charges",
+    "1人あたりの料金を確認": "Check price per person",
+    "税込みか確認": "Check whether tax is included",
+    "発売と出荷の取り違えを確認": "Check release vs. shipment",
+    "見積もりを確認": "Check the quote",
+    "注文と順位の取り違えを確認": "Check purchase order vs. ranking",
+    "正午の条件を確認": "Check the noon deadline",
+    "出荷の意味を確認": "Check shipment wording",
+    "出荷と船の取り違えを確認": "Check shipping vs. vessel",
+    "単価を確認": "Check unit price",
+    "税区分を確認": "Check tax treatment",
+    "追加費用の有無を確認": "Check for extra charges",
+    "直前の質問と回答の動作を確認": "Check the answer against the previous question",
+    "発言の続きに注意": "Sentence may continue",
+    "曜日と条件の限定範囲を確認": "Check the day and condition",
+    "必要条件の限定を確認": "Check the required condition",
+    "到着可能日と否定の範囲を確認": "Check arrival date and negation",
+    "未完了の返答を確認": "Check whether the action is complete",
+}
+
+
+def display_flag(flag):
+    for pattern, template in (
+        (r"数値([\d.]+)を確認", "Check number {}"),
+        (r"([\d.]+)の否定を確認", "Check negation of {}"),
+        (r"([\d.]+)の境界条件を確認", "Check threshold {}"),
+    ):
+        if match := re.fullmatch(pattern, flag):
+            return template.format(match[1])
+    if match := re.fullmatch(r"([月火水木金土日])曜日を確認", flag):
+        days = ("Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday")
+        return "Check " + days["月火水木金土日".index(match[1])]
+    return FLAGS_EN.get(flag, "Check translation")
+
+
+def display_status(status, flags):
+    parts = [STATUS_EN.get(status, "Review"), *map(display_flag, flags)]
+    return " · ".join(filter(None, parts))
+
+
 @dataclass(frozen=True)
 class Caption:
     group: int
@@ -154,7 +205,10 @@ class Caption:
         return self.closed and bool(self.japanese) and not self.flags
 
     def frame(self):
-        return dict(asdict(self), closed=self.closed, translation_final=self.translation_final)
+        return dict(
+            asdict(self), closed=self.closed, translation_final=self.translation_final,
+            display_status=display_status(self.status, self.flags),
+        )
 
 
 class Captions:
@@ -277,9 +331,9 @@ def scenes(records, run=1):
         raise ValueError("A complete translation run is required")
     output = []
     for name, label in [
-        ("correction", "数量の訂正"),
-        ("caption", "短文"),
-        ("long", "長文と条件"),
+        ("correction", "Demo · Orders"),
+        ("caption", "Demo · Delivery"),
+        ("long", "Demo · Terms"),
     ]:
         items = [
             e

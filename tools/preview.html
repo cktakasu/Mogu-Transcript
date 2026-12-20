@@ -1,4 +1,4 @@
-<!doctype html><html lang="ja"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mogu Transcript | 字幕プレビュー</title>
+<!doctype html><html lang="en"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mogu Transcript | Caption Preview</title>
 <style>
 @font-face{font-family:GoogleSans;src:url(../fonts/googlesans.ttf)}
 @font-face{font-family:NotoJP;src:url(../fonts/notosansjp.ttf)}
@@ -14,7 +14,7 @@ nav,header,footer{display:flex;align-items:center;gap:10px}
 nav{align-self:center;background:#101c2b;border-radius:40px;padding:7px 14px;box-shadow:0 5px 15px #10294555}
 svg{width:28px;height:26px;stroke:#54f9d5;stroke-width:3;stroke-linecap:round}
 button,select{font:inherit;cursor:pointer;color:inherit;border:0;background:transparent;border-radius:9px;padding:5px 10px}
-select{border:1px solid #ffffff77;max-width:32vw}option{color:#14283b}
+select{border:1px solid #ffffff77;max-width:46vw}option{color:#14283b}
 button:hover,select:hover{background:#ffffff28}
 #play{color:#65ffe3;border-left:1px solid #ffffff42;border-radius:0}
 #reset{background:#ff645e;border-radius:50%;width:31px;height:31px;padding:0}
@@ -23,7 +23,7 @@ header{padding:12px 20px;border-bottom:1px solid #ffffff35}
 header span{margin-left:auto}
 header button,header select{text-shadow:inherit}
 #settings{display:flex;align-items:center;gap:6px}
-#glass{width:100px}
+#glass{width:100px;min-width:76px}
 input{accent-color:#48ebcf;cursor:pointer;min-width:0}
 footer{padding:8px 18px;background:#112337ec;border-radius:0 0 20px 20px;font-size:14px;flex-wrap:wrap}
 footer[hidden]{display:none}
@@ -33,23 +33,67 @@ footer[hidden]{display:none}
 #split{position:absolute;top:0;bottom:0;left:var(--col);width:16px;transform:translateX(-50%);cursor:col-resize;touch-action:none}
 #split:after{content:'';display:block;height:100%;margin:auto;width:1px;background:#ffffff70}
 article{display:grid;grid-template-columns:var(--col) 1fr}
-section{min-width:0;text-wrap:pretty;line-break:strict;padding:16px 2vw;overflow-wrap:anywhere;font-size:var(--size);line-height:1.4}
+section{min-width:0;text-wrap:pretty;line-break:strict;padding:8px 2vw;overflow-wrap:anywhere;font-size:var(--size);line-height:1.3}
 section.short{text-wrap:balance}
 label:empty{display:none}
 #latest.paused{color:#65ffe3;background:#101c2b99}
 label{font-size:15px;display:block;color:#96edff;margin-top:3px}
 .warn label{color:#ffdc58}
 #empty{text-align:center;margin:10vh 10px}
-@media(max-width:800px){aside{font-size:0}.ring:after{font-size:2vw}body{padding:2vh 2vw;font-size:13px;gap:8px;--size:18px}header{flex-wrap:wrap;padding:10px;gap:4px}#settings{width:100%}#glass{flex:1}button,select{padding:4px}section{padding:9px 10px}label{font-size:12px}footer{font-size:12px}nav{gap:7px}.wrap{margin:6px 0}#seek{flex-basis:50%}}
+@media(max-width:1050px){header{flex-wrap:wrap}#settings{width:100%;flex-wrap:wrap}#glass{flex:1}}
+@media(max-width:490px){#settings{justify-content:space-between}#glass{flex-basis:50%}}
+@media(max-width:800px){aside{font-size:0}.ring:after{font-size:2vw}body{padding:2vh 2vw;font-size:13px;gap:8px;--size:18px}header{flex-wrap:wrap;padding:10px;gap:4px}#settings{width:100%}#glass{flex-grow:1}button,select{padding:4px}section{padding:6px 10px}label{font-size:12px}footer{font-size:12px}nav{gap:7px}.wrap{margin:6px 0}#seek{flex-basis:50%}}
+
+#prefs{padding:12px 22px;background:#0e2037d9;border-bottom:1px solid #ffffff33}
+#prefs label{font-size:16px;color:white;cursor:pointer}
+#prefs small{display:block;color:#bce5f1;margin:5px 0 0 24px}
+#end{color:#ffb8b8;border-left:1px solid #ffffff40;border-radius:0}
+dialog{background:#102137;color:white;border:1px solid #ffffff44;border-radius:20px;max-width:min(92vw,480px);padding:24px}
+dialog::backdrop{background:#08152980}
+dialog p{color:#c8deee;font-size:14px;line-height:1.6}
+dialog div{display:flex;gap:5px;flex-wrap:wrap;justify-content:end}
+#save{background:#65ffe3;color:#112535}
+#notice{position:fixed;bottom:2vh;align-self:center;background:#102137;color:#deedff;text-shadow:none;border-radius:16px;padding:5px 14px;font-size:13px;max-width:96vw;text-align:center}
+@media(max-width:970px){header{flex-wrap:wrap;padding:8px 12px;gap:3px}#settings{width:100%}#glass{flex:1}}
+@media(max-width:490px){body{padding-bottom:8vh}#notice{font-size:11px;bottom:1vh}#settings{gap:3px;flex-wrap:wrap}#glass{width:50px;flex-basis:46%}#prefs{padding:6px 12px}}
+
+body{padding-bottom:max(9vh,52px)}#typeSwitch{display:flex;align-items:center;gap:6px;position:fixed;bottom:1.2vh;left:50%;transform:translateX(-50%);background:#101c2b;color:#c5d1df;border-radius:32px;padding:4px;font-size:13px;white-space:nowrap}
+#typeSwitch button{border-radius:24px;padding:5px 16px}
+#typeSwitch button[aria-pressed=true]{background:#314557;color:#86f4df}
+#notice{display:none}
+#notice.show{display:block;bottom:1vh;z-index:4;pointer-events:none}
+body.refined{-webkit-font-smoothing:antialiased}
+.refined main{text-shadow:none;border-color:#ffffff45;box-shadow:0 6px 24px #13253820}
+.refined nav,.refined header{font-size:14px;letter-spacing:.025em}
+.refined nav{padding:9px 18px;gap:14px}
+.refined header{padding:13px 22px;background:#10213130;border-color:#ffffff26}
+.refined select{border-color:#ffffff45}
+.refined #pct{font-weight:400;font-variant-numeric:tabular-nums}
+.refined section{padding:17px 2.4vw;line-height:1.54;text-shadow:0 1px 3px #07182769;letter-spacing:.012em;font-kerning:normal}
+.refined section[lang=en]{font-size:calc(var(--size) * .93);color:#f1f6fb;letter-spacing:.002em;line-height:1.65}
+.refined section[lang=ja]{font-size:calc(var(--size) * .93);letter-spacing:.038em;line-height:1.65}
+.refined article section.short{text-wrap:pretty}
+.refined article label:not(:empty){display:table;font-size:13px;letter-spacing:.035em;line-height:1.65;margin-top:9px;color:#c7f2ff;text-shadow:none}
+.refined .warn label:not(:empty){background:#30281980;color:#ffe4a1;border-radius:5px;padding:2px 8px}
+.refined #split:after{background:#ffffff45}
+@media(max-width:800px){.refined header{font-size:12px;padding:8px 10px}.refined nav{font-size:13px;gap:8px;padding:6px 12px}.refined section{padding:9px 11px}.refined article label:not(:empty){font-size:11px}}
+.refined.compact section[lang]{line-height:1.30;letter-spacing:normal;padding-block:8px}
+.refined.compact article label:not(:empty){margin-top:4px;line-height:1.35;letter-spacing:normal}
+@media(max-width:800px){.refined.compact section[lang]{padding-block:6px}}
 </style>
-<aside aria-hidden="true">Weekly shipments<div class="chart"><i style="height:35%" data-day="Mon"></i><i style="height:57%" data-day="Tue"></i><i style="height:48%" data-day="Wed"></i><i style="height:68%" data-day="Thu"></i><i style="height:84%" data-day="Fri"></i></div><div class="ring"></div></aside>
-<nav><svg viewBox="0 0 28 26"><path d="M2 11v5M8 6v14M14 2v22M20 7v12M26 10v6"/></svg>Mogu Transcript<button id="play">再生</button><button id="reset" aria-label="先頭へ" title="先頭へ">■</button></nav>
-<main><header><select id="scene" aria-label="教材"></select><span>英語　→　日本語</span>
-<div id="settings">透過度 <input type="range" id="glass" aria-label="透過度" value="50" min="0" max="100"><b id="pct">50%</b>
-<button id="smaller" aria-label="文字を小さく">A −</button><button id="larger" aria-label="文字を大きく">A ＋</button>
-<button id="latest" aria-controls="history">最新へ ↓</button><button id="details" aria-expanded="false">時刻</button></div></header>
-<div class="wrap"><div id="history" tabindex="0" aria-label="字幕履歴"></div><div id="split" role="separator" aria-label="左右の幅を調整" aria-orientation="vertical" tabindex="0"></div></div>
-<footer hidden><output></output><input id="seek" aria-label="字幕時刻" type="range" min="0" step="any">音声なし・誤訳を含む検証用字幕</footer></main>
+<body class="refined compact"><aside aria-hidden="true">Weekly shipments<div class="chart"><i style="height:35%" data-day="Mon"></i><i style="height:57%" data-day="Tue"></i><i style="height:48%" data-day="Wed"></i><i style="height:68%" data-day="Thu"></i><i style="height:84%" data-day="Fri"></i></div><div class="ring"></div></aside>
+<nav><svg viewBox="0 0 28 26"><path d="M2 11v5M8 6v14M14 2v22M20 7v12M26 10v6"/></svg>Mogu Transcript<button id="play">Play</button><button id="reset" aria-label="Restart" title="Restart">■</button><button id="end">End</button></nav>
+<main><header><select id="scene" aria-label="Select a demo"></select><span>English → Japanese</span>
+<div id="settings">Transparency <input type="range" id="glass" aria-label="Transparency" value="50" min="0" max="100"><b id="pct">50%</b>
+<button id="smaller" aria-label="Decrease text size">A −</button><button id="larger" aria-label="Increase text size">A ＋</button>
+<button id="latest" aria-controls="history">Latest ↓</button><button id="details" aria-expanded="false">Timeline</button><button id="prefsBtn" aria-expanded="false">Settings</button></div></header>
+<div lang="ja" id="prefs" hidden><label><input type="checkbox" id="auto"> 会議の字幕を毎回自動保存する</label>
+<small>このプレビューでは「End」で教材のテキストをダウンロードします。ブラウザーを閉じると保存されません。</small></div>
+<div class="wrap"><div id="history" tabindex="0" aria-label="Caption history"></div><div id="split" role="separator" aria-label="Resize columns" aria-orientation="vertical" tabindex="0"></div></div>
+<footer hidden><output></output><input id="seek" aria-label="Playback time" type="range" min="0" step="any">Silent demo · Translations may contain errors</footer></main>
+<div id="notice" role="status">Silent demo · Press Play to start</div>
+<dialog id="confirm"><strong>Save captions as a text file?</strong><p>Includes English, Japanese and demo timestamps. Translations may contain errors.</p><div><button id="cancel">Cancel</button><button id="discard">Discard</button><button id="save">Save</button></div></dialog>
+<div id="typeSwitch"><button id="classic" aria-pressed="false">Before</button><button id="fine" aria-pressed="true">Compact</button></div>
 <script>
 const data=DATA_HERE, $=s=>document.querySelector(s), scene=$('#scene'),seek=$('#seek'),list=$('#history'), play=$('#play'),split=$('#split');
 let frames,t=0,offset=0,running=false,follow=true,size=parseFloat(getComputedStyle(document.body).getPropertyValue('--size')),col=50,last=-1;
@@ -59,7 +103,7 @@ let anchor=null;
 function tracking(value){
  follow=value;
  jump.classList.toggle('paused',!follow);
- jump.title=follow?'最新の字幕を自動追従中':'読み返し中。最新の字幕に戻り、自動追従を再開';
+ jump.title=follow?'Following live captions':'Jump to the latest caption and resume following';
 }
 function latest(){tracking(true);anchor=null;list.scrollTop=list.scrollHeight}
 function remember(){
@@ -89,7 +133,9 @@ function updateRow(r){
   for(const lang of ['en','ja']){
    const section=document.createElement('section');
    section.lang=lang;
-   section.append(document.createTextNode(''),document.createElement('label'));
+   const note=document.createElement('label');
+   note.lang='en';
+   section.append(document.createTextNode(''),note);
    a.append(section);
   }
   list.append(a);rendered.set(r.group,a);
@@ -97,8 +143,8 @@ function updateRow(r){
  if(a.frame===r)return;
  a.frame=r;
  const warn=r.flags.length>0||r.status==='翻訳失敗';
- const status=r.status==='原文確定'?'':[r.status,...r.flags].join('  ·  ');
- for(const [cell,text,label] of [[a.firstChild,r.english,r.final?'':'暫定'],[a.lastChild,r.japanese,(warn?'⚠ ':'')+status]]){
+ const status=r.display_status??(warn?'Review translation':r.final?'':'Draft');
+ for(const [cell,text,label] of [[a.firstChild,r.english,r.final?'':'Draft'],[a.lastChild,r.japanese,(warn?'⚠ ':'')+status]]){
   if(cell.firstChild.data!==text)cell.firstChild.data=text;
   const complete=r.closed??(r.final&&!['翻訳中','前の暫定訳・更新中'].includes(r.status));
   cell.classList.toggle('short',complete&&text.length<=(cell.lang==='ja'?40:80));
@@ -118,7 +164,7 @@ function draw(v){
  }
  if(!rows.length){
   const el=document.createElement('div');el.id='empty';
-  el.textContent='再生すると、先に英語が表示され、続いて日本語訳が届きます。';list.append(el);
+  el.textContent='Press Play to see English captions followed by Japanese translations.';list.append(el);
  }else{
   $('#empty')?.remove();
   for(let i=last;i<rows.length;i++)updateRow(rows[i]);
@@ -126,9 +172,9 @@ function draw(v){
  last=rows.length;
  restore();
 }
-function pause(){running=false;play.textContent='再生'}
+function pause(){running=false;play.textContent='Play'}
 function tick(){if(!running)return;draw((performance.now()-offset)/1000);if(running)requestAnimationFrame(tick)}
-play.onclick=()=>{if(running)return pause();if(t>=+seek.max)draw(0);running=true;play.textContent='一時停止';offset=performance.now()-1000*t;requestAnimationFrame(tick)};
+play.onclick=()=>{if(running)return pause();if(t>=+seek.max)draw(0);running=true;play.textContent='Pause';offset=performance.now()-1000*t;requestAnimationFrame(tick)};
 function load(end=false){pause();follow=true;last=-1;frames=data[scene.selectedIndex].frames;seek.max=frames.at(-1).at;draw(end?+seek.max:0)}
 scene.onchange=()=>load();$('#reset').onclick=()=>load();$('#latest').onclick=latest;
 seek.oninput=()=>{latest();draw(+seek.value);offset=performance.now()-t*1000};
@@ -142,5 +188,54 @@ split.onkeydown=e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight')width(col+(e.ke
 $("#glass").oninput=e=>{document.body.style.setProperty("--glass",1-e.target.value/100);$("#pct").textContent=e.target.value+"%"};
 $("#details").onclick=()=>{const f=$("footer");f.hidden=!f.hidden;$("#details").setAttribute("aria-expanded",!f.hidden);restore()};
 
+const autoBox=$('#auto'), prefs=$('#prefs'), notice=$('#notice'), modal=$('#confirm');
+const prefKey='mogu-preview-auto';
+try{autoBox.checked=localStorage.getItem(prefKey)==='on'}catch{}
+autoBox.onchange=()=>{
+ try{localStorage.setItem(prefKey,autoBox.checked?'on':'off')}
+ catch{notice.textContent='このブラウザーでは設定は今回限りです'}
+};
+$('#prefsBtn').onclick=()=>{
+ prefs.hidden=!prefs.hidden;
+ $('#prefsBtn').setAttribute('aria-expanded',!prefs.hidden);
+ restore()
+};
+function finish(save){
+ if(save){
+  const lines=['Mogu Transcript ｜ 操作体験用・誤訳を含む教材','時刻は教材内で字幕が初めて表示された位置です。'];
+  const times=new Map();
+  for(const f of frames){if(!times.has(f.group))times.set(f.group,f.at)}
+  for(const {frame:r} of rendered.values()){
+   const time=new Date(1000*times.get(r.group)).toISOString().slice(11,23);
+   lines.push('', '['+time+'] '+r.english);
+   if(!r.final)lines.push('※ 原文は暫定です');
+   if(['翻訳中','前の暫定訳・更新中'].includes(r.status))lines.push('※ 翻訳処理中に終了しました');
+   else lines.push(r.japanese||r.status);
+   if(r.flags.length)lines.push('※ '+r.flags.join('、'));
+  }
+  const url=URL.createObjectURL(new Blob(['\ufeff'+lines.join('\r\n')],{type:'text/plain;charset=utf-8'}));
+  const link=document.createElement('a');link.href=url;link.download='Mogu-Preview-'+Date.now()+'.txt';link.click();
+  setTimeout(()=>URL.revokeObjectURL(url),30000)
+ }
+ modal.close();load();
+ notice.textContent=save?'Download requested · Press Play to restart':'Discarded · Press Play to restart';
+}
+$('#end').onclick=()=>{
+ pause();
+ if(!rendered.size){notice.textContent='No captions to save';return}
+ if(autoBox.checked)finish(true);else modal.showModal()
+};
+$('#cancel').onclick=()=>modal.close();
+$('#discard').onclick=()=>finish(false);
+$('#save').onclick=()=>finish(true);
+play.addEventListener('click',()=>{notice.textContent='Silent demo · Translations may contain errors'});
+function styleChoice(fine){
+ document.body.classList.toggle('compact',fine);
+ $('#classic').setAttribute('aria-pressed',!fine);$('#fine').setAttribute('aria-pressed',fine);restore();
+}
+$('#classic').onclick=()=>styleChoice(false);
+$('#fine').onclick=()=>styleChoice(true);
+let noticeTimer;
+new MutationObserver(()=>{if(notice.textContent.startsWith('Silent demo'))return;notice.classList.add('show');clearTimeout(noticeTimer);noticeTimer=setTimeout(()=>notice.classList.remove('show'),2200)}).observe(notice,{childList:true});
 load(true)
 </script></html>

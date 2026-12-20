@@ -47,10 +47,10 @@ function Set-Following([bool]$enabled) {
     if ($enabled) {
         $state.anchor = $null
         $ui.Latest.Foreground = 'White'
-        $ui.Latest.ToolTip = '最新の字幕を自動追従中'
+        $ui.Latest.ToolTip = 'Following live captions'
     } else {
         $ui.Latest.Foreground = '#65FFE3'
-        $ui.Latest.ToolTip = '読み返し中。最新の字幕に戻り、自動追従を再開'
+        $ui.Latest.ToolTip = 'Jump to the latest caption and resume following'
     }
 }
 
@@ -101,18 +101,24 @@ function Set-ColumnWidths {
     }
 }
 
+function Set-CaptionFont($body) {
+    $body.FontSize = $state.font
+    $body.LineStackingStrategy = 'BlockLineHeight'
+    $body.LineHeight = $state.font * 1.3
+}
+
 function Add-CaptionCell($panel, $language) {
     $box = [Windows.Controls.StackPanel]::new()
     $label = [Windows.Controls.TextBlock]::new()
-    $label.Margin = '16,3,16,8'
+    $label.Margin = '16,3,16,3'
     $label.FontSize = 15
     $label.FontWeight = 'SemiBold'
     $label.TextWrapping = 'Wrap'
     $body = [Windows.Controls.TextBlock]::new()
-    $body.Margin = '16,10,16,0'
+    $body.Margin = '16,6,16,0'
     $body.Language = [Windows.Markup.XmlLanguage]::GetLanguage($language)
     $body.TextWrapping = 'Wrap'
-    $body.FontSize = $state.font
+    Set-CaptionFont $body
     [void]$box.Children.Add($body)
     [void]$box.Children.Add($label)
     $box.Effect = [Windows.Media.Effects.DropShadowEffect]::new()
@@ -130,7 +136,7 @@ function Show-Frame($frame) {
         $panel = [Windows.Controls.StackPanel]::new()
         $panel.Tag = $key
         $panel.Orientation = 'Horizontal'
-        $panel.Margin = '0,0,0,6'
+        $panel.Margin = '0,0,0,4'
         $left = Add-CaptionCell $panel 'en-US'
         $right = Add-CaptionCell $panel 'ja-JP'
         $state.rows[$key] = @{left=$left; right=$right; version=-1; waiting=$false; closed=$false}
@@ -153,7 +159,7 @@ function Show-Frame($frame) {
         $row.left.Children[0].Text = $frame.english
     }
     $row.left.Children[1].Foreground = '#96EDFF'
-    $row.left.Children[1].Text = if ($frame.final) {''} else {'暫定'}
+    $row.left.Children[1].Text = if ($frame.final) {''} else {'Draft'}
     $warn = ($frame.flags.Count -gt 0 -or $frame.status -eq '翻訳失敗')
     if ($row.right.Children[0].Text -cne $frame.japanese) {
         $row.right.Children[0].Text = $frame.japanese
@@ -161,7 +167,9 @@ function Show-Frame($frame) {
     $row.right.Children[1].Foreground = if ($warn) {'#FFDC58'} else {'#96EDFF'}
     $statusText = if (($frame.translation_final -or $frame.status -eq '原文確定') -and !$warn) {
         ''
-    } else { (@($frame.status) + @($frame.flags)) -join '  ·  ' }
+    } elseif ($null -ne $frame.display_status) {
+        $frame.display_status
+    } elseif ($warn) { 'Review translation' } elseif ($waiting) { 'Translating…' } else { 'Draft' }
     if ($warn) { $statusText = '⚠ ' + $statusText }
     $row.right.Children[1].Text = $statusText
     foreach ($cell in $row.left,$row.right) {
@@ -213,14 +221,14 @@ function Show-Position([double]$seconds) {
 function Stop-Replay {
     $timer.Stop()
     $state.clock.Reset()
-    $ui.Play.Content = '再生'
+    $ui.Play.Content = 'Play'
 }
 
 function Set-TextSize([int]$delta) {
     $state.font = [Math]::Min(36, [Math]::Max(14, ($state.font + $delta)))
     foreach ($row in $state.rows.Values) {
-        $row.left.Children[0].FontSize = $state.font
-        $row.right.Children[0].FontSize = $state.font
+        Set-CaptionFont $row.left.Children[0]
+        Set-CaptionFont $row.right.Children[0]
     }
     $state.restore = $true
 }
@@ -240,7 +248,7 @@ $ui.Play.Add_Click({
     $state.offset = $ui.Seek.Value
     $state.clock.Restart()
     $timer.Start()
-    $ui.Play.Content = '一時停止'
+    $ui.Play.Content = 'Pause'
 })
 $timer.Add_Tick({ Show-Position ($state.offset + $state.clock.Elapsed.TotalSeconds) })
 $ui.Seek.Add_ValueChanged({
@@ -287,7 +295,7 @@ $window.Add_Closed({ Stop-Replay })
 
 if ($Source -ne 'demo') {
     $ui.Scene.Visibility = 'Collapsed'
-    $ui.Details.Content = '設定'
+    $ui.Details.Content = 'Settings'
     $settingsDir = Join-Path ([Environment]::GetFolderPath('LocalApplicationData')) 'Mogu Transcript'
     $recordsDir = Join-Path $settingsDir 'Meetings'
     $ui.RecordPath.Text = $recordsDir
@@ -310,11 +318,11 @@ if ($Source -ne 'demo') {
         } catch { [void][Windows.MessageBox]::Show($window, '保存先を開けません。') }
     })
     $ui.Play.Visibility = 'Collapsed'
-    $ui.Reset.ToolTip = '入力を停止して閉じる'
+    $ui.Reset.ToolTip = 'Stop input and close'
     $ui.Reset.Add_Click({ $window.Close() })
-    $ui.Empty.Text = 'モデルを読み込んでいます…'
+    $ui.Empty.Text = 'Loading models…'
     $ui.InputStatus.Visibility = 'Visible'
-    $ui.InputStatus.Text = "試験用  $Source"
+    $ui.InputStatus.Text = "Test · $Source"
     $root = Split-Path -Parent $PSScriptRoot
     $info = [Diagnostics.ProcessStartInfo]::new()
     $info.FileName = Join-Path $root '.venv\Scripts\python.exe'
@@ -331,34 +339,34 @@ if ($Source -ne 'demo') {
         try {
             for ($i=0; $i -lt 32 -and $state.line.IsCompleted; $i++) {
                 $line = $state.line.GetAwaiter().GetResult()
-                if ($null -eq $line) { throw '入力停止またはモデル読込失敗' }
+                if ($null -eq $line) { throw 'Input stopped or model failed to load' }
                 $message = ConvertFrom-Json -InputObject $line
                 switch ($message.kind) {
                     'ready' {
                         $state.started = Get-Date
                         $state.device = "$Source  $($message.name)"
                         $ui.InputStatus.ToolTip = $state.device
-                        $ui.InputStatus.Text = "試験用  $($state.device)"
-                        $ui.Empty.Text = '音声を待っています'
+                        $ui.InputStatus.Text = "Test · $($state.device)"
+                        $ui.Empty.Text = 'Waiting for audio…'
                     }
-                    'level' { $ui.InputStatus.Text = "試験用  $($message.percent)%  $($state.device)" }
+                    'level' { $ui.InputStatus.Text = "Test · $($message.percent)%  $($state.device)" }
                     'caption' {
                         Update-MeetingRecord $meeting $message
                         Show-LiveCaption $message
                     }
                     'complete' {
                         $poll.Stop()
-                        $ui.InputStatus.Text = '試験終了'
+                        $ui.InputStatus.Text = 'Test complete'
                         return
                     }
-                    default { throw '字幕データ異常' }
+                    default { throw 'Invalid caption data' }
                 }
                 $state.line = $child.StandardOutput.ReadLineAsync()
             }
         } catch {
             $poll.Stop()
             if (!$child.HasExited) { $child.Kill() }
-            $ui.InputStatus.Text = '入力停止・機器とモデルを確認'
+            $ui.InputStatus.Text = 'Check device or model'
             $ui.Empty.Text = $ui.InputStatus.Text
             $ui.InputStatus.ToolTip = $_.Exception.Message
         }
@@ -368,9 +376,9 @@ if ($Source -ne 'demo') {
         $poll.Stop()
         if (!$child.HasExited) { $child.Kill() }
         if (!$meeting.Count) { return }
-        $ui.InputStatus.Text = '入力停止'
+        $ui.InputStatus.Text = 'Input stopped'
         if (!$ui.AutoSave.IsChecked) {
-            $answer = [Windows.MessageBox]::Show($window, "字幕をテキストで保存しますか？`n$recordsDir`nキャンセルすると入力を停止したまま字幕を表示します。", '会議の終了', 'YesNoCancel', 'Question', 'Cancel')
+            $answer = [Windows.MessageBox]::Show($window, "Save captions as a text file?`n$recordsDir`nCancel keeps the captions open with audio stopped.", 'End meeting', 'YesNoCancel', 'Question', 'Cancel')
             if ($answer -eq 'Cancel') { $event.Cancel = $true; return }
             if ($answer -eq 'No') { return }
         }
@@ -378,7 +386,7 @@ if ($Source -ne 'demo') {
             [void](Save-MeetingRecord $meeting $recordsDir $state.started)
         } catch {
             $event.Cancel = $true
-            [void][Windows.MessageBox]::Show($window, "字幕を保存できませんでした。`n$recordsDir`n空き容量と書き込み権限を確認し、もう一度閉じてください。自動保存をオフにすると保存せずに終了できます。")
+            [void][Windows.MessageBox]::Show($window, "Could not save captions.`n$recordsDir`nCheck disk space and write permissions, then close again. To discard, turn off auto-save in Settings.")
         }
     })
     try {

@@ -1,5 +1,5 @@
 <Window xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
-        Title="Mogu Transcript | 字幕プレビュー" Width="1120" Height="600"
+        Title="Mogu Transcript | Caption Preview" Width="1120" Height="600"
         WindowStyle="None" AllowsTransparency="True" ResizeMode="CanResizeWithGrip"
         MinWidth="820" MinHeight="360" Background="Transparent" Foreground="White"
         FontFamily="Yu Gothic UI" FontSize="15" WindowStartupLocation="CenterScreen">
@@ -28,9 +28,9 @@
     <Border DockPanel.Dock="Top" Background="#101C2B" Padding="16,7" CornerRadius="26" HorizontalAlignment="Center" Margin="0,0,0,12">
       <StackPanel Orientation="Horizontal">
         <Path Stroke="#54F9D5" StrokeThickness="3" Margin="0,0,12,0" VerticalAlignment="Center" Data="M2 11v5 M8 6v14 M14 2v22 M20 7v12 M26 10v6"/>
-        <TextBlock Name="Handle" VerticalAlignment="Center" Cursor="SizeAll" ToolTip="ドラッグして移動" FontSize="18" Padding="0,4,18,4" Text="Mogu Transcript"/>
-        <Button Name="Play" Content="再生" MinWidth="94" Foreground="#65FFE3"/>
-        <Button Name="Reset" Content="■" Background="#ED5450" ToolTip="先頭へ"/>
+        <TextBlock Name="Handle" VerticalAlignment="Center" Cursor="SizeAll" ToolTip="Drag to move" FontSize="18" Padding="0,4,18,4" Text="Mogu Transcript"/>
+        <Button Name="Play" Content="Play" MinWidth="94" Foreground="#65FFE3"/>
+        <Button Name="Reset" Content="■" Background="#ED5450" ToolTip="Restart"/>
       </StackPanel>
     </Border>
     <Border Name="Glass" CornerRadius="20" BorderThickness="1" BorderBrush="#60FFFFFF" Padding="12,6,12,14">
@@ -38,19 +38,19 @@
         <Border DockPanel.Dock="Top" BorderBrush="#55FFFFFF" BorderThickness="0,0,0,1" Padding="6,6,0,10">
           <DockPanel LastChildFill="False">
             <TextBlock Name="InputStatus" Visibility="Collapsed" Width="148" TextTrimming="CharacterEllipsis" VerticalAlignment="Center"/>
-            <ComboBox Name="Scene" Width="128" VerticalContentAlignment="Center"/>
-            <StackPanel Orientation="Horizontal" DockPanel.Dock="Right" VerticalAlignment="Center">
-              <TextBlock VerticalAlignment="Center" Text="英語 → 日本語　"/>
-              <TextBlock VerticalAlignment="Center" Text="透過度 "/>
+            <ComboBox Name="Scene" Width="148" ToolTip="Select a demo" VerticalContentAlignment="Center"/>
+            <WrapPanel Orientation="Horizontal" DockPanel.Dock="Right" VerticalAlignment="Center">
+              <TextBlock VerticalAlignment="Center" Text="English → Japanese  "/>
+              <TextBlock VerticalAlignment="Center" Text="Transparency "/>
               <Slider Name="Fade" Width="85" Maximum="100" Value="50" IsSnapToTickEnabled="True" IsMoveToPointEnabled="True" VerticalAlignment="Center"/>
               <TextBlock Name="Percent" Width="48" TextAlignment="Center" VerticalAlignment="Center" Text="50%"/>
-              <Button Name="Smaller" Content="A −" ToolTip="文字を小さく"/>
-              <Button Name="Larger" Content="A ＋" ToolTip="文字を大きく"/>
-              <Button Name="Latest" Content="最新へ"/>
-              <Button Name="Details" Content="時刻"/>
-              <CheckBox Name="Pin" Foreground="White" VerticalAlignment="Center" Content="最前面"/>
-              <Button Name="Exit" Content="×" FontSize="19" ToolTip="閉じる"/>
-            </StackPanel>
+              <Button Name="Smaller" Content="A −" ToolTip="Decrease text size"/>
+              <Button Name="Larger" Content="A ＋" ToolTip="Increase text size"/>
+              <Button Name="Latest" Content="Latest"/>
+              <Button Name="Details" Content="Timeline"/>
+              <CheckBox Name="Pin" Foreground="White" VerticalAlignment="Center" Content="Pin" ToolTip="Keep on top"/>
+              <Button Name="Exit" Content="×" FontSize="19" ToolTip="Close"/>
+            </WrapPanel>
           </DockPanel>
         </Border>
         <StackPanel Name="Preferences" Visibility="Collapsed" DockPanel.Dock="Top" Margin="14,10">
@@ -63,8 +63,8 @@
         </StackPanel>
         <DockPanel Name="Timeline" DockPanel.Dock="Bottom" Visibility="Collapsed" Margin="12,8">
           <TextBlock Name="ClockText" Width="145"/>
-          <TextBlock DockPanel.Dock="Right" Text="　音声なし・誤訳を含む検証用字幕"/>
-          <Slider Name="Seek" Minimum="0" IsMoveToPointEnabled="True" ToolTip="字幕時刻（秒）"/>
+          <TextBlock DockPanel.Dock="Right" Text="　Silent demo · Translations may contain errors"/>
+          <Slider Name="Seek" Minimum="0" IsMoveToPointEnabled="True" ToolTip="Playback time in seconds"/>
         </DockPanel>
         <Grid Margin="0,14,0,0">
           <Grid.ColumnDefinitions>
@@ -75,8 +75,8 @@
           <ScrollViewer Name="History" Grid.ColumnSpan="3" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
             <StackPanel Name="Rows"/>
           </ScrollViewer>
-          <TextBlock Name="Empty" Grid.ColumnSpan="3" VerticalAlignment="Center" HorizontalAlignment="Center" Text="再生すると、先に英語が表示され、続いて日本語訳が届きます。"/>
-          <GridSplitter Grid.Column="1" Background="#65FFFFFF" HorizontalAlignment="Center" Width="2" ResizeDirection="Columns" ResizeBehavior="PreviousAndNext" ToolTip="左右の幅を変更"/>
+          <TextBlock TextWrapping="Wrap" Name="Empty" Grid.ColumnSpan="3" VerticalAlignment="Center" HorizontalAlignment="Center" Text="Press Play to see English captions followed by Japanese translations."/>
+          <GridSplitter Grid.Column="1" Background="#65FFFFFF" HorizontalAlignment="Center" Width="2" ResizeDirection="Columns" ResizeBehavior="PreviousAndNext" ToolTip="Resize columns"/>
         </Grid>
       </DockPanel>
     </Border>
