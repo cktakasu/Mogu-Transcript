@@ -1,8 +1,26 @@
 ﻿#requires -Version 5.1
 param([string]$DataFile = "$PSScriptRoot\demo.json", [switch]$SmokeTest,
     [ValidateSet('demo','correction','caption','long','teams','mic')][string]$Source = 'demo',
-    [ValidateSet('qwen','qwen35','opus','m2m','fugu','fugu-prices')][string]$Model = 'qwen',
-    [int]$Device = -1)
+    [ValidateSet('qwen','qwen35','opus','m2m','fugu','fugu-prices','cat08','cat14','cat33','plamo2')][string]$Model = 'qwen',
+    [ValidateSet('400','600','800')][int]$IntervalMs = 800,
+    [ValidateSet('400','600')][int]$SilenceMs = 600,
+    [ValidateSet('800','1000')][int]$ExtendedMs = 1000,
+    [switch]$Early, [switch]$Rolling, [switch]$Retranslate,
+    [ValidateSet(1,4)][int]$FuguBeam = 4,
+    [ValidateRange(1,8)][int]$MtThreads = 4,
+    [ValidateSet('hymt2','translategemma')][string]$FinalModel,
+    [int]$Device = -1, [string]$RenderLog = '')
+if ($Retranslate) {
+    if (!$PSBoundParameters.ContainsKey('Model')) { $Model = 'fugu-prices' }
+    if ($Model -notin 'fugu-prices','fugu' -or $FinalModel) { throw 'Retranslate requires FuguMT only.' }
+    if (!$PSBoundParameters.ContainsKey('IntervalMs')) { $IntervalMs = 400 }
+    if (!$PSBoundParameters.ContainsKey('MtThreads')) { $MtThreads = 1 }
+    if (!$PSBoundParameters.ContainsKey('FuguBeam')) { $FuguBeam = 1 }
+    $Rolling = $true
+}
+if ($RenderLog -and $Source -notin 'correction','caption','long') {
+    throw 'Render timing is only available for synthetic fixtures.'
+}
 if ($Source -in 'teams','mic' -and $Device -lt 0) { throw 'Select a device using python -m tools.live list' }
 if ($SmokeTest -and $Source -ne 'demo') { throw 'Smoke test uses demo only' }
 $ErrorActionPreference = 'Stop'
@@ -161,8 +179,12 @@ function Show-Frame($frame) {
     $row.left.Children[1].Foreground = '#96EDFF'
     $row.left.Children[1].Text = if ($frame.final) {''} else {'Draft'}
     $warn = ($frame.flags.Count -gt 0 -or $frame.status -eq '翻訳失敗')
-    if ($row.right.Children[0].Text -cne $frame.japanese) {
-        $row.right.Children[0].Text = $frame.japanese
+    $visibleJapanese = $frame.japanese
+    if (!$visibleJapanese -and !$row.closed -and !$warn -and $frame.reading_preview) {
+        $visibleJapanese = $frame.reading_preview
+    }
+    if ($row.right.Children[0].Text -cne $visibleJapanese) {
+        $row.right.Children[0].Text = $visibleJapanese
     }
     $row.right.Children[1].Foreground = if ($warn) {'#FFDC58'} else {'#96EDFF'}
     $statusText = if (($frame.translation_final -or $frame.status -eq '原文確定') -and !$warn) {
@@ -328,10 +350,35 @@ if ($Source -ne 'demo') {
     $info.FileName = Join-Path $root '.venv\Scripts\python.exe'
     $info.WorkingDirectory = $root
     $info.Arguments = "-X utf8 -u -m tools.live $Source --model $Model --device $Device --parent $PID"
+    $info.Arguments += " --interval-ms $IntervalMs --silence-ms $SilenceMs --extended-ms $ExtendedMs"
+    if ($Early) { $info.Arguments += ' --early' }
+    $info.Arguments += " --mt-threads $MtThreads --fugu-beam $FuguBeam"
+    if ($Retranslate) { $info.Arguments += ' --retranslate' }
+    if ($Rolling) { $info.Arguments += ' --rolling' }
+    if ($FinalModel) { $info.Arguments += " --final-model $FinalModel" }
     $info.UseShellExecute = $false
     $info.RedirectStandardOutput = $true
     $info.CreateNoWindow = $true
-    $child = [Diagnostics.Process]::Start($info)
+    if ($RenderLog) {
+        $logPath = $ExecutionContext.SessionState.Path.GetUnresolvedProviderPathFromPSPath($RenderLog)
+        $renderFile = [IO.File]::Open($logPath, 'CreateNew', 'Write', 'None')
+        $renderClock = [Diagnostics.Stopwatch]::new()
+        $renderPending = @{}
+        $renderRows = [Collections.Generic.List[object]]::new()
+        $onRender = [EventHandler]{
+            if (!$renderPending.Count) { return }
+            $at = $renderClock.Elapsed.TotalMilliseconds
+            foreach ($sample in $renderPending.Values) {
+                $sample.render_ms = $at
+                $renderRows.Add($sample)
+            }
+            $renderPending.Clear()
+        }
+    }
+    try { $child = [Diagnostics.Process]::Start($info) } catch {
+        if ($RenderLog) { $renderFile.Dispose() }
+        throw
+    }
     $state.line = $child.StandardOutput.ReadLineAsync()
     $poll = [Windows.Threading.DispatcherTimer]::new()
     $poll.Interval = [TimeSpan]::FromMilliseconds(40)
@@ -343,6 +390,7 @@ if ($Source -ne 'demo') {
                 $message = ConvertFrom-Json -InputObject $line
                 switch ($message.kind) {
                     'ready' {
+                        if ($RenderLog) { $renderClock.Restart() }
                         $state.started = Get-Date
                         $state.device = "$Source  $($message.name)"
                         $ui.InputStatus.ToolTip = $state.device
@@ -351,11 +399,20 @@ if ($Source -ne 'demo') {
                     }
                     'level' { $ui.InputStatus.Text = "Test · $($message.percent)%  $($state.device)" }
                     'caption' {
+                        if ($RenderLog) {
+                            # Only the last revision of a group in a render pass can be visible.
+                            $renderPending[[string]$message.group] = @{
+                                receive_ms = $renderClock.Elapsed.TotalMilliseconds
+                                render_ms = $null
+                                frame = $message
+                            }
+                        }
                         Update-MeetingRecord $meeting $message
                         Show-LiveCaption $message
                     }
                     'complete' {
                         $poll.Stop()
+                        $state.testComplete = $true
                         $ui.InputStatus.Text = 'Test complete'
                         return
                     }
@@ -390,12 +447,24 @@ if ($Source -ne 'demo') {
         }
     })
     try {
+        if ($RenderLog) { [Windows.Media.CompositionTarget]::add_Rendering($onRender) }
         $poll.Start()
         [void]$window.ShowDialog()
     } finally {
         $poll.Stop()
         if (!$child.HasExited) { $child.Kill() }
         $child.Dispose()
+        if ($RenderLog) {
+            [Windows.Media.CompositionTarget]::remove_Rendering($onRender)
+            try {
+                $report = @{source=$Source; model=$Model; origin='ready_received'
+                    fugu_beam=$FuguBeam; mt_threads=$MtThreads; interval_ms=$IntervalMs; silence_ms=$SilenceMs; extended_ms=$ExtendedMs
+                    early=($Early -or $Rolling); rolling=[bool]$Rolling; retranslate=[bool]$Retranslate; final_model=$FinalModel
+                    complete=$state.testComplete -eq $true; frames=$renderRows; unrendered=@($renderPending.Values)}
+                $bytes = [Text.Encoding]::UTF8.GetBytes(($report | ConvertTo-Json -Depth 8))
+                $renderFile.Write($bytes, 0, $bytes.Length)
+            } finally { $renderFile.Dispose() }
+        }
     }
     return
 }

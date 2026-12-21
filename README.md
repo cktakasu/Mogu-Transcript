@@ -1,5 +1,7 @@
 # Mogu Transcript
 
+**Windowsで開発を再開**　mainで `git pull --ff-only` を実行し、`windows\Start-Fugu.cmd` を開きます。[初回準備と引継ぎ](docs/windows-resume.md)
+
 **利用・配布対象は Windows 11 のみです。** Teams会議や対面での英会話で、左に英語原文、右に日本語訳を表示し、相手が話している間に要点をつかめる字幕アプリを開発します。
 
 Windows と Mac で同じ GitHub リポジトリを使います。Mac は開発と補助検証に使い、製品の動作・性能と配布可否は Windows 11 実機で判断します。

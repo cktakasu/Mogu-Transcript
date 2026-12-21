@@ -1,5 +1,6 @@
-"""Benchmark-only local translation adapters. No downloads or live input."""
+"""Local trial translation adapters. Never download during model loading or inference."""
 
+from tools import fastmt
 from tools.translate import BASE, verify
 
 HY_REV = "6c541cd9ceb0f6ae60efb2c29fb597a498203db1"
@@ -7,6 +8,7 @@ GEMMA_REPO = "mradermacher/translategemma-4b-it-GGUF"
 GEMMA_REV = "d37868f759d2f817a43d28dd80cf9f982ffa62fd"
 HY7_REV = "0924f827befbb4f3db4cea8a07dc74fa94024662"
 ARTIFACTS = {
+    **fastmt.ARTIFACTS,
     "hymt2-7b": (
         BASE / "hymt2-7b" / "Hy-MT2-7B-Q4_K_M.gguf",
         "9f96256500f3fc1ab4d64336b58f52a949a95ad7516b0c229476eef782f9f77b",
@@ -77,9 +79,15 @@ def load(key, threads, explicit=False):
     llm = Llama(model_path=str(path), n_ctx=2048, n_gpu_layers=0, seed=42,
                 n_threads=threads, n_threads_batch=threads, verbose=False)
 
+    encode = fastmt.encoder(key, llm) if key in fastmt.FILES else None
+
     def translate(text, context=""):
         if not text.strip():
             return ""
+        if key in fastmt.FILES:
+            if context:
+                raise ValueError("Sentence input only")
+            return fastmt.complete(llm, key, text, encode)
         if key == "translategemma":
             if context:
                 raise ValueError("Sentence input only")

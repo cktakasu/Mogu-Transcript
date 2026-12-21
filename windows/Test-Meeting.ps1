@@ -34,6 +34,31 @@ try {
     $failed = $false
     try { Save-MeetingRecord $records $path $now } catch { $failed = $true }
     if (!$failed -or $records.Count -ne 152) { throw 'Lost records on failure' }
+    $review = [ordered]@{}
+    $draft = @{group=1; update=1; start_ms=0; english='Send more than 200 units.'
+        japanese='200台以上送ってください。'; pending=$false; final=$false; closed=$false
+        translation_final=$false; flags=@(); status='暫定'}
+    Update-MeetingRecord $review $draft
+    $held = $draft.Clone()
+    $held.update = 2
+    $held.final = $true
+    $held.closed = $true
+    $held.japanese = ''
+    $held.status = '訳を保留・原文を確認'
+    $held.flags = @('200の境界条件を確認')
+    Update-MeetingRecord $review $held
+    Update-MeetingRecord $review $draft
+    $saved = [IO.File]::ReadAllText((Save-MeetingRecord $review $dir $now))
+    if ($saved.Contains($draft.japanese) -or !$saved.Contains($held.english) -or
+        !$saved.Contains($held.status) -or !$saved.Contains($held.flags[0])) { throw 'Withheld translation leaked' }
+    $interim = [ordered]@{}
+    $partial = @{group=1; update=1; start_ms=0; english='The price is 120 dollars.'
+        japanese=''; pending=$false; final=$false; closed=$false; translation_final=$false
+        preview_kind='partial_mt'; reading_preview='価格は…'; flags=@(); status='重要事項を確認中'}
+    Update-MeetingRecord $interim $partial
+    $saved = [IO.File]::ReadAllText((Save-MeetingRecord $interim $dir $now))
+    if ($saved.Contains($partial.reading_preview) -or !$saved.Contains($partial.english) -or
+        !$saved.Contains($partial.status)) { throw 'Partial translation leaked' }
     'OK'
 } finally {
     if ([IO.Directory]::Exists($dir)) { [IO.Directory]::Delete($dir, $true) }

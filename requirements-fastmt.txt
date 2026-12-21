@@ -1,0 +1,5 @@
+-r requirements-translation.txt
+tokenizers==0.23.3
+PyAudioWPatch==0.2.12.9 ; sys_platform == "win32"
+llama-cpp-python @ https://github.com/abetlen/llama-cpp-python/releases/download/v0.3.38/llama_cpp_python-0.3.38-py3-none-win_amd64.whl#sha256=8c6a06b7128cd9dff06e9c3d918e6a7a7f95b39554a1bec12e84537df9a4bdf4 ; sys_platform == "win32"
+llama-cpp-python @ https://github.com/abetlen/llama-cpp-python/releases/download/v0.3.38/llama_cpp_python-0.3.38-py3-none-macosx_11_0_arm64.whl#sha256=1b239fcfd73288435d09f30a1c46488132cfa65a14c0d3fb71dc51daf355e197 ; sys_platform == "darwin"

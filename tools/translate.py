@@ -11,7 +11,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from time import perf_counter as clock
 
-from tools import fugu
+from tools import fastmt, fugu
 from tools.amounts import prices
 from tools.nano import (
     LOCAL,
@@ -65,12 +65,12 @@ def prepare():
         )
 
 
-def translator(key, beam, threads=4):
-    if key == "translategemma":
+def translator(key, beam, threads=4, *, careful=False):
+    if key == "translategemma" or key in fastmt.FILES:
         from tools.mt_trial import load
 
         if beam != 1:
-            raise ValueError("TranslateGemma requires greedy decoding")
+            raise ValueError("GGUF translation requires greedy decoding")
         return load(key, threads)
     if key in ("qwen", "qwen35"):
         from tools.qwen import load
@@ -106,13 +106,18 @@ def translator(key, beam, threads=4):
             return ""
         if normalize:
             text = prices(text)
+        width = beam
+        if careful and key == "fugu":
+            from tools.business_guard import RISK
+            if RISK.search(text):
+                width = max(4, width)
         tokens = src.encode(text, out_type=str) + ["</s>"]
         if multi:
             tokens.insert(0, "__en__")
         result = model.translate_batch(
             [tokens],
             target_prefix=[["__ja__"]] if multi else None,
-            beam_size=beam,
+            beam_size=width,
             max_decoding_length=192,
         )[0].hypotheses[0]
         return tgt.decode(result[1:] if multi else result)

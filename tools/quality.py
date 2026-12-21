@@ -35,7 +35,7 @@ def digest(data):
     return hashlib.sha256(json.dumps(data, sort_keys=True).encode()).hexdigest()
 
 
-def run(path, model, beam, threads, context=False):
+def run(path, model, beam, threads, context=False, record_failures=False):
     os.environ["HF_HUB_OFFLINE"] = "1"
     if path.exists():
         raise FileExistsError(path)
@@ -56,7 +56,13 @@ def run(path, model, beam, threads, context=False):
     data["load_s"] = perf_counter() - start
     for k, v in corpus().items():
         start = perf_counter()
-        ja = translate(v[1], v[0]) if context else translate(v[1])
+        try:
+            ja = translate(v[1], v[0]) if context else translate(v[1])
+        except ValueError as exc:
+            if not record_failures or str(exc) != "Incomplete translation":
+                raise
+            data.setdefault("incomplete", []).append(k)
+            ja = ""
         data["seconds"][k] = perf_counter() - start
         data["items"][k] = [*v, ja]
     data.update(after=loadavg(), peak_bytes=peak_bytes())
@@ -176,6 +182,7 @@ def main():
         if action == "run":
             p.add_argument("--model", required=True, choices=[*mt_trial.ARTIFACTS, "fugu-prices", "qwen35", "opus", "m2m", "qwen", "fugu"])
             p.add_argument("--beam", type=int, choices=range(1, 9), default=1)
+            p.add_argument("--record-failures", action="store_true")
             p.add_argument("--context", action="store_true")
             p.add_argument("--threads", type=int, choices=range(1, 9), default=4)
         elif action in ("sheet", "score"):
@@ -184,7 +191,7 @@ def main():
     if args.action == "run":
         if args.model.startswith("qwen") and args.beam != 1:
             parser.error("Qwen requires beam 1")
-        return run(args.file, args.model, args.beam, args.threads, args.context)
+        return run(args.file, args.model, args.beam, args.threads, args.context, args.record_failures)
     data = json.loads(args.file.read_text(encoding="utf-8-sig"))
     if args.action == "timing":
         print(json.dumps(exposure(**data)))

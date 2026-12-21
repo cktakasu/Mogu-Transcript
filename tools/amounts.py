@@ -81,3 +81,16 @@ _BARE_PRICE = re.compile(
 
 def unfinished_price(text):
     return bool(_BARE_PRICE.search(text))
+
+# For checking only. Do not rewrite the translation input or the transcript.
+_COUNT_WORDS = re.compile(
+    rf"\b(?:{_WORD})(?:[ -]hundred(?:[ -]and)?|[ -](?:{_WORD}))*\b", re.I
+)
+
+
+def numeric_evidence(text):
+    def replace(match):
+        value = _value(match[0].lower().replace("-", " ").split())
+        return str(value) if value is not None else match[0]
+
+    return _COUNT_WORDS.sub(replace, text)

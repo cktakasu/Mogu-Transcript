@@ -1,6 +1,7 @@
 #requires -Version 5.1
 param([Parameter(Mandatory=$true)][ValidateSet('Stage','Offline')][string]$Mode,
-      [ValidateSet('qwen','qwen35','fugu','fugu-prices')][string]$Model = 'qwen')
+      [ValidateSet('qwen','qwen35','fugu','fugu-prices')][string]$Model = 'qwen',
+      [switch]$UseLocalModels)
 $ErrorActionPreference = 'Stop'
 Set-Location -LiteralPath $PSScriptRoot
 function Invoke-Checked([string]$Executable, [string[]]$Arguments) {
@@ -14,7 +15,8 @@ Invoke-Checked $py @('-c',"import sys,platform; assert sys.version_info[:2] == (
 $wheelDir = 'wheelhouse'
 if ($Mode -eq 'Stage') {
     if (Test-Path $wheelDir) { throw 'Use a clean staging folder' }
-    Invoke-Checked $py @('-m','pip','download','--only-binary=:all:','-r','requirements-live.txt','-d',$wheelDir)
+    $requirements = if ($Model -like 'fugu*') { 'requirements-fugu-live.txt' } else { 'requirements-live.txt' }
+    Invoke-Checked $py @('-m','pip','download','--only-binary=:all:','-r',$requirements,'-d',$wheelDir)
     $manifest = @(Get-ChildItem "$wheelDir\*.whl" | ForEach-Object {
         [pscustomobject]@{ file=$_.Name; sha256=(Get-FileHash -LiteralPath $_.FullName -Algorithm SHA256).Hash }
     })
@@ -30,7 +32,7 @@ $paths = foreach ($item in $wheels) {
 }
 Invoke-Checked $py (@('-m','pip','--isolated','--disable-pip-version-check','install','--no-index','--no-deps') + $paths)
 Invoke-Checked $py @('-m','pip','check')
-if ($Mode -eq 'Stage') {
+if ($Mode -eq 'Stage' -and !$UseLocalModels) {
     Invoke-Checked $py @('-m','tools.nano','--download')
     Invoke-Checked $py @('-m','tools.translate','--model',$Model,'--download')
 }

@@ -136,11 +136,38 @@ def review(english, japanese):
 
 # Preserve the Japanese diagnostics for saved transcripts and quality scoring.
 STATUS_EN = {
+    "重要事項を確認中": "Checking details…",
+    "訳を保留・原文を確認": "Translation withheld · Check English",
     "原文確定": "", "翻訳中": "Translating…", "認識中": "Listening…",
     "前の暫定訳・更新中": "Previous draft · Updating…", "暫定": "Draft",
     "翻訳失敗": "Translation failed", "要確認": "Review", "暫定・要確認": "Draft · Review",
 }
 FLAGS_EN = {
+    "前金と残金を確認": "Check deposit and balance",
+    "個別の数量を確認": "Check quantity per item",
+    "保証対象に工賃を含むか確認": "Check labor coverage",
+    "音声認識の数値変更を確認": "Number changed during recognition",
+    "音声認識の否定・条件・日時変更を確認": "Negation, condition or date changed",
+    "原文にないリンクを確認": "Unexpected link",
+    "原文にない数値を確認": "Unexpected amount",
+    "原文の数値を確認": "Missing amount",
+    "否定の欠落を確認": "Missing negation",
+    "原文にない否定を確認": "Unexpected negation",
+    "禁止事項を確認": "Check prohibition",
+    "義務の有無を確認": "Check obligation",
+    "数量訂正の向きを確認": "Check corrected quantity",
+    "期限の向きを確認": "Check deadline",
+    "出荷日と納品日を確認": "Check shipping and delivery dates",
+    "例外条件の向きを確認": "Check exception",
+    "事実の否定と拒否を確認": "Check denial",
+    "適用対象を確認": "Check scope",
+    "深夜の日時を確認": "Check midnight",
+    "割合を確認": "Check percentage",
+    "数値の桁・符号を確認": "Check scale and sign",
+    "月額と給与を確認": "Check monthly rate",
+    "発売の意味を確認": "Check launch",
+    "運送会社の動作主を確認": "Check who confirms the shipment",
+    "希望を尋ねる指示を確認": "Check the request to ask for a preference",
     "条件の欠落を確認": "Check for a missing condition",
     "最も早い日時を確認": "Check the earliest date or time",
     "減少数と変更後の数量を確認": "Check the reduction and final quantity",
@@ -150,6 +177,8 @@ FLAGS_EN = {
     "税込みか確認": "Check whether tax is included",
     "発売と出荷の取り違えを確認": "Check release vs. shipment",
     "見積もりを確認": "Check the quote",
+    "依頼と実行の取り違えを確認": "Check request vs. commitment",
+    "字幕と放送の取り違えを確認": "Check captions vs. broadcast",
     "注文と順位の取り違えを確認": "Check purchase order vs. ranking",
     "正午の条件を確認": "Check the noon deadline",
     "出荷の意味を確認": "Check shipment wording",
@@ -231,7 +260,7 @@ class Captions:
         self.answers.clear()
         return self.generation
 
-    def recognize(self, generation, group, update, final, text):
+    def recognize(self, generation, group, update, final, text, *, retranslate=False):
         old = self.rows.get(group)
         # Recognition is ordered; translation completions may overlap groups.
         # Keep only a watermark once the live view releases finished rows.
@@ -251,7 +280,7 @@ class Captions:
         # Keep an already displayed translation only for an unchanged word prefix.
         anchor = self.anchors.get(group)
         if anchor and anchor.japanese:
-            if anchor.english == text:
+            if anchor.english == text and not retranslate:
                 # Exact match only. Punctuation alone can change the translation.
                 self.rows[group] = row
                 return self.translate(generation, group, update, anchor.japanese)
