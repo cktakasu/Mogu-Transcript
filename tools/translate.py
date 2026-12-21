@@ -94,12 +94,12 @@ def translator(key, beam, threads=4, *, careful=False):
         compute_type="int8",
         intra_threads=threads,
     )
-    src = sp.SentencePieceProcessor(
-        model_file=str(path / ("sentencepiece.bpe.model" if multi else "source.spm"))
-    )
-    tgt = (
-        src if multi else sp.SentencePieceProcessor(model_file=str(path / "target.spm"))
-    )
+    # SentencePiece's native file API can reject Japanese Windows paths.
+    def processor(name):
+        return sp.SentencePieceProcessor(model_proto=(path / name).read_bytes())
+
+    src = processor("sentencepiece.bpe.model" if multi else "source.spm")
+    tgt = src if multi else processor("target.spm")
 
     def translate(text):
         if not text:

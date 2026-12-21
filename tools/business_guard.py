@@ -27,11 +27,41 @@ def numbers(text):
     return set(NUMBER.findall(re.sub(r"(?<=\d),(?=\d{3}(?:\D|$))", "", text)))
 
 
+WEEKDAYS = dict(zip("monday tuesday wednesday thursday friday saturday sunday".split(),
+                    "月火水木金土日", strict=True))
+
+
+def check_terms(en, ja):
+    """Look for contradictions even when every number and weekday survived."""
+    if re.search(r"\bby noon\b", en) and re.search(r"(?:正午|昼の?12時)(?:以降|を過ぎ|から|より後)", ja):
+        yield "正午の条件を確認"
+    for day, period in re.findall(r"\b(\w+day) (morning|afternoon)\b", en):
+        if day in WEEKDAYS:
+            opposite = "午後" if period == "morning" else "(?:午前|朝)"
+            if re.search(WEEKDAYS[day] + r"曜(?:日)?の?" + opposite, ja):
+                yield "午前と午後を確認"
+    pair = re.search(r"\bship on (\w+day) and deliver on (\w+day)\b", en)
+    if pair and all(day in WEEKDAYS for day in pair.groups()):
+        ship, deliver = (WEEKDAYS[day] + r"曜(?:日)?" for day in pair.groups())
+        if ship != deliver and (re.search(deliver + r"に?(?:出荷|発送)", ja)
+                                or re.search(ship + r"に?(?:納品|配達)", ja)):
+            yield "出荷日と納品日を確認"
+    if re.search(r"\bif (?:you|we|they) approve\b", en) and re.search(
+            r"承認し(?:なければ|ない(?:場合|なら|と))", ja):
+        yield "例外条件の向きを確認"
+    if re.search(r"\b(?:excluding|before) tax\b", en) and re.search(
+            r"税込|税金?を含(?:む|み|んで)", ja):
+        yield "税区分を確認"
+    if re.search(r"\bincluding tax\b", en) and re.search(r"税抜|税別|税込み?ではな|税金?を含まな", ja):
+        yield "税区分を確認"
+
+
 def concerns(source, result):
     """Additional rejection reasons, used alongside the standard caption review."""
     en = numeric_evidence(source.lower().replace("’", "'"))
     ja = normalize_counts(re.sub(r"\s+", "", unicodedata.normalize("NFKC", result)))
     yield from missing_details(source, result)
+    yield from check_terms(en, ja)
     if en != source.lower():
         yield from review(en, result)
     if re.search(r"\b(?:thousand|million|billion|hundred|minus|negative|point)\b", en) and numbers(en):

@@ -6,6 +6,33 @@ from collections import Counter
 from pathlib import Path
 
 
+def distribution(values):
+    """Milliseconds. Missing observations count against the one-second target."""
+    valid = [v for v in values if v is not None and v >= 0]
+    hits = sum(v <= 1000 for v in valid)
+    p95 = (statistics.quantiles(valid, n=20, method="inclusive")[-1]
+           if len(valid) > 1 else None)
+    return dict(total=len(values), measured=len(valid), within_1s=hits,
+                percent=round(100 * hits / len(values), 2) if values else None,
+                median=statistics.median(valid) if valid else None,
+                p95=round(p95, 3) if p95 is not None else None,
+                maximum=max(valid, default=None))
+
+
+def aggregate(runs):
+    """Pool individual utterances, never medians. Exclude final draft transitions."""
+    rows = [row for run in runs for row in run["rows"]]
+    result = {key: distribution([row.get(key) for row in rows])
+              for key in ("first_visible_ms", "first_engine_ms", "first_ms", "final_ms")}
+    drafts = [draft_changes(run["events"], include_preview=True) for run in runs]
+    gaps = [ms for item in drafts for ms in item["revision_gaps_ms"]]
+    result["visible_revision_ms"] = distribution(gaps)
+    result["under_500ms"] = sum(ms < 500 for ms in gaps)
+    result["withdrawals"] = sum(item["draft_withdrawals"] for item in drafts)
+    result["errors"] = dict(Counter(row["error"] for row in rows if row.get("error")))
+    return result
+
+
 def draft_changes(events, *, include_preview=False):
     """Measure visible revisions, excluding blank, repeated and final frames."""
     latest = {}
@@ -74,10 +101,23 @@ def metrics(run):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("reports", type=Path, nargs="+")
+    parser.add_argument("--aggregate", action="store_true", help="Pool runs with matching settings")
     args = parser.parse_args()
+    runs = []
+    profile = None
     for path in args.reports:
         report = json.loads(path.read_text(encoding="utf8"))
         if not report.get("runs"):
             parser.error("Expected a generated latency report, not a render log")
+        if args.aggregate:
+            current = [report.get(k) for k in ("model", "final_model", "threads", "mt_threads",
+                                               "beam", "options", "os")]
+            if profile is not None and profile != current:
+                parser.error("Cannot pool different settings")
+            profile = current
+            runs.extend(report["runs"])
+            continue
         for n, run in enumerate(report["runs"], 1):
             print(json.dumps(dict(path=str(path), run=n, **metrics(run)), ensure_ascii=False))
+    if args.aggregate:
+        print(json.dumps(aggregate(runs), ensure_ascii=False, indent=2))

@@ -17,6 +17,28 @@ def replay(english, japanese):
 
 
 class GuardTests(unittest.TestCase):
+    def test_business_terms_with_matching_numbers_and_days(self):
+        for en, bad, good in [
+            ("We can ship 50 units on Friday if the booking is confirmed by noon.",
+             "正午以降に予約が確定した場合、金曜日に50台出荷できます。",
+             "正午までに予約が確定した場合、金曜日に50台出荷できます。"),
+            ("We can ship on Friday and deliver on Monday.",
+             "月曜日に出荷し、金曜日に納品できます。", "金曜日に出荷し、月曜日に納品できます。"),
+            ("The price is 120 dollars per unit excluding tax.",
+             "税込で1台当たり120ドルです。", "税抜で1台当たり120ドルです。"),
+            ("The price is 120 dollars per unit including tax.",
+             "税込ではなく税抜で1台当たり120ドルです。", "税込で1台当たり120ドルです。"),
+            ("We will deliver 50 units on Monday morning.",
+             "月曜日の午後に50台納品します。", "月曜日の午前に50台納品します。"),
+            ("We can ship on Friday if you approve.",
+             "承認しなければ金曜に発送できます。", "承認すれば金曜に発送できます。"),
+        ]:
+            with self.subTest(en=en):
+                frames = replay(en, bad)
+                self.assertTrue(all(not frame["japanese"] for frame in frames))
+                self.assertIn("withheld", frames[-1]["display_status"])
+                self.assertEqual(replay(en, good)[-1]["japanese"], good)
+
     def test_do_not_publish_suspect_translations(self):
         for en, ja in [
             ("Send more than 200 units.", "200台以上送ってください。"),

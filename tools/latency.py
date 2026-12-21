@@ -152,6 +152,7 @@ def main():
     if args.render_log:
         report = json.loads(args.render_log.read_text(encoding="utf-8-sig"))
         result = dict(model=report["model"], sample=report["source"],
+                      threads=report.get("threads"),
                       final_model=report.get("final_model"), fugu_beam=report.get("fugu_beam"),
                       mt_threads=report.get("mt_threads"),
                       options={k: report.get(k) for k in ("interval_ms", "silence_ms", "extended_ms", "early", "rolling", "retranslate")},

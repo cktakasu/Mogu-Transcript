@@ -9,7 +9,8 @@ param([string]$DataFile = "$PSScriptRoot\demo.json", [switch]$SmokeTest,
     [ValidateSet(1,4)][int]$FuguBeam = 4,
     [ValidateRange(1,8)][int]$MtThreads = 4,
     [ValidateSet('hymt2','translategemma')][string]$FinalModel,
-    [int]$Device = -1, [string]$RenderLog = '')
+    [int]$Device = -1, [string]$RenderLog = '',
+    [ValidateRange(1,8)][int]$AsrThreads)
 if ($Retranslate) {
     if (!$PSBoundParameters.ContainsKey('Model')) { $Model = 'fugu-prices' }
     if ($Model -notin 'fugu-prices','fugu' -or $FinalModel) { throw 'Retranslate requires FuguMT only.' }
@@ -26,7 +27,8 @@ if ($SmokeTest -and $Source -ne 'demo') { throw 'Smoke test uses demo only' }
 $ErrorActionPreference = 'Stop'
 . "$PSScriptRoot\Meeting.ps1"
 Add-Type -AssemblyName PresentationFramework
-$scenes = @(Get-Content -LiteralPath $DataFile -Raw -Encoding UTF8 | ConvertFrom-Json)
+# Windows PowerShell 5.1 emits the JSON array as a single pipeline item.
+$scenes = @((Get-Content -LiteralPath $DataFile -Raw -Encoding UTF8 | ConvertFrom-Json))
 $window = [Windows.Markup.XamlReader]::Parse((Get-Content -LiteralPath "$PSScriptRoot\Preview.xaml" -Raw -Encoding UTF8))
 $ui = @{}
 foreach ($name in 'Preferences','AutoSave','OpenFolder','RecordPath','InputStatus','Glass','Fade','Percent','Handle','Exit','Timeline','Details','Pin','Scene','Play','Reset','Larger','Smaller','Latest','Seek','Rows','ClockText','Empty','History') {
@@ -350,6 +352,7 @@ if ($Source -ne 'demo') {
     $info.FileName = Join-Path $root '.venv\Scripts\python.exe'
     $info.WorkingDirectory = $root
     $info.Arguments = "-X utf8 -u -m tools.live $Source --model $Model --device $Device --parent $PID"
+    if ($PSBoundParameters.ContainsKey('AsrThreads')) { $info.Arguments += " --threads $AsrThreads" }
     $info.Arguments += " --interval-ms $IntervalMs --silence-ms $SilenceMs --extended-ms $ExtendedMs"
     if ($Early) { $info.Arguments += ' --early' }
     $info.Arguments += " --mt-threads $MtThreads --fugu-beam $FuguBeam"
@@ -458,6 +461,7 @@ if ($Source -ne 'demo') {
             [Windows.Media.CompositionTarget]::remove_Rendering($onRender)
             try {
                 $report = @{source=$Source; model=$Model; origin='ready_received'
+                    threads=$(if ($AsrThreads) { $AsrThreads } elseif ($Retranslate) { 2 } else { 4 })
                     fugu_beam=$FuguBeam; mt_threads=$MtThreads; interval_ms=$IntervalMs; silence_ms=$SilenceMs; extended_ms=$ExtendedMs
                     early=($Early -or $Rolling); rolling=[bool]$Rolling; retranslate=[bool]$Retranslate; final_model=$FinalModel
                     complete=$state.testComplete -eq $true; frames=$renderRows; unrendered=@($renderPending.Values)}
@@ -478,6 +482,8 @@ if ($SmokeTest) {
         }
         for ($i=0; $i -lt $scenes.Count; $i++) {
             $ui.Scene.SelectedIndex = $i
+            if ($ui.Scene.SelectedItem -isnot [string] -or !$ui.Scene.SelectedItem -or
+                $ui.Scene.SelectedItem -ne $scenes[$i].label) { throw 'Invalid scene label' }
             Show-Position $ui.Seek.Maximum
             $window.UpdateLayout()
             if (!$state.rows.Count -or $state.index -ne $state.frames.Count) { throw 'Missing rows' }

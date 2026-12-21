@@ -181,6 +181,7 @@ FLAGS_EN = {
     "字幕と放送の取り違えを確認": "Check captions vs. broadcast",
     "注文と順位の取り違えを確認": "Check purchase order vs. ranking",
     "正午の条件を確認": "Check the noon deadline",
+    "午前と午後を確認": "Check morning vs. afternoon",
     "出荷の意味を確認": "Check shipment wording",
     "出荷と船の取り違えを確認": "Check shipping vs. vessel",
     "単価を確認": "Check unit price",

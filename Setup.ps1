@@ -22,7 +22,8 @@ if ($Mode -eq 'Stage') {
     })
     $manifest | ConvertTo-Json | Set-Content "$wheelDir\manifest.json" -Encoding UTF8
 }
-$wheels = @(Get-Content "$wheelDir\manifest.json" -Raw | ConvertFrom-Json)
+# Enumerate the decoded array on Windows PowerShell 5.1 as well as PowerShell 7.
+$wheels = @((Get-Content "$wheelDir\manifest.json" -Raw | ConvertFrom-Json))
 if (!$wheels.Count) { throw 'Empty wheel bundle' }
 $paths = foreach ($item in $wheels) {
     if ($item.file -notmatch '^[a-z0-9._+-]+\.whl$') { throw 'Unexpected wheel name' }

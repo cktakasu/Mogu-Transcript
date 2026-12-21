@@ -5,6 +5,20 @@ from tools.live import FRAME
 
 
 class TimingTests(unittest.TestCase):
+    def test_pooled_timing_keeps_withheld_in_denominator(self):
+        from tools.latency_report import aggregate
+        event = dict(stage="caption", group=1, final=False, at_ms=10, japanese="訳")
+        run = dict(rows=[dict(first_ms=1000), dict(first_ms=2000), dict(error="withheld")],
+                   events=[event, dict(event, at_ms=110, japanese="次"),
+                           dict(event, at_ms=220, japanese=""), dict(event, final=True)])
+        result = aggregate([run, dict(rows=[dict(first_ms=500)], events=[event])])
+        self.assertEqual(result["first_ms"], dict(total=4, measured=3, within_1s=2,
+                         percent=50, median=1000, p95=1900, maximum=2000))
+        self.assertEqual(result["errors"], {"withheld": 1})
+        self.assertIsNone(result["final_ms"]["maximum"])
+        self.assertEqual(result["visible_revision_ms"]["total"], 1)
+        self.assertEqual((result["under_500ms"], result["withdrawals"]), (1, 1))
+
     def test_wait_and_inference_are_separate(self):
         import numpy as np
 
