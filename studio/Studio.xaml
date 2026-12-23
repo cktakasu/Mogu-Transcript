@@ -1,0 +1,89 @@
+<Window x:Class="MoguStudio.Studio" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Title="Mogu  /  Caption Studio" Width="1200" Height="860"
+ MinWidth="820" MinHeight="580" WindowStartupLocation="CenterScreen" Background="#F4F6F5"
+ Foreground="#172C39" FontFamily="Segoe UI, Yu Gothic UI" FontSize="14" UseLayoutRounding="True">
+ <Window.Resources>
+  <Style TargetType="Button">
+   <Setter Property="Background" Value="#EDF1F0"/><Setter Property="Foreground" Value="#223E3B"/>
+   <Setter Property="Padding" Value="13,7"/><Setter Property="Margin" Value="3,0"/>
+   <Setter Property="Cursor" Value="Hand"/>
+   <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="Button">
+    <Border Background="{TemplateBinding Background}" Padding="{TemplateBinding Padding}" CornerRadius="7">
+     <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+    </Border>
+    <ControlTemplate.Triggers>
+     <Trigger Property="IsMouseOver" Value="True"><Setter Property="Opacity" Value="0.8"/></Trigger>
+     <Trigger Property="IsPressed" Value="True"><Setter Property="Opacity" Value="0.62"/></Trigger>
+    </ControlTemplate.Triggers>
+   </ControlTemplate></Setter.Value></Setter>
+  </Style>
+  <Style TargetType="ComboBox"><Setter Property="Padding" Value="8,5"/><Setter Property="Margin" Value="4,0,12,0"/>
+   <Setter Property="VerticalContentAlignment" Value="Center"/><Setter Property="MinHeight" Value="32"/></Style>
+  <Style TargetType="Slider"><Setter Property="VerticalAlignment" Value="Center"/><Setter Property="IsMoveToPointEnabled" Value="True"/></Style>
+  <Style TargetType="Label"><Setter Property="VerticalAlignment" Value="Center"/><Setter Property="Foreground" Value="#425966"/></Style>
+ </Window.Resources>
+ <DockPanel>
+  <Border DockPanel.Dock="Top" Background="White" Padding="18,10">
+   <DockPanel LastChildFill="False">
+    <Path Stroke="#116657" StrokeThickness="3.6" StrokeStartLineCap="Round" StrokeEndLineCap="Round" VerticalAlignment="Center"
+     Data="M2,11 L2,18 M9,4 L9,25 M16,10 L16,19 M23,4 L23,25 M30,11 L30,18"/>
+    <TextBlock Foreground="#173832" FontWeight="SemiBold" FontSize="21" Margin="12,0,10,0" VerticalAlignment="Center">Mogu</TextBlock>
+    <TextBlock Foreground="#61716D" VerticalAlignment="Center">Caption Studio</TextBlock>
+    <StackPanel DockPanel.Dock="Right" Orientation="Horizontal">
+     <Button x:Name="Both" Content="上下比較" ToolTip="上下比較"/>
+     <Button x:Name="OnlyA" Content="A" ToolTip="A を表示"/>
+     <Button x:Name="OnlyB" Content="B" ToolTip="B を表示"/>
+     <ComboBox x:Name="LayoutChoice" Width="132" AutomationProperties.Name="字幕配置"/>
+     <Button x:Name="ReturnBand" Content="字幕へ" ToolTip="Graphite に戻る"/>
+     <Button x:Name="Reading" Content="集中表示" ToolTip="集中表示に切り替え"/>
+    </StackPanel>
+   </DockPanel>
+  </Border>
+  <Border x:Name="Options" DockPanel.Dock="Top" Background="White" Padding="14,0,14,10" BorderBrush="#DFE6E3" BorderThickness="0,0,0,1">
+   <StackPanel>
+    <StackPanel Orientation="Horizontal">
+     <Label Target="{Binding ElementName=SetA}">A</Label><ComboBox x:Name="SetA" Width="147"/>
+     <Label Target="{Binding ElementName=SetB}">B</Label><ComboBox x:Name="SetB" Width="147"/>
+     <Label Target="{Binding ElementName=Backdrop}">背景</Label><ComboBox x:Name="Backdrop" Width="160"/>
+     <Button x:Name="Adjust" Content="文字・透過度  ＋" AutomationProperties.HelpText="文字サイズ、行間、透過度の調整を開閉"/>
+    </StackPanel>
+    <DockPanel x:Name="FineTune" Visibility="Collapsed" Margin="0,10,0,0">
+     <Button DockPanel.Dock="Right" x:Name="Reset" Content="調整を戻す"/>
+     <Grid Margin="0,0,10,0">
+     <Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition/><ColumnDefinition/></Grid.ColumnDefinitions>
+     <DockPanel><Label x:Name="SizeLabel" Width="96" Target="{Binding ElementName=SizeControl}"/>
+      <Slider x:Name="SizeControl" Minimum="16" Maximum="38" Value="24" IsSnapToTickEnabled="True" Margin="0,0,16,0"/></DockPanel>
+     <DockPanel Grid.Column="1"><Label x:Name="LineLabel" Width="92" Target="{Binding ElementName=Line}"/>
+      <Slider x:Name="Line" Minimum="1.25" Maximum="2" Value="1.4" TickFrequency=".05" IsSnapToTickEnabled="True" Margin="0,0,16,0"/></DockPanel>
+     <DockPanel Grid.Column="2"><Label x:Name="GlassLabel" Width="98" Target="{Binding ElementName=Glass}"/>
+      <Slider x:Name="Glass" Minimum="0" Maximum="100" Value="8" TickFrequency="1" IsSnapToTickEnabled="True"/></DockPanel>
+    </Grid>
+    </DockPanel>
+   </StackPanel>
+  </Border>
+  <Border x:Name="Transport" DockPanel.Dock="Bottom" Background="White" Padding="16,10" BorderBrush="#DFE6E3" BorderThickness="0,1,0,0">
+   <StackPanel>
+    <DockPanel Margin="4,0,4,10">
+     <TextBlock x:Name="Clock" Width="114" FontSize="13" Foreground="#52635E" Typography.NumeralAlignment="Tabular" VerticalAlignment="Center"/>
+     <Button x:Name="StepBack" Content="前の更新" Padding="8,3" ToolTip="一時停止して前の字幕更新へ"/>
+     <Button DockPanel.Dock="Right" x:Name="StepNext" Content="次の更新" Padding="8,3" ToolTip="一時停止して次の字幕更新へ"/>
+     <Slider x:Name="Seek" ToolTip="ドラッグで移動" AutomationProperties.Name="再生位置" SmallChange=".1" LargeChange="1"/>
+    </DockPanel>
+    <DockPanel LastChildFill="False">
+     <Button x:Name="Play" Width="98" Background="#116657" Foreground="White" ToolTip="再生・一時停止"/>
+     <Button x:Name="Restart" Content="先頭"/>
+     <Button x:Name="Back" Content="−3 秒"/><Button x:Name="Forward" Content="＋3 秒"/>
+     <ComboBox x:Name="Demo" Width="150" AutomationProperties.Name="デモ"/>
+     <ComboBox x:Name="Rate" Width="88" AutomationProperties.Name="速度"/>
+     <CheckBox x:Name="Loop" IsChecked="True" Content="リピート" VerticalAlignment="Center"/>
+     <TextBlock DockPanel.Dock="Right" VerticalAlignment="Center" Foreground="#536978">無音デモ</TextBlock>
+    </DockPanel>
+   </StackPanel>
+  </Border>
+  <Grid Margin="18,3,18,14">
+   <Grid.RowDefinitions><RowDefinition x:Name="TopRow"/><RowDefinition x:Name="BottomRow"/></Grid.RowDefinitions>
+   <ContentControl x:Name="HostA" HorizontalContentAlignment="Stretch" VerticalContentAlignment="Stretch"/>
+   <ContentControl x:Name="HostB" Grid.Row="1" HorizontalContentAlignment="Stretch" VerticalContentAlignment="Stretch"/>
+  </Grid>
+ </DockPanel>
+</Window>

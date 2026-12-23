@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <Nullable>enable</Nullable>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>true</SelfContained>
+    <DebugType>none</DebugType>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="checks/**/*.cs"/>
+    <Content Include="README.md" CopyToOutputDirectory="PreserveNewest"/>
+    <Content Include="../windows/demo.json" Link="demo.json" CopyToOutputDirectory="PreserveNewest"/>
+    <Content Include="../windows/fonts/*" Link="fonts/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest"/>
+    <Content Include="fonts/*" CopyToOutputDirectory="PreserveNewest"/>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,55 @@
+<Window x:Class="MoguStudio.Graphite" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Title="Mogu Graphite • 字幕デモ"
+ WindowStyle="None" ResizeMode="NoResize" WindowStartupLocation="Manual" AllowsTransparency="True"
+ Background="Transparent" Foreground="#FAF9F3" FontFamily="Segoe UI, Yu Gothic UI" FontSize="13"
+ UseLayoutRounding="True" Topmost="True">
+ <Window.Resources>
+  <Style TargetType="Button">
+   <Setter Property="Background" Value="Transparent"/>
+   <Setter Property="Foreground" Value="#DAE1EA"/>
+   <Setter Property="Padding" Value="9,4"/>
+   <Setter Property="MinHeight" Value="28"/>
+   <Setter Property="Cursor" Value="Hand"/>
+   <Setter Property="Template"><Setter.Value>
+    <ControlTemplate TargetType="Button">
+     <Border x:Name="surface" CornerRadius="7" Background="{TemplateBinding Background}" Padding="{TemplateBinding Padding}">
+      <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+     </Border>
+     <ControlTemplate.Triggers>
+      <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="surface" Property="Background" Value="#38404D"/></Trigger>
+      <Trigger Property="IsKeyboardFocused" Value="True"><Setter TargetName="surface" Property="Background" Value="#35495B"/></Trigger>
+      <Trigger Property="IsPressed" Value="True"><Setter TargetName="surface" Property="Background" Value="#465E72"/></Trigger>
+     </ControlTemplate.Triggers>
+    </ControlTemplate>
+   </Setter.Value></Setter>
+  </Style>
+ </Window.Resources>
+ <Border x:Name="Shell" Background="#191B21" BorderBrush="#4B505A" BorderThickness="1" CornerRadius="15">
+  <Grid>
+   <Grid.RowDefinitions><RowDefinition Height="38"/><RowDefinition/></Grid.RowDefinitions>
+   <Grid x:Name="Bar" Background="Transparent" Margin="10,0">
+    <Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition Width="Auto"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+    <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Margin="8,0,0,0" IsHitTestVisible="False">
+     <Path Stroke="#9ADFFF" StrokeThickness="2.4" StrokeStartLineCap="Round" StrokeEndLineCap="Round" VerticalAlignment="Center"
+      Data="M1,7 L1,12 M6,3 L6,16 M11,6 L11,13 M16,3 L16,16 M21,7 L21,12"/>
+     <TextBlock Margin="9,0,10,0" VerticalAlignment="Center" FontWeight="SemiBold" Foreground="#DAE1EA">Graphite</TextBlock>
+     <TextBlock x:Name="State" Foreground="#AFBAC8" VerticalAlignment="Center">デモ</TextBlock>
+    </StackPanel>
+    <StackPanel x:Name="Tools" Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Center" Visibility="Hidden">
+     <Button x:Name="Previous" Content="−3 秒" ToolTip="3秒戻る"/>
+     <Button x:Name="Play" Width="80" Foreground="#9ADFFF" ToolTip="再生・一時停止"/>
+     <Button x:Name="Layout" Content="左右対訳" ToolTip="日英の配置を切り替え"/>
+     <Button x:Name="Sizes" Content="Standard ▾" ToolTip="表示サイズ"/>
+     <Button x:Name="Compare" Content="比較・設定" ToolTip="Caption Studio"/>
+    </StackPanel>
+    <StackPanel Grid.Column="2" Orientation="Horizontal" VerticalAlignment="Center">
+     <Button x:Name="Latest" Visibility="Collapsed" Content="最新へ ↓" Foreground="#9ADFFF" ToolTip="最新の字幕に戻る"/>
+     <Button x:Name="Expand" Content="拡張" ToolTip="高さの切り替え"/>
+     <Button x:Name="More" Content="•••" AutomationProperties.Name="その他の操作" ToolTip="その他の操作"/>
+     <Button x:Name="Exit" Content="×" FontSize="17" Padding="9,1" AutomationProperties.Name="終了" ToolTip="終了"/>
+    </StackPanel>
+   </Grid>
+   <ContentControl Grid.Row="1" x:Name="Captions" HorizontalContentAlignment="Stretch" VerticalContentAlignment="Stretch" Margin="0,0,0,5"/>
+  </Grid>
+ </Border>
+</Window>

@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../Replay.cs" Link="Replay.cs"/>
+    <None Include="../../windows/demo.json" Link="demo.json" CopyToOutputDirectory="PreserveNewest"/>
+  </ItemGroup>
+</Project>
